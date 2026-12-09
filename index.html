@@ -112,7 +112,7 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}
  </div>
 
  <div class="sec"><h2>Densidad de población</h2>
-  <div class="lbl">Habitantes por km²</div>
+  <div class="lbl">Habitantes por km² en cada manzana</div>
   <div class="steps" id="dleg"></div>
   <div class="row"><label class="lbl" for="dop" style="margin:0">Opacidad</label><input type="range" id="dop" min="20" max="100" value="75" style="flex:1"></div>
   <h2 style="margin-top:14px">Población fuera del halo</h2>
@@ -120,7 +120,7 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}
   <div class="lbl" id="ulbl">Personas por km² que viven fuera del halo</div>
   <div class="steps" id="uleg"></div>
   <div class="row"><label class="lbl" for="uop" style="margin:0">Opacidad</label><input type="range" id="uop" min="20" max="100" value="80" style="flex:1"></div>
-  <p class="note">Superficie suavizada a partir de celdas de 250 m armadas con las zonas censales (<span id="psrc"></span>). Pasá el mouse por el mapa para ver el valor de cada lugar. Conviene prender una sola de las dos capas a la vez.</p>
+  <p class="note">Cada manzana se pinta con su dato (<span id="psrc"></span>). Pasá el mouse por una manzana para ver sus habitantes, la densidad y cuánta gente queda fuera del halo. Conviene prender una sola de las dos capas a la vez.</p>
  </div>
 
  <div class="sec"><details><summary>Tabla por barrio</summary>
@@ -1032,16 +1032,66 @@ const HoleLayer=L.Layer.extend({
   for(const o of conts){if(o.ina||!b.contains([o.lat,o.lon]))continue;const p=m.latLngToContainerPoint([o.lat,o.lon]);ctx.moveTo(p.x+r,p.y);ctx.arc(p.x,p.y,r,0,2*Math.PI)}
   ctx.fill();ctx.globalCompositeOperation='source-over'}});
 const uncImg=new HoleLayer();uncImg.addTo(uncL);
+/* ---------- población por manzana (archivo manzanas.txt) ---------- */
+let MZ=null,mzState='idle';const DOTN=10;
+function pipM(x,y,r){let ins=false;for(let i=0,j=r.length-2;i<r.length;j=i,i+=2){const xi=r[i],yi=r[i+1],xj=r[j],yj=r[j+1];if(((yi>y)!==(yj>y))&&(x<(xj-xi)*(y-yi)/(yj-yi)+xi))ins=!ins}return ins}
+const inZone=(z,x,y)=>z.rings.some(r=>pipM(x,y,r));
+function parseMZ(t){const lines=t.split('\n');const names=(lines[1]||'').split('|');const Z=[];
+ for(let k=2;k<lines.length;k++){const p=lines[k].split(';');if(p.length<6||!p[5])continue;
+  const rings=p[5].split('|').map(r=>{const v=r.split(' ').map(Number);let x=v[0],y=v[1];const a=[x,y];for(let i=2;i<v.length;i+=2){x+=v[i];y+=v[i+1];a.push(x,y)}return a});
+  let x0=1e12,y0=1e12,x1=-1e12,y1=-1e12;for(const r of rings)for(let i=0;i<r.length;i+=2){x0=Math.min(x0,r[i]);x1=Math.max(x1,r[i]);y0=Math.min(y0,r[i+1]);y1=Math.max(y1,r[i+1])}
+  const pop=+p[1],area=Math.max(+p[4],1);
+  Z.push({b:names[+p[0]]||'',pop,c25:+p[2],c50:+p[3],area,dens:pop/area*1e6,rings,ll:rings.map(r=>{const a=new Float64Array(r.length);for(let i=0;i<r.length;i+=2){a[i]=r[i+1]/KY;a[i+1]=r[i]/K}return a}),bb:[x0,y0,x1,y1]})}
+ const idx=new Map();Z.forEach((z,i)=>{for(let a=Math.floor(z.bb[0]/250);a<=Math.floor(z.bb[2]/250);a++)for(let b=Math.floor(z.bb[1]/250);b<=Math.floor(z.bb[3]/250);b++){const key=a+'_'+b;let l=idx.get(key);if(!l)idx.set(key,l=[]);l.push(i)}});
+ return {Z,idx,dots:{}}}
+function zoneAt(lat,lng){if(!MZ)return null;const x=lng*K,y=lat*KY;const l=MZ.idx.get(Math.floor(x/250)+'_'+Math.floor(y/250));if(!l)return null;
+ for(const i of l){const z=MZ.Z[i];if(x<z.bb[0]||x>z.bb[2]||y<z.bb[1]||y>z.bb[3])continue;if(inZone(z,x,y))return z}return null}
+function makeDots(R){if(MZ.dots[R])return MZ.dots[R];
+ const H=new Map();for(const o of conts){if(o.ina)continue;const x=o.lon*K,y=o.lat*KY,key=Math.floor(x/R)+'_'+Math.floor(y/R);let l=H.get(key);if(!l)H.set(key,l=[]);l.push(x,y)}
+ const near=(x,y)=>{const i=Math.floor(x/R),j=Math.floor(y/R);for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++){const l=H.get((i+a)+'_'+(j+b));if(l)for(let q=0;q<l.length;q+=2){const dx=l[q]-x,dy=l[q+1]-y;if(dx*dx+dy*dy<=R*R)return true}}return false};
+ let seed=12345;const rnd=()=>(seed=(seed*1103515245+12345)%2147483648)/2147483648;
+ const out=[];for(const z of MZ.Z){const un=z.pop-(R===25?z.c25:z.c50);let n=Math.floor(un/DOTN+rnd());let tries=0;const max=n*40+60;
+  while(n>0&&tries<max){tries++;const x=z.bb[0]+rnd()*(z.bb[2]-z.bb[0]),y=z.bb[1]+rnd()*(z.bb[3]-z.bb[1]);if(!inZone(z,x,y)||near(x,y))continue;out.push(y/KY,x/K);n--}}
+ return MZ.dots[R]=new Float64Array(out)}
+const MzLayer=L.Layer.extend({
+ initialize(kind){this.kind=kind;this._op=kind==='dens'?.75:.85},
+ onAdd(m){this._c=L.DomUtil.create('canvas','surf leaflet-zoom-hide');this._c.style.position='absolute';this._c.style.opacity=this._op;m.getPane('grid').appendChild(this._c);m.on('moveend zoomend resize viewreset',this._draw,this);this._draw()},
+ onRemove(m){m.off('moveend zoomend resize viewreset',this._draw,this);this._c.remove()},
+ setOpacity(o){this._op=o;if(this._c)this._c.style.opacity=o},
+ redraw(){this._draw()},
+ _draw(){const m=this._map;if(!m||!this._c||!MZ)return;const sz=m.getSize(),c=this._c;c.width=sz.x;c.height=sz.y;L.DomUtil.setPosition(c,m.containerPointToLayerPoint([0,0]));
+  const ctx=c.getContext('2d'),zm=m.getZoom(),bd=m.getBounds().pad(.05),S=bd.getSouth(),N=bd.getNorth(),W=bd.getWest(),E=bd.getEast();
+  const mode=this.kind==='dens'?'dens':(umode==='abs'?'dots':'cov');
+  if(mode==='dots'){const d=makeDots(HR);const r=zm>=17?2.6:zm>=15?2:zm>=13?1.3:.7;ctx.fillStyle='#4f33b8';ctx.globalAlpha=zm>=13?1:.6;
+   for(let i=0;i<d.length;i+=2){const la=d[i],lo=d[i+1];if(la<S||la>N||lo<W||lo>E)continue;const p=m.latLngToContainerPoint([la,lo]);if(zm>=15){ctx.beginPath();ctx.arc(p.x,p.y,r,0,6.2832);ctx.fill()}else ctx.fillRect(p.x-r,p.y-r,2*r,2*r)}
+   return}
+  const x0=W*K,x1=E*K,y0=S*KY,y1=N*KY;
+  for(const z of MZ.Z){if(z.bb[2]<x0||z.bb[0]>x1||z.bb[3]<y0||z.bb[1]>y1)continue;
+   const col=mode==='dens'?rampAt(z.dens,DSTOP,DRAMP):rampAt(Math.max(USTOP_PCT[0],(HR===25?z.c25:z.c50)/z.pop*100),USTOP_PCT,TEAL);if(!col)continue;
+   ctx.fillStyle='rgb('+col.join(',')+')';ctx.beginPath();
+   for(const r of z.ll){for(let i=0;i<r.length;i+=2){const p=m.latLngToContainerPoint([r[i],r[i+1]]);if(i)ctx.lineTo(p.x,p.y);else ctx.moveTo(p.x,p.y)}ctx.closePath()}
+   ctx.fill();if(zm>=15){ctx.strokeStyle='rgba(255,255,255,.9)';ctx.lineWidth=1;ctx.stroke()}}}});
+const mzDens=new MzLayer('dens'),mzUnc=new MzLayer('unc');
+function loadMZ(){if(mzState!=='idle')return;mzState='loading';
+ fetch('manzanas.txt').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>{MZ=parseMZ(t);if(!MZ.Z.length)throw new Error('vacío');mzState='ok';
+  densL.clearLayers();uncL.clearLayers();mzDens.addTo(densL);mzUnc.addTo(uncL);buildGrid()}).catch(()=>{mzState='fail'})}
+map.on('layeradd',e=>{if(e.layer===densL||e.layer===uncL)loadMZ()});
 function buildGrid(){
- const abs=umode==='abs',stops=abs?USTOP_ABS:USTOP_PCT;
- const cols=abs?UVIO:TEAL;legend($('uleg'),stops,cols,abs?k:v=>v+'%');
- $('ulbl').textContent=abs?'Habitantes por km² en las zonas que quedan fuera de los halos. Los huecos blancos son el área cubierta por cada halo (se ven al acercarte).':'% de la población dentro de algún halo (más oscuro = mejor cubierto; claro o vacío = sin cobertura)';
+ const abs=umode==='abs',stops=abs?USTOP_ABS:USTOP_PCT,cols=abs?UVIO:TEAL,leg=$('uleg');
+ if(MZ&&abs){leg.className='';leg.innerHTML='<div class="leg"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:#4f33b8;flex:none"></span><span>1 punto = '+DOTN+' personas que viven fuera del halo de todo contenedor activo (Ø '+(HR*2)+' m)</span></div>'}
+ else{leg.className='steps';legend(leg,stops,cols,abs?k:v=>v+'%')}
+ $('ulbl').textContent=MZ?(abs?'Los puntos se reparten dentro de cada manzana, solo en la parte que queda fuera de los halos. Al acercarte se ven las cuadras sin contenedor cerca.':'% de la población de cada manzana que vive dentro de algún halo (más oscuro = mejor cubierta; claro = casi sin cobertura)')
+  :(abs?'Habitantes por km² en las zonas que quedan fuera de los halos. Los huecos blancos son el área cubierta por cada halo (se ven al acercarte).':'% de la población dentro de algún halo (más oscuro = mejor cubierto; claro o vacío = sin cobertura)');
+ if(MZ){mzUnc.redraw();return}
  uncImg.setUrl(surface(g=>abs?g.p/0.0625:cvOf(g)*100,stops,cols,abs?1:30),abs)}
 buildGrid();
-$('dop').oninput=e=>densImg.setOpacity(e.target.value/100);
-$('uop').oninput=e=>uncImg.setOpacity(e.target.value/100);
-[['abs','Personas fuera del halo'],['pct','% cubierto por halos']].forEach(([m,l])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=l;b.setAttribute('aria-pressed',m===umode);b.onclick=()=>{umode=m;document.querySelectorAll('#umode .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));buildGrid()};$('umode').appendChild(b)});
-map.on('mousemove',e=>{const on=map.hasLayer(densL)||map.hasLayer(uncL);const g=on&&cellOf(e.latlng.lat,e.latlng.lng);if(!g||g.p<1){$('info').hidden=true;return}
+$('dop').oninput=e=>{densImg.setOpacity(e.target.value/100);mzDens.setOpacity(e.target.value/100)};
+$('uop').oninput=e=>{uncImg.setOpacity(e.target.value/100);mzUnc.setOpacity(e.target.value/100)};
+[['abs','Puntos: personas fuera del halo'],['pct','% cubierto por manzana']].forEach(([m,l])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=l;b.setAttribute('aria-pressed',m===umode);b.onclick=()=>{umode=m;document.querySelectorAll('#umode .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));buildGrid()};$('umode').appendChild(b)});
+map.on('mousemove',e=>{const on=map.hasLayer(densL)||map.hasLayer(uncL);if(!on){$('info').hidden=true;return}
+ const z=zoneAt(e.latlng.lat,e.latlng.lng);
+ if(z){const cin=HR===25?z.c25:z.c50;$('info').hidden=false;$('info').innerHTML=`<b>Manzana · ${esc(z.b)}</b><br>${fmt(z.pop)} personas · ${fmt(z.dens)} hab/km²<br>${Math.round(cin/z.pop*100)}% dentro del halo · <b>${fmt(z.pop-cin)}</b> fuera`;return}
+ const g=!MZ&&cellOf(e.latlng.lat,e.latlng.lng);if(!g||g.p<1){$('info').hidden=true;return}
  const cv=cvOf(g);$('info').hidden=false;$('info').innerHTML=`<b>${fmt(g.p/0.0625)} hab/km²</b> · ${fmt(g.p)} personas en este cuadro de 250 m<br>${Math.round(cv*100)}% dentro del halo · <b>${fmt(g.p*(1-cv))}</b> fuera`});
 map.on('mouseout',()=>$('info').hidden=true);
 

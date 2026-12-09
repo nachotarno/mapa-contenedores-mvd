@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa de contenedores Montevideo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+/* VOICE: herramienta de trabajo municipal, sobria y precisa.
+   IDEA: la planilla de ruta del camión recolector puesta sobre el plano de la ciudad.
+   PICTURE: el mapa ocupa todo; el panel lateral es la hoja de control con capas y filtros.
+   COLOUR and TYPE: blanco / tinta #191919; colores de estado para días sin levantar; azul secuencial para densidad. Public Sans.
+   LAYOUT: panel 360px a la izquierda + mapa; en móvil el panel es un cajón inferior. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#191919);--plane:light-dark(#f4f4f2,#0b0b0b);--ink:light-dark(#191919,#efefef);--ink2:light-dark(#666,#9c9c9c);--line:light-dark(#e3e3e3,#303030);--chip:light-dark(#f1f1ef,#262626);--acc:#257de0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--plane);color:var(--ink);font:14px/1.45 "Public Sans",system-ui,sans-serif;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.app{display:grid;grid-template-columns:360px 1fr;height:100vh}
+.side{background:var(--bg);border-right:1px solid var(--line);overflow-y:auto;padding:16px 16px 40px}
+#map{height:100%;width:100%;background:var(--plane)}.app>div{height:100%}
+h1{font-size:20px;line-height:1.15;margin:0 0 4px;text-wrap:balance}
+.sub{color:var(--ink2);font-size:12.5px;margin:0 0 12px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 14px}
+.kpi{background:var(--chip);border-radius:8px;padding:8px}
+.kpi b{display:block;font-size:19px;font-variant-numeric:tabular-nums}
+.kpi span{font-size:11.5px;color:var(--ink2);line-height:1.2;display:block}
+.sec{border-top:1px solid var(--line);padding:12px 0 4px}
+.sec h2{font-size:13px;margin:0 0 8px;font-weight:700}
+.lay{display:flex;align-items:center;gap:8px;padding:5px 0;cursor:pointer;font-size:13.5px}
+.lay input{width:18px;height:18px;margin:0;accent-color:var(--acc)}
+.sw{width:14px;height:14px;border-radius:3px;flex:none;border:1px solid rgba(0,0,0,.15)}
+.sw.dot{border-radius:50%}
+.lay small{margin-left:auto;color:var(--ink2);font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 10px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 10px;font:inherit;font-size:12.5px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;min-height:32px}
+.chip[aria-pressed=false]{background:transparent;color:var(--ink2);text-decoration:line-through;opacity:.75}
+.chip .sw{width:10px;height:10px}
+.chip:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.lbl{font-size:12px;color:var(--ink2);margin:6px 0 2px}
+select,.btn{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:6px 8px;min-height:34px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.rank{width:100%;border-collapse:collapse;font-size:12.5px}
+.rank td{padding:4px 2px;border-bottom:1px solid var(--line)}
+.rank td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rank tr{cursor:pointer}.rank tr:hover td{background:var(--chip)}
+.bar{height:6px;border-radius:3px;background:#dc3c3d}
+details summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}
+.tbl{width:100%;border-collapse:collapse;font-size:12px}
+.tbl th{position:sticky;top:0;background:var(--bg);text-align:right;cursor:pointer;padding:4px 3px;border-bottom:1px solid var(--line);font-weight:600;white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl td{padding:3px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.tblwrap{max-height:340px;overflow:auto}
+.note{font-size:11.5px;color:var(--ink2);margin:8px 0}
+.leg{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink2)}
+.ramp{height:10px;flex:1;border-radius:3px}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;margin:2px 0 8px}
+.steps div{height:12px;border-radius:2px}.steps span{font-size:11px;color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.surf{mix-blend-mode:multiply;image-rendering:auto}
+#info{position:absolute;bottom:26px;left:12px;z-index:900;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:12.5px;box-shadow:0 2px 8px rgba(0,0,0,.12);pointer-events:none;max-width:300px}
+.leaflet-popup-content{font:13px/1.45 "Public Sans",system-ui,sans-serif;margin:10px 12px}
+.leaflet-popup-content h3{margin:0 0 4px;font-size:14px}
+.pp{border-collapse:collapse}.pp td{padding:1px 8px 1px 0;vertical-align:top}.pp td:first-child{color:#666}
+.toggle{display:none}
+@media(max-width:760px){
+ .app{grid-template-columns:1fr;grid-template-rows:1fr}
+ .side{position:fixed;left:0;right:0;bottom:0;height:52vh;z-index:1000;border-top:1px solid var(--line);border-right:0;transform:translateY(calc(100% - 48px));transition:transform .25s;border-radius:14px 14px 0 0;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
+ .side.open{transform:none}
+ .toggle{display:block;width:100%;margin:-8px 0 8px;min-height:40px}
+ .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+<div class="app">
+<aside class="side" id="side">
+ <button class="btn toggle" id="tgl" aria-expanded="false">Capas y filtros ▴</button>
+ <h1>Contenedores, halos y hogares sustentables</h1>
+ <p class="sub" id="sub">Montevideo · estado de levantes al <span id="refd"></span></p>
+ <div class="kpis">
+  <div class="kpi"><b id="k1">–</b><span>contenedores visibles</span></div>
+  <div class="kpi"><b id="k2">–</b><span>con más de 3 días sin levantar</span></div>
+  <div class="kpi"><b id="k3">–</b><span id="k3l">de la población dentro del halo de un contenedor activo</span></div>
+ </div>
+
+ <div class="sec"><h2>Capas</h2><div id="layers"></div>
+  <div class="row" style="margin-top:6px"><span class="lbl" style="margin:0">Mapa base</span>
+   <select id="base"><option value="light" selected>Gris claro</option><option value="street">Calles</option><option value="topo">Topográfico</option><option value="dark">Gris oscuro</option><option value="sat">Satélite</option></select></div>
+ </div>
+
+ <div class="sec"><h2>Filtrar contenedores</h2>
+  <div class="lbl">Color · días desde el último levante</div><div class="chips" id="fColor"></div>
+  <div class="lbl">Frecuencia (días de recolección)</div><div class="chips" id="fFreq"></div>
+  <div class="lbl">Se recolecta el día…</div><div class="chips" id="fDay"></div>
+  <div class="lbl">Turno</div><div class="chips" id="fTurno"></div>
+  <div class="lbl">Estado</div><div class="chips" id="fEstado"></div>
+  <div class="row"><div><div class="lbl">Municipio</div><select id="fMun"><option value="">Todos</option></select></div>
+   <div><div class="lbl">Circuito</div><select id="fCirc"><option value="">Todos</option></select></div>
+   <button class="btn" id="reset" style="align-self:flex-end">Quitar filtros</button></div>
+  <p class="note">Los filtros afectan a los puntos, los inactivos y los halos.</p>
+  <div class="row"><span class="lbl" style="margin:0">Tamaño del halo</span><select id="hr"><option value="25" selected>50 m de diámetro (radio 25 m)</option><option value="50">100 m de diámetro (radio 50 m)</option></select></div>
+ </div>
+
+ <div class="sec"><h2>Circuitos con mayor acumulación</h2>
+  <p class="note" style="margin-top:0">Promedio de días sin levantar de los contenedores activos del circuito (como el ranking de la Intendencia). Tocá uno para ir.</p>
+  <table class="rank" id="rank"></table>
+ </div>
+
+ <div class="sec"><h2>Densidad de población</h2>
+  <div class="lbl">Habitantes por km²</div>
+  <div class="steps" id="dleg"></div>
+  <div class="row"><label class="lbl" for="dop" style="margin:0">Opacidad</label><input type="range" id="dop" min="20" max="100" value="75" style="flex:1"></div>
+  <h2 style="margin-top:14px">Población fuera del halo</h2>
+  <div class="chips" id="umode"></div>
+  <div class="lbl" id="ulbl">Personas por km² que viven fuera del halo</div>
+  <div class="steps" id="uleg"></div>
+  <div class="row"><label class="lbl" for="uop" style="margin:0">Opacidad</label><input type="range" id="uop" min="20" max="100" value="80" style="flex:1"></div>
+  <p class="note">Superficie suavizada a partir de celdas de 250 m armadas con las zonas censales (Censo 2011). Pasá el mouse por el mapa para ver el valor de cada lugar. Conviene prender una sola de las dos capas a la vez.</p>
+ </div>
+
+ <div class="sec"><details><summary>Tabla por barrio</summary>
+  <div class="tblwrap"><table class="tbl" id="btbl"></table></div>
+  <p class="note">Cobertura = % de la población del barrio dentro del halo de algún contenedor activo (según el tamaño de halo elegido). Los barrios con baja cobertura pueden estar atendidos por Hogares Sustentables o por recolección puerta a puerta.</p></details></div>
+
+ <div class="sec"><details><summary>Fuentes y método</summary>
+  <p class="note">Contenedores, último levante e inactivos: <a href="https://catalogodatos.gub.uy/dataset/intendencia-montevideo-informacion-de-levantes-de-contenedores-domiciliarios">Información de levantes de contenedores domiciliarios</a> (foto del <span id="refd2"></span>). <span id="nocoord"></span><br>
+  Circuitos y frecuencias: GeoServer de la Intendencia (capa de zonas de recorrido vigentes con turno).<br>
+  Hogares Sustentables e islas: mapa de alcance del <a href="https://montevideo.gub.uy/tipo/area-tematica/ambiente/limpieza/programa-hogares-sustentables">Programa Hogares Sustentables</a>.<br>
+  Población: zonas censales del Censo 2011 (GeoServer de la Intendencia), repartida dentro de cada zona y agregada en celdas de 250 m.<br>
+  Ranking y criterios de color: <a href="https://montevidata.montevideo.gub.uy/ambiental/ranking-de-contenedores">Montevidata – Ranking de contenedores</a>.<br>
+  Halo: círculo de 50 m de diámetro (radio 25 m) alrededor de cada contenedor; se puede cambiar a radio 50 m. La cobertura se estima con puntos cada 20 m, por lo que es aproximada.<br>Los datos se actualizan solos todos los días a las 7:00 (hora de Montevideo).</p></details></div>
+</aside>
+<div style="position:relative;min-height:0"><div id="map" role="region" aria-label="Mapa"></div><div id="info" hidden></div><div id="tilewarn" hidden style="position:absolute;top:12px;left:60px;right:12px;z-index:900;background:#fff7e0;color:#191919;border:1px solid #f2a600;border-radius:8px;padding:10px 12px;font-size:13px;max-width:520px">No se pudo cargar el mapa base. Revisá la conexión a internet o probá otra opción en “Mapa base” (en la vista previa dentro de Claude no carga).</div></div>
+</div>
+
+<script type="text/plain" id="dA">__DATA_A__</script>
+<script type="text/plain" id="dH">__DATA_H__</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const K=Math.cos(-34.85*Math.PI/180)*111320,KY=110574;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Math.round(n).toLocaleString('es-UY');
+const $=id=>document.getElementById(id);
+
+/* ---------- parse data A ---------- */
+const sec={};let cur=null,head='';
+for(const line of $('dA').textContent.trim().split('\n')){if(line.startsWith('##')){cur=line.slice(2);sec[cur]=[];continue}if(cur)sec[cur].push(line);else head=line}
+const ref=head.match(/REF (\S+ \S+)/)[1];const noCoord=+(head.match(/NOCOORD (\d+)/)||[0,0])[1];
+const refDate=new Date(ref.replace(' ','T')+':00');
+const DAYN=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
+function parseTurno(s){
+ const u=s.toUpperCase();let days,label;
+ if(u.startsWith('DOMINGOS A VIERNES')){days=[0,1,2,3,4,5];label='Dom a Vie'}
+ else if(u.startsWith('LUNES A SABADO')){days=[1,2,3,4,5,6];label='Lun a Sáb'}
+ else if(u.startsWith('DOMINGOS Y DOMINGOS')){days=[0];label='Solo Dom'}
+ else{days=[];if(/DOMINGO/.test(u))days.push(0);if(/LUNES/.test(u))days.push(1);if(/MARTES/.test(u))days.push(2);if(/MIERCOLES/.test(u))days.push(3);if(/JUEVES/.test(u))days.push(4);if(/VIERNES/.test(u))days.push(5);if(/SABADO/.test(u))days.push(6);label=days.map(d=>DAYN[d]).join('·')}
+ const t=/Matutino/i.test(s)?'Matutino':/Vespertino/i.test(s)?'Vespertino':'Nocturno';
+ return {days,label,turno:t,full:s}}
+const TL=sec.TL.map(parseTurno);
+
+const circs=sec.CIRC.map(l=>{const [name,t,g]=l.split(';');const rings=g.split('|').map(r=>{const v=r.split(' ').map(Number);let x=0,y=0;const pts=[];for(let i=0;i<v.length;i+=2){x+=v[i];y+=v[i+1];pts.push([y/1e5,x/1e5])}return pts});return {name,t:+t,rings,cont:[]}});
+const circBy=Object.fromEntries(circs.map(c=>[c.name,c]));
+
+const X=sec.X[0].split(',').map(Number),Y=sec.Y[0].split(',').map(Number),D=sec.D[0].split(',').map(Number),M=sec.M[0];
+const gaps={};(sec.GAP[0]||'').split(',').filter(Boolean).forEach(s=>{const [i,p]=s.split(':');gaps[+i]=+p});
+const conts=[];let idx=0,x=0,y=0;
+for(const s of sec.CC[0].split(',')){const [name,t,n]=s.split(':');let prev=0;const c=circBy[name]||(circBy[name]={name,t:+t,rings:[],cont:[]});
+ for(let k=0;k<+n;k++,idx++){x+=X[idx];y+=Y[idx];const pos=gaps[idx]!==undefined?gaps[idx]:prev+1;prev=pos;
+  const o={c:name,mun:name.split('_')[0],t:+t,pos,lat:y*3/KY-35,lon:x*3/K-56.5,d:D[idx],ina:M[idx]==='1'};conts.push(o);c.cont.push(o)}}
+const catOf=d=>d<=2?0:d<=3?1:d<=4?2:d<=5?3:4;
+const CATS=[{l:'Hasta 2 días',c:'#0aac23'},{l:'2 a 3 días',c:'#fbb315'},{l:'3 a 4 días',c:'#f18a59'},{l:'4 a 5 días',c:'#dc3c3d'},{l:'Más de 5 días',c:'#7a1416'}];
+conts.forEach(o=>o.cat=catOf(o.d));
+
+// circuit accumulation
+circs.forEach(c=>{const a=c.cont.filter(o=>!o.ina);c.n=c.cont.length;c.ina=c.n-a.length;c.acc=a.length?a.reduce((s,o)=>s+Math.min(o.d,30),0)/a.length:0;c.late=a.filter(o=>o.d>3).length});
+
+// grid
+const GC25=sec.GC25[0].split(',').map(Number);let HR=25;
+const GI=sec.GI[0].split(',').map(Number),GJ=sec.GJ[0].split(',').map(Number),GP=sec.GP[0].split(',').map(Number),GC=sec.GC[0].split(',').map(Number);
+const grid=[];{let i=0,j=0;for(let k=0;k<GI.length;k++){j+=GJ[k];if(GJ[k]!==0)i=GI[k];else i+=GI[k];grid.push({i,j,p:GP[k]*10,cv50:GC[k]/20,cv25:GC25[k]/20})}}
+const gridMap=new Map(grid.map(g=>[g.i+'_'+g.j,g]));
+const cellOf=(lat,lon)=>gridMap.get(Math.floor(lon*K/250)+'_'+Math.floor(lat*KY/250));
+
+// barrios
+const barrios=sec.B.map(l=>{const p=l.split(':');return {b:p[0],pop:+p[1],cov50:+p[2],area:+p[3],n:+p[4],ina:+p[5],late:+p[6],cov25:+p[7]}}).filter(b=>b.b!=='?');
+const totPop=barrios.reduce((s,b)=>s+b.pop,0);
+const cvOf=g=>HR===25?g.cv25:g.cv50;
+
+/* ---------- parse hogares ---------- */
+const decRing=g=>{const v=g.split(' ').map(Number);let x=0,y=0;const pts=[];for(let i=0;i<v.length;i+=2){x+=v[i];y+=v[i+1];pts.push([y/1e5,x/1e5])}return pts};
+const hog=[],islas=[],munis=[];
+for(const l of $('dH').textContent.trim().split('\n')){if(!l.trim())continue;const p=l.split(';');const t=p[0];
+ if(t==='M')munis.push({name:p[1].replace('Límites del ',''),rings:p[2].split('|').map(decRing)});
+ else if(t==='I'){const v=p[3].split(' ').map(Number);islas.push({name:p[1],hor:p[2],lat:v[1]/1e5,lon:v[0]/1e5})}
+ else hog.push({tipo:t,name:p[1],hogares:p[2],ret:p[3],fecha:p[4],rec:p[5],mez:p[6],rings:p[7].split('|').map(decRing)})}
+
+/* ---------- map ---------- */
+const map=L.map('map',{preferCanvas:true,zoomControl:true}).setView([-34.85,-56.17],12);
+const canvas=L.canvas({padding:.3});
+const ESRI='https://server.arcgisonline.com/ArcGIS/rest/services/';
+const esri=(p,a)=>L.tileLayer(ESRI+p+'/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,maxNativeZoom:p.includes('Canvas')?16:19,attribution:a||'Mapa base © Esri, HERE, Garmin, OpenStreetMap'});
+const bases={
+ light:esri('Canvas/World_Light_Gray_Base'),
+ street:esri('World_Street_Map'),
+ topo:esri('World_Topo_Map'),
+ dark:esri('Canvas/World_Dark_Gray_Base'),
+ sat:esri('World_Imagery','Imágenes © Esri, Maxar, Earthstar Geographics')};
+let base=bases.light.addTo(map);
+const WMS='https://geoserver.montevideo.gub.uy/geoserver/wms';
+const manzL=L.tileLayer.wms(WMS,{layers:'ide:ide_v_mdg_manzanas',format:'image/png',transparent:true,minZoom:14,maxZoom:20,opacity:.85,attribution:'Manzanas y calles © Intendencia de Montevideo'});
+const callL=L.tileLayer.wms(WMS,{layers:'ide:ide_v_mdg_vias_nombres',format:'image/png',transparent:true,minZoom:15,maxZoom:20});
+let tileOk=0,tileErr=0;const tileMsg=()=>{if(tileErr>6&&!tileOk){($('tilewarn')||{}).hidden=false}};
+Object.values(bases).concat([manzL]).forEach(l=>{l.on('tileload',()=>{tileOk++;($('tilewarn')||{}).hidden=true});l.on('tileerror',()=>{tileErr++;tileMsg()})});
+$('base').onchange=e=>{map.removeLayer(base);base=bases[e.target.value].addTo(map);base.bringToBack()};
+map.createPane('grid').style.zIndex=350;map.createPane('polys').style.zIndex=390;map.createPane('halo').style.zIndex=410;map.createPane('pts').style.zIndex=430;
+
+const DRAMP=['#e6f0fc','#b6d5f8','#84b9f3','#519ced','#257de0','#1b64be','#0f4a96','#0a2f60'];
+const DSTOP=[300,1500,4000,7000,11000,15000,20000,28000];
+const UVIO=['#efeafd','#d5cbf8','#b6a5f2','#9887ef','#7a63e6','#6a4ce2','#4f33b8','#33207e'];
+const USTOP_ABS=[200,1000,2500,5000,8000,12000,16000,22000],USTOP_PCT=[1,4,8,12,18,25,35,50];
+const TEAL=['#e5f7f2','#b3e8db','#7fd6c2','#4cc3a9','#00a888','#008a70','#006b57','#004d3e'];
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+function rampAt(v,stops,cols){if(v<stops[0])return null;for(let i=1;i<stops.length;i++)if(v<stops[i]){const f=(v-stops[i-1])/(stops[i]-stops[i-1]),a=hex(cols[i-1]),b=hex(cols[i]);return a.map((x,k)=>Math.round(x+(b[k]-x)*f))}return hex(cols[cols.length-1])}
+const densL=L.layerGroup(),uncL=L.layerGroup();
+let gi0=1e9,gi1=-1e9,gj0=1e9,gj1=-1e9;grid.forEach(g=>{gi0=Math.min(gi0,g.i);gi1=Math.max(gi1,g.i);gj0=Math.min(gj0,g.j);gj1=Math.max(gj1,g.j)});
+const GW=gi1-gi0+1,GH=gj1-gj0+1;
+const gBounds=[[gj0*250/KY,gi0*250/K],[(gj1+1)*250/KY,(gi1+1)*250/K]];
+let umode='abs';
+function surface(valFn,stops,cols,minPop){
+ const V=new Float32Array(GW*GH),W=new Float32Array(GW*GH);
+ grid.forEach(g=>{if(g.p<minPop)return;const k=(gj1-g.j)*GW+(g.i-gi0);V[k]=valFn(g);W[k]=1});
+ const S=6,cw=GW*S,ch=GH*S,c=document.createElement('canvas');c.width=cw;c.height=ch;const ctx=c.getContext('2d'),img=ctx.createImageData(cw,ch);
+ const at=(x,y,A)=>(x<0||y<0||x>=GW||y>=GH)?0:A[y*GW+x];
+ for(let py=0;py<ch;py++){const fy=(py+.5)/S-.5,y0=Math.floor(fy),ty=fy-y0;
+  for(let px=0;px<cw;px++){const fx=(px+.5)/S-.5,x0=Math.floor(fx),tx=fx-x0;
+   const w00=(1-tx)*(1-ty),w10=tx*(1-ty),w01=(1-tx)*ty,w11=tx*ty;
+   const wt=at(x0,y0,W)*w00+at(x0+1,y0,W)*w10+at(x0,y0+1,W)*w01+at(x0+1,y0+1,W)*w11;
+   if(wt<.35)continue;
+   const v=(at(x0,y0,V)*w00+at(x0+1,y0,V)*w10+at(x0,y0+1,V)*w01+at(x0+1,y0+1,V)*w11)/wt;
+   const col=rampAt(v,stops,cols);if(!col)continue;const o=(py*cw+px)*4;
+   img.data[o]=col[0];img.data[o+1]=col[1];img.data[o+2]=col[2];img.data[o+3]=Math.round(255*Math.min(1,(wt-.35)/.4))}}
+ ctx.putImageData(img,0,0);return c.toDataURL()}
+function legend(el,stops,cols,fmtv){el.innerHTML=cols.slice(1,7).map(c=>`<div style="background:${c}"></div>`).join('')+stops.slice(1,7).map((s,i)=>`<span>${i===5?'≥':''}${fmtv(s)}</span>`).join('')}
+const k=v=>v>=1000?(v/1000).toLocaleString('es-UY',{maximumFractionDigits:1})+' mil':String(v);
+legend($('dleg'),DSTOP,DRAMP,k);
+const densImg=L.imageOverlay(surface(g=>g.p/0.0625,DSTOP,DRAMP,1),gBounds,{pane:'grid',opacity:.75,className:'surf',interactive:false}).addTo(densL);
+const HoleLayer=L.Layer.extend({
+ initialize(){this._img=new Image();this._img.onload=()=>this._draw();this._holes=false;this._op=.8},
+ onAdd(m){this._c=L.DomUtil.create('canvas','surf leaflet-zoom-hide');this._c.style.position='absolute';this._c.style.opacity=this._op;m.getPane('grid').appendChild(this._c);m.on('moveend zoomend resize viewreset',this._draw,this);this._draw()},
+ onRemove(m){m.off('moveend zoomend resize viewreset',this._draw,this);this._c.remove()},
+ setUrl(u,holes){this._holes=holes;this._img.src=u},
+ setOpacity(o){this._op=o;if(this._c)this._c.style.opacity=o},
+ _draw(){const m=this._map;if(!m||!this._c||!this._img.complete||!this._img.naturalWidth)return;
+  const sz=m.getSize(),c=this._c;c.width=sz.x;c.height=sz.y;L.DomUtil.setPosition(c,m.containerPointToLayerPoint([0,0]));
+  const ctx=c.getContext('2d');ctx.imageSmoothingEnabled=true;
+  const nw=m.latLngToContainerPoint(L.latLng(gBounds[1][0],gBounds[0][1])),se=m.latLngToContainerPoint(L.latLng(gBounds[0][0],gBounds[1][1]));
+  ctx.drawImage(this._img,nw.x,nw.y,se.x-nw.x,se.y-nw.y);
+  if(!this._holes)return;
+  const mpp=40075016.686*Math.cos(-34.85*Math.PI/180)/(256*Math.pow(2,m.getZoom()));const r=HR/mpp;
+  if(r<.5)return;
+  const b=m.getBounds().pad(.05);ctx.globalCompositeOperation='destination-out';ctx.fillStyle='#000';ctx.beginPath();
+  for(const o of conts){if(o.ina||!b.contains([o.lat,o.lon]))continue;const p=m.latLngToContainerPoint([o.lat,o.lon]);ctx.moveTo(p.x+r,p.y);ctx.arc(p.x,p.y,r,0,2*Math.PI)}
+  ctx.fill();ctx.globalCompositeOperation='source-over'}});
+const uncImg=new HoleLayer();uncImg.addTo(uncL);
+function buildGrid(){
+ const abs=umode==='abs',stops=abs?USTOP_ABS:USTOP_PCT;
+ const cols=abs?UVIO:TEAL;legend($('uleg'),stops,cols,abs?k:v=>v+'%');
+ $('ulbl').textContent=abs?'Habitantes por km² en las zonas que quedan fuera de los halos. Los huecos blancos son el área cubierta por cada halo (se ven al acercarte).':'% de la población dentro de algún halo (más oscuro = mejor cubierto; claro o vacío = sin cobertura)';
+ uncImg.setUrl(surface(g=>abs?g.p/0.0625:cvOf(g)*100,stops,cols,abs?1:30),abs)}
+buildGrid();
+$('dop').oninput=e=>densImg.setOpacity(e.target.value/100);
+$('uop').oninput=e=>uncImg.setOpacity(e.target.value/100);
+[['abs','Personas fuera del halo'],['pct','% cubierto por halos']].forEach(([m,l])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=l;b.setAttribute('aria-pressed',m===umode);b.onclick=()=>{umode=m;document.querySelectorAll('#umode .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));buildGrid()};$('umode').appendChild(b)});
+map.on('mousemove',e=>{const on=map.hasLayer(densL)||map.hasLayer(uncL);const g=on&&cellOf(e.latlng.lat,e.latlng.lng);if(!g||g.p<1){$('info').hidden=true;return}
+ const cv=cvOf(g);$('info').hidden=false;$('info').innerHTML=`<b>${fmt(g.p/0.0625)} hab/km²</b> · ${fmt(g.p)} personas en este cuadro de 250 m<br>${Math.round(cv*100)}% dentro del halo · <b>${fmt(g.p*(1-cv))}</b> fuera`});
+map.on('mouseout',()=>$('info').hidden=true);
+
+const TCOL={Matutino:'#257de0',Vespertino:'#f47230',Nocturno:'#6a4ce2'};
+const recL=L.layerGroup(),accL=L.layerGroup();
+const ACCR=['#fff2d6','#fbd38d','#f6a45a','#e8663e','#c4302b','#7a1416'],ACCB=[0,1.5,2.5,3.5,5,8];
+const aCol=v=>{let k=0;for(let i=0;i<ACCB.length;i++)if(v>=ACCB[i])k=i;return ACCR[k]};
+const circPop=c=>{const tl=TL[c.t]||{label:'?',turno:'?'};return `<h3>Circuito ${esc(c.name)}</h3><table class="pp"><tr><td>Frecuencia</td><td>${esc(tl.label)}</td></tr><tr><td>Turno</td><td>${esc(tl.turno)}</td></tr><tr><td>Contenedores</td><td>${c.n} (${c.ina} inactivos)</td></tr><tr><td>Acumulación</td><td><b>${c.acc.toFixed(1)} días</b> promedio</td></tr><tr><td>Atrasados</td><td>${c.late} con más de 3 días</td></tr></table>`};
+const circLayers={};
+circs.forEach(c=>{if(!c.rings.length)return;const tl=TL[c.t]||{turno:'Nocturno'};
+ const r=L.polygon(c.rings,{pane:'polys',renderer:canvas,color:TCOL[tl.turno],weight:2,fillColor:TCOL[tl.turno],fillOpacity:.06}).bindPopup(()=>circPop(c)).bindTooltip(c.name+' · '+(TL[c.t]?TL[c.t].label+' '+TL[c.t].turno.toLowerCase():''),{sticky:true});recL.addLayer(r);
+ const a=L.polygon(c.rings,{pane:'polys',renderer:canvas,color:'#fff',weight:1,fillColor:aCol(c.acc),fillOpacity:.6}).bindPopup(()=>circPop(c)).bindTooltip(c.name+': '+c.acc.toFixed(1)+' días',{sticky:true});accL.addLayer(a);
+ circLayers[c.name]=r});
+
+const hogL={P:L.layerGroup(),D:L.layerGroup()},islL=L.layerGroup(),munL=L.layerGroup();
+const HCOL={P:'#008a17',D:'#00b894'};
+hog.forEach(h=>{const tipo=h.tipo==='P'?'Hogares intraprediales':'Hogares intradomiciliarios';
+ L.polygon(h.rings,{pane:'polys',renderer:canvas,color:HCOL[h.tipo],weight:1.5,fillColor:HCOL[h.tipo],fillOpacity:.35}).bindPopup(`<h3>${esc(h.name)}</h3><table class="pp"><tr><td>Tipo</td><td>${tipo}</td></tr>${h.hogares?`<tr><td>Hogares</td><td>${esc(h.hogares)}</td></tr>`:''}${h.ret?`<tr><td>Contenedores retirados</td><td>${esc(h.ret)}</td></tr>`:''}${h.fecha?`<tr><td>Entrega</td><td>${esc(h.fecha)}</td></tr>`:''}${h.rec&&h.rec!=='-'?`<tr><td>Reciclables</td><td>${esc(h.rec)}</td></tr>`:''}${h.mez&&h.mez!=='-'?`<tr><td>Mezclados</td><td>${esc(h.mez)}</td></tr>`:''}</table>`).addTo(hogL[h.tipo])});
+islas.forEach(i=>L.circleMarker([i.lat,i.lon],{pane:'pts',renderer:canvas,radius:7,color:'#fff',weight:2,fillColor:'#e24d8b',fillOpacity:1}).bindPopup(`<h3>Isla de reciclables</h3>${esc(i.name)}${i.hor?'<br>'+esc(i.hor):''}`).addTo(islL));
+munis.forEach(m=>L.polygon(m.rings,{pane:'polys',renderer:canvas,color:'#444',weight:1.6,dashArray:'6 4',fill:false,interactive:false}).addTo(munL));
+
+/* containers + halos + inactivos (rebuilt on filter) */
+const ptsL=L.layerGroup(),inaL=L.layerGroup(),haloL=L.layerGroup();
+const fmtDate=d=>{const t=new Date(refDate.getTime()-d*864e5);return t.toLocaleDateString('es-UY',{day:'numeric',month:'short'})};
+const contPop=o=>{const tl=TL[o.t]||{label:'?',turno:'?'};const g=cellOf(o.lat,o.lon);const dens=g?g.p/0.0625:0;
+ return `<h3>Contenedor ${esc(o.c)} · ${o.pos}</h3><table class="pp"><tr><td>Estado</td><td>${o.ina?'<b>Inactivo</b>':'Activo'}</td></tr><tr><td>Último levante</td><td>${o.d>=99?'sin registro reciente':`hace <b>${o.d} ${o.d===1?'día':'días'}</b> (≈ ${fmtDate(o.d)})`}</td></tr><tr><td>Color</td><td>${CATS[o.cat].l}</td></tr><tr><td>Frecuencia</td><td>${esc(tl.label)}</td></tr><tr><td>Turno</td><td>${esc(tl.turno)}</td></tr><tr><td>Densidad</td><td>${fmt(dens)} hab/km²</td></tr><tr><td>En el halo</td><td>≈ ${fmt(dens*Math.PI*HR*HR/1e6)} hab. (Ø ${HR*2} m)</td></tr></table>`};
+
+/* ---------- filters ---------- */
+const F={cat:new Set([0,1,2,3,4]),freq:new Set(),day:null,turno:new Set(['Matutino','Vespertino','Nocturno']),est:new Set(['a','i']),mun:'',circ:''};
+const freqLabels=[...new Set(TL.map(t=>t.label))];freqLabels.forEach(l=>F.freq.add(l));
+function chip(cont,label,sw,pressed,onclick){const b=document.createElement('button');b.className='chip';b.type='button';b.setAttribute('aria-pressed',pressed);b.innerHTML=(sw?`<span class="sw dot" style="background:${sw}"></span>`:'')+esc(label);b.onclick=()=>{onclick(b);apply()};cont.appendChild(b);return b}
+const toggleSet=(set,v)=>b=>{if(set.has(v))set.delete(v);else set.add(v);b.setAttribute('aria-pressed',set.has(v))};
+CATS.forEach((c,i)=>chip($('fColor'),c.l,c.c,true,toggleSet(F.cat,i)));
+freqLabels.forEach(l=>chip($('fFreq'),l,null,true,toggleSet(F.freq,l)));
+const dayBtns=[1,2,3,4,5,6,0].map(d=>chip($('fDay'),DAYN[d],null,false,b=>{F.day=F.day===d?null:d;dayBtns.forEach(x=>x.setAttribute('aria-pressed',x===b&&F.day!==null))}));
+dayBtns.forEach(b=>b.setAttribute('aria-pressed','true'));
+const refreshDay=()=>dayBtns.forEach((b,k)=>b.setAttribute('aria-pressed',F.day===null||F.day===[1,2,3,4,5,6,0][k]));
+dayBtns.forEach(b=>{const o=b.onclick;b.onclick=()=>{o();refreshDay()}});
+['Matutino','Vespertino','Nocturno'].forEach(t=>chip($('fTurno'),t,TCOL[t],true,toggleSet(F.turno,t)));
+chip($('fEstado'),'Activos',null,true,toggleSet(F.est,'a'));chip($('fEstado'),'Inactivos',null,true,toggleSet(F.est,'i'));
+[...new Set(conts.map(o=>o.mun))].sort().forEach(m=>$('fMun').add(new Option('Municipio '+m,m)));
+const fillCirc=()=>{const s=$('fCirc'),v=F.circ;s.length=1;circs.filter(c=>c.n&&(!F.mun||c.name.split('_')[0]===F.mun)).map(c=>c.name).sort((a,b)=>a.localeCompare(b,'es',{numeric:true})).forEach(n=>s.add(new Option(n,n)));s.value=v};
+fillCirc();
+$('fMun').onchange=e=>{F.mun=e.target.value;F.circ='';fillCirc();apply()};
+$('fCirc').onchange=e=>{F.circ=e.target.value;apply();if(F.circ&&circLayers[F.circ])map.fitBounds(circLayers[F.circ].getBounds(),{maxZoom:16})};
+$('reset').onclick=()=>{F.cat=new Set([0,1,2,3,4]);F.freq=new Set(freqLabels);F.day=null;F.turno=new Set(['Matutino','Vespertino','Nocturno']);F.est=new Set(['a','i']);F.mun='';F.circ='';$('fMun').value='';fillCirc();document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed','true'));apply()};
+
+const pass=o=>{const tl=TL[o.t];if(!tl)return false;if(!F.cat.has(o.cat))return false;if(!F.freq.has(tl.label))return false;if(F.day!==null&&!tl.days.includes(F.day))return false;if(!F.turno.has(tl.turno))return false;if(!F.est.has(o.ina?'i':'a'))return false;if(F.mun&&o.mun!==F.mun)return false;if(F.circ&&o.c!==F.circ)return false;return true};
+let visible=[];
+function apply(){
+ ptsL.clearLayers();inaL.clearLayers();haloL.clearLayers();visible=conts.filter(pass);
+ const zoomR=map.getZoom()>=15?6:map.getZoom()>=13?4.5:3.2;
+ for(const o of visible){const col=CATS[o.cat].c;
+  if(o.ina){L.circleMarker([o.lat,o.lon],{pane:'pts',renderer:canvas,radius:zoomR+2,color:'#191919',weight:2,fillColor:'#ffffff',fillOpacity:1}).bindPopup(()=>contPop(o)).addTo(inaL)}
+  else L.circleMarker([o.lat,o.lon],{pane:'pts',renderer:canvas,radius:zoomR,color:'#fff',weight:.8,fillColor:col,fillOpacity:1}).bindPopup(()=>contPop(o)).addTo(ptsL);
+  if(map.hasLayer(haloL))L.circle([o.lat,o.lon],{pane:'halo',renderer:canvas,radius:HR,stroke:true,color:o.ina?'#191919':col,weight:.6,opacity:.6,fillColor:o.ina?'#999':col,fillOpacity:.14,interactive:false}).addTo(haloL)}
+ const act=visible.filter(o=>!o.ina);
+ $('k1').textContent=fmt(visible.length);$('k2').textContent=fmt(act.filter(o=>o.d>3).length);
+ counts()}
+map.on('zoomend',()=>apply());
+map.on('overlayadd',()=>{});
+
+/* ---------- layer list ---------- */
+const LAYERS=[
+ {k:'pts',l:'Contenedores (color por días sin levantar)',lay:ptsL,sw:'#0aac23',dot:1,on:1},
+ {k:'ina',l:'Contenedores inactivos',lay:inaL,sw:'#ffffff',dot:1,on:1,ring:1},
+ {k:'halo',l:'Halo alrededor de cada contenedor',lay:haloL,sw:'rgba(37,125,224,.25)',dot:1,on:0},
+ {k:'acc',l:'Acumulación por circuito',lay:accL,sw:'#e8663e',on:0},
+ {k:'rec',l:'Recorridos (circuitos por turno)',lay:recL,sw:'#257de0',on:0},
+ {k:'hogP',l:'Hogares Sustentables · intraprediales',lay:hogL.P,sw:HCOL.P,on:1},
+ {k:'hogD',l:'Hogares Sustentables · intradomiciliarios',lay:hogL.D,sw:HCOL.D,on:1},
+ {k:'isl',l:'Islas de reciclables',lay:islL,sw:'#e24d8b',dot:1,on:1},
+ {k:'dens',l:'Densidad de población',lay:densL,sw:'#257de0',on:0},
+ {k:'unc',l:'Población fuera del halo',lay:uncL,sw:'#6a4ce2',on:0},
+ {k:'mun',l:'Límites de municipios',lay:munL,sw:'transparent',on:1},
+ {k:'manz',l:'Manzanas (desde zoom 14)',lay:manzL,sw:'#d9d4c7',on:1},
+ {k:'call',l:'Nombres de calles (desde zoom 15)',lay:callL,sw:'#8a8a8a',on:1}];
+const lc={};
+LAYERS.forEach(o=>{const lab=document.createElement('label');lab.className='lay';
+ lab.innerHTML=`<input type="checkbox" ${o.on?'checked':''}><span class="sw ${o.dot?'dot':''}" style="background:${o.sw};${o.ring?'border:2px solid #191919':''}${o.k==='mun'?'border:1.5px dashed #444':''}"></span><span>${o.l}</span><small></small>`;
+ const cb=lab.querySelector('input');lc[o.k]=lab.querySelector('small');
+ cb.onchange=()=>{if(cb.checked){o.lay.addTo(map)}else map.removeLayer(o.lay);if(o.k==='halo')apply()};
+ if(o.on)o.lay.addTo(map);$('layers').appendChild(lab)});
+function counts(){const act=visible.filter(o=>!o.ina);lc.pts.textContent=fmt(act.length);lc.ina.textContent=fmt(visible.length-act.length);lc.halo.textContent=fmt(visible.length);lc.acc.textContent=circs.filter(c=>c.rings.length).length;lc.rec.textContent=circs.filter(c=>c.rings.length).length;lc.hogP.textContent=hog.filter(h=>h.tipo==='P').length;lc.hogD.textContent=hog.filter(h=>h.tipo==='D').length;lc.isl.textContent=islas.length;lc.mun.textContent=munis.length}
+
+/* ---------- ranking ---------- */
+const top=circs.filter(c=>c.n>=10).sort((a,b)=>b.acc-a.acc).slice(0,10),mx=top[0]?top[0].acc:1;
+$('rank').innerHTML=top.map(c=>`<tr data-c="${esc(c.name)}"><td style="width:70px">${esc(c.name)}</td><td style="width:100%"><div class="bar" style="width:${(c.acc/mx*100).toFixed(1)}%;background:${aCol(c.acc)}"></div></td><td class="n">${c.acc.toFixed(1)} d</td></tr>`).join('');
+$('rank').onclick=e=>{const tr=e.target.closest('tr');if(!tr)return;const c=circBy[tr.dataset.c];$('fCirc').value='';F.circ=tr.dataset.c;F.mun='';$('fMun').value='';fillCirc();$('fCirc').value=F.circ;apply();if(circLayers[c.name])map.fitBounds(circLayers[c.name].getBounds(),{maxZoom:16})};
+
+/* ---------- barrio table ---------- */
+const COLS=[['Barrio','b'],['Población','pop'],['hab/km²','dens'],['Cobertura','pc'],['Cont.','n'],['hab/cont.','hpc'],['Inact.','ina']];
+const calcB=()=>barrios.forEach(b=>{b.cov=HR===25?b.cov25:b.cov50;b.dens=b.area?b.pop/b.area:0;b.pc=b.pop?b.cov/b.pop*100:0;b.hpc=b.n?b.pop/b.n:0});calcB();
+let sortK='pc',sortD=1;
+function drawT(){const rows=[...barrios].sort((a,b)=>sortK==='b'?a.b.localeCompare(b.b,'es')*sortD:(a[sortK]-b[sortK])*sortD);
+ $('btbl').innerHTML='<thead><tr>'+COLS.map(([l,k])=>`<th data-k="${k}">${l}${k===sortK?(sortD>0?' ▴':' ▾'):''}</th>`).join('')+'</tr></thead><tbody>'+rows.map(b=>`<tr><td>${esc(b.b)}</td><td>${fmt(b.pop)}</td><td>${fmt(b.dens)}</td><td>${b.pc.toFixed(0)}%</td><td>${fmt(b.n)}</td><td>${b.n?fmt(b.hpc):'–'}</td><td>${b.ina}</td></tr>`).join('')+'</tbody>'}
+$('btbl').onclick=e=>{const th=e.target.closest('th');if(!th)return;const k=th.dataset.k;if(k===sortK)sortD=-sortD;else{sortK=k;sortD=k==='b'?1:-1}drawT()};
+drawT();
+
+/* ---------- static text ---------- */
+const rd=refDate.toLocaleDateString('es-UY',{day:'numeric',month:'long',year:'numeric'});
+$('refd').textContent=rd;$('refd2').textContent=rd;
+const setK3=()=>{$('k3').textContent=(barrios.reduce((s,b)=>s+b.cov,0)/totPop*100).toFixed(0)+'%'};setK3();
+$('hr').onchange=e=>{HR=+e.target.value;calcB();setK3();drawT();buildGrid();apply()};
+$('nocoord').textContent=fmt(noCoord)+' contenedores del listado no tenían coordenadas en esa fecha y no se dibujan.';
+$('tgl').onclick=()=>{const s=$('side');s.classList.toggle('open');$('tgl').setAttribute('aria-expanded',s.classList.contains('open'))};
+apply();
+window.__ok={conts:conts.length,circs:circs.length,hog:hog.length,islas:islas.length,grid:grid.length,barrios:barrios.length,totPop};
+}
+</script>
+</body>
+</html>

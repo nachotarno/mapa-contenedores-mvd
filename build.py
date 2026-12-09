@@ -220,8 +220,9 @@ def pob2023():
 
 def poblacion():
     j = wfs("imm:oam_zonas_censales", "the_geom,p_tot,barrio85")
-    X, Y, W, B = [], [], [], []
+    X, Y, W, B, Z = [], [], [], [], []
     bnames, barea = [], defaultdict(float)
+    zones = []  # (barrio, geometría en metros) de cada zona con población
     S = 20.0
     for f in j["features"]:
         p = f["properties"]
@@ -253,8 +254,11 @@ def poblacion():
         X.append(gx); Y.append(gy)
         W.append(np.full(len(gx), pop / len(gx)))
         B.append(np.full(len(gx), bi))
-    X, Y, W, B = map(np.concatenate, (X, Y, W, B))
+        Z.append(np.full(len(gx), len(zones)))
+        zones.append((bi, gm))
+    X, Y, W, B, Z = map(np.concatenate, (X, Y, W, B, Z))
     B = B.astype(int)
+    Z = Z.astype(int)
     log(f"población 2011: {len(j['features'])} zonas, {len(X)} puntos, total {W.sum():.0f} hab.")
     # Ajuste al Censo 2023: cada barrio se escala para sumar su población 2023,
     # manteniendo cómo se reparte la gente dentro del barrio según 2011.
@@ -279,7 +283,7 @@ def poblacion():
         W = W * fac[B]
         src = "2023"
         log(f"población ajustada a Censo 2023: total {W.sum():.0f} hab.")
-    return X, Y, W, B, bnames, barea, src
+    return X, Y, W, B, bnames, barea, src, Z, zones
 
 
 # ---------- 4. Hogares Sustentables ----------
@@ -355,7 +359,7 @@ def main():
         log("AVISO: no se pudo actualizar Hogares Sustentables, uso el último guardado:", e)
         H = open(os.path.join(DATA, "H.txt"), encoding="utf-8").read() if os.path.exists(os.path.join(DATA, "H.txt")) else ""
 
-    X, Y, W, Bz, bnames, barea, psrc = poblacion()
+    X, Y, W, Bz, bnames, barea, psrc, Zi, zones = poblacion()
 
     withc = [o for o in conts if o["lon"] is not None and o["lat"] is not None]
     nocoord = len(conts) - len(withc)
@@ -462,6 +466,33 @@ def main():
     safe = lambda s: s.replace("</", "<\\/")
     html = tpl.replace("__DATA_A__", safe(A)).replace("__DATA_H__", safe(H))
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(html)
+
+    # manzanas (zonas censales) con población 2023 estimada y población dentro de los halos
+    zp = np.bincount(Zi, weights=W, minlength=len(zones))
+    z25 = np.bincount(Zi, weights=W * cov[25], minlength=len(zones))
+    z50 = np.bincount(Zi, weights=W * cov[50], minlength=len(zones))
+    lines = ["MZ 1", "|".join(bnames)]
+    for zi, (bi, gm) in enumerate(zones):
+        if zp[zi] < 0.5:
+            continue
+        polys = list(gm.geoms) if gm.geom_type == "MultiPolygon" else [gm]
+        rings = []
+        for pg in polys:
+            ext = pg.exterior.simplify(2.5, preserve_topology=False)
+            pts = [(round(x), round(y)) for x, y in ext.coords]
+            if len(pts) < 4:
+                pts = [(round(x), round(y)) for x, y in pg.exterior.coords]
+            if len(pts) < 4:
+                continue
+            pts = pts[:-1]  # sin repetir el primer punto
+            out = [str(pts[0][0]), str(pts[0][1])]
+            for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+                out += [str(bx - ax), str(by - ay)]
+            rings.append(" ".join(out))
+        if rings:
+            lines.append(f"{bi};{round(zp[zi])};{round(z25[zi])};{round(z50[zi])};{round(gm.area)};{'|'.join(rings)}")
+    open(os.path.join(SITE, "manzanas.txt"), "w", encoding="utf-8").write("\n".join(lines))
+    log(f"manzanas: {len(lines) - 2} con población, archivo de {sum(map(len, lines)) // 1024} KB")
     log(f"listo: {len(withc)} contenedores con ubicación, {nocoord} sin ubicación, página de {len(html) // 1024} KB")
 
 

@@ -19,6 +19,7 @@
 html,body{height:100%;margin:0}
 body{background:var(--plane);color:var(--ink);font:14px/1.45 "Public Sans",system-ui,sans-serif;overflow:hidden}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.munlbl{background:none;border:0}.munlbl div{position:absolute;transform:translate(-50%,-50%);text-align:center;white-space:nowrap;color:#333;font-size:12px;line-height:1.25;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;pointer-events:none}.munlbl b{display:block;font-size:13px;font-weight:600}.munlbl span{font-size:11px;color:#555}
 </style>
 </head>
 <body>
@@ -959,6 +960,7 @@ const cvOf=g=>HR===25?g.cv25:g.cv50;
 /* ---------- parse hogares ---------- */
 const decRing=g=>{const v=g.split(' ').map(Number);let x=0,y=0;const pts=[];for(let i=0;i<v.length;i+=2){x+=v[i];y+=v[i+1];pts.push([y/1e5,x/1e5])}return pts};
 const hog=[],islas=[],munis=[];
+const MUN_NOM={A:'Cerro, La Teja, Paso de la Arena',B:'Centro, Ciudad Vieja, Cordón',C:'Prado, Aguada, Reducto',CH:'Pocitos, Punta Carretas, Buceo',D:'Casavalle, Piedras Blancas, Cerrito',E:'Malvín, Carrasco, Punta Gorda',F:'Maroñas, Punta de Rieles, Flor de Maroñas',G:'Colón, Sayago, Peñarol'};
 for(const l of $('dH').textContent.trim().split('\n')){if(!l.trim())continue;const p=l.split(';');const t=p[0];
  if(t==='M')munis.push({name:p[1].replace('Límites del ',''),rings:p[2].split('|').map(decRing)});
  else if(t==='I'){const v=p[3].split(' ').map(Number);islas.push({name:p[1],hor:p[2],lat:v[1]/1e5,lon:v[0]/1e5})}
@@ -1111,7 +1113,9 @@ const HCOL={P:'#008a17',D:'#00b894'};
 hog.forEach(h=>{const tipo=h.tipo==='P'?'Hogares intraprediales':'Hogares intradomiciliarios';
  L.polygon(h.rings,{pane:'polys',renderer:canvas,color:HCOL[h.tipo],weight:1.5,fillColor:HCOL[h.tipo],fillOpacity:.35}).bindPopup(`<h3>${esc(h.name)}</h3><table class="pp"><tr><td>Tipo</td><td>${tipo}</td></tr>${h.hogares?`<tr><td>Hogares</td><td>${esc(h.hogares)}</td></tr>`:''}${h.ret?`<tr><td>Contenedores retirados</td><td>${esc(h.ret)}</td></tr>`:''}${h.fecha?`<tr><td>Entrega</td><td>${esc(h.fecha)}</td></tr>`:''}${h.rec&&h.rec!=='-'?`<tr><td>Reciclables</td><td>${esc(h.rec)}</td></tr>`:''}${h.mez&&h.mez!=='-'?`<tr><td>Mezclados</td><td>${esc(h.mez)}</td></tr>`:''}</table>`).addTo(hogL[h.tipo])});
 islas.forEach(i=>L.circleMarker([i.lat,i.lon],{pane:'pts',renderer:canvas,radius:7,color:'#fff',weight:2,fillColor:'#e24d8b',fillOpacity:1}).bindPopup(`<h3>Isla de reciclables</h3>${esc(i.name)}${i.hor?'<br>'+esc(i.hor):''}`).addTo(islL));
-munis.forEach(m=>L.polygon(m.rings,{pane:'polys',renderer:canvas,color:'#444',weight:1.6,dashArray:'6 4',fill:false,interactive:false}).addTo(munL));
+munis.forEach(m=>{const pg=L.polygon(m.rings,{pane:'polys',renderer:canvas,color:'#444',weight:1.6,dashArray:'6 4',fill:false,interactive:false}).addTo(munL);const l=m.name.replace('Municipio ','');
+ const rg=m.rings.map(r=>Array.isArray(r[0][0])?r[0]:r).reduce((x,y)=>y.length>x.length?y:x);let A=0,cx=0,cy=0;for(let i=0,j=rg.length-1;i<rg.length;j=i++){const p=rg[i],q=rg[j],f=(q[1]*p[0]-p[1]*q[0]);A+=f;cx+=(q[1]+p[1])*f;cy+=(q[0]+p[0])*f}
+ L.marker(A?[cy/(3*A),cx/(3*A)]:pg.getBounds().getCenter(),{interactive:false,keyboard:false,icon:L.divIcon({className:'munlbl',iconSize:null,html:'<div style="margin-left:'+({B:-55,CH:50}[l]||0)+'px;margin-top:'+({B:12,CH:-8}[l]||0)+'px"><b>Municipio '+esc(l)+'</b><span>'+esc(MUN_NOM[l]||'')+'</span></div>'})}).addTo(munL)});
 
 /* containers + halos + inactivos (rebuilt on filter) */
 const ptsL=L.layerGroup(),inaL=L.layerGroup(),haloL=L.layerGroup();
@@ -1132,7 +1136,7 @@ const refreshDay=()=>dayBtns.forEach((b,k)=>b.setAttribute('aria-pressed',F.day=
 dayBtns.forEach(b=>{const o=b.onclick;b.onclick=()=>{o();refreshDay()}});
 ['Matutino','Vespertino','Nocturno'].forEach(t=>chip($('fTurno'),t,TCOL[t],true,toggleSet(F.turno,t)));
 chip($('fEstado'),'Activos',null,true,toggleSet(F.est,'a'));chip($('fEstado'),'Inactivos',null,true,toggleSet(F.est,'i'));
-[...new Set(conts.map(o=>o.mun))].sort().forEach(m=>$('fMun').add(new Option('Municipio '+m,m)));
+[...new Set(conts.map(o=>o.mun))].sort().forEach(m=>$('fMun').add(new Option('Municipio '+m+(MUN_NOM[m]?' · '+MUN_NOM[m]:''),m)));
 const fillCirc=()=>{const s=$('fCirc'),v=F.circ;s.length=1;circs.filter(c=>c.n&&(!F.mun||c.name.split('_')[0]===F.mun)).map(c=>c.name).sort((a,b)=>a.localeCompare(b,'es',{numeric:true})).forEach(n=>s.add(new Option(n,n)));s.value=v};
 fillCirc();
 $('fMun').onchange=e=>{F.mun=e.target.value;F.circ='';fillCirc();apply()};

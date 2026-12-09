@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Instalar dependencias
-        run: pip install requests numpy scipy shapely
+        run: pip install requests numpy scipy shapely openpyxl
       - name: Bajar datos y armar la página
         run: python build.py
       - name: Guardar los datos del día en el repositorio

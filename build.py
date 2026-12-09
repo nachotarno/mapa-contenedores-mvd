@@ -3,7 +3,8 @@
 Fuentes:
   - Levantes de contenedores (catálogo de datos abiertos, Intendencia de Montevideo)
   - Circuitos de recolección vigentes con turno (GeoServer de la Intendencia)
-  - Zonas censales con población, Censo 2011 (GeoServer de la Intendencia)
+  - Zonas censales con población, Censo 2011 (GeoServer de la Intendencia), ajustadas a la
+    población 2023 por barrio (INE, Censo 2023, cuadro 15)
   - Programa Hogares Sustentables (mapa de Google My Maps publicado por la Intendencia)
 
 Salida: data/A.txt, data/H.txt y _site/index.html (template.html con los datos adentro).
@@ -17,6 +18,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 from collections import defaultdict
 from xml.etree import ElementTree as ET
 
@@ -33,6 +35,7 @@ CKAN = "https://catalogodatos.gub.uy/api/3/action/package_show"
 LEVANTES_ID = "intendencia-montevideo-informacion-de-levantes-de-contenedores-domiciliarios"
 WFS = "https://geoserver.montevideo.gub.uy/geoserver/wfs"
 KML = "https://www.google.com/maps/d/kml?mid=1IkgKWP0tyeHbtZVii11NnU0tiJc3aNc&forcekml=1"
+INE_BARRIOS = "https://www5.ine.gub.uy/documents/CENSO%202023/Tabulados/Personas/Cuadro_15_CAR_2023.xlsx"
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
 SITE = os.path.join(HERE, "_site")
@@ -179,7 +182,42 @@ def circuitos():
     return TL, circ, turno_rec
 
 
-# ---------- 3. población (Censo 2011) ----------
+# ---------- 3. población ----------
+def norm(s):
+    s = unicodedata.normalize("NFKD", fix_text(str(s))).encode("ascii", "ignore").decode()
+    return re.sub(r"[^A-Z0-9]+", " ", s.upper()).strip()
+
+
+def pob2023():
+    """Población 2023 por barrio (INE, Censo 2023, cuadro 15). Si falla, usa la copia guardada."""
+    cache = os.path.join(DATA, "poblacion_barrios_2023.csv")
+    try:
+        if TEST:
+            raw = open(os.path.join(TEST, "barrios2023.xlsx"), "rb").read()
+        else:
+            raw = get(INE_BARRIOS).content
+        import openpyxl
+        ws = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True).active
+        out = {}
+        for row in ws.iter_rows(values_only=True):
+            if len(row) < 2:
+                continue
+            a, b = row[0], row[1]
+            if isinstance(a, str) and isinstance(b, (int, float)) and norm(a) not in ("TOTAL", "SIN DATO DE BARRIO"):
+                out[norm(a)] = float(b)
+        if len(out) < 55:
+            raise RuntimeError(f"el cuadro de barrios vino con {len(out)} filas")
+        with open(cache, "w", encoding="utf-8") as f:
+            f.write("barrio,poblacion_2023\n" + "".join(f"{k},{v:.0f}\n" for k, v in sorted(out.items())))
+        return out
+    except Exception as e:
+        log("AVISO: no se pudo bajar la población 2023 por barrio:", e)
+        if os.path.exists(cache):
+            rows = open(cache, encoding="utf-8").read().splitlines()[1:]
+            return {r.rsplit(",", 1)[0]: float(r.rsplit(",", 1)[1]) for r in rows if r}
+        return None
+
+
 def poblacion():
     j = wfs("imm:oam_zonas_censales", "the_geom,p_tot,barrio85")
     X, Y, W, B = [], [], [], []
@@ -216,8 +254,32 @@ def poblacion():
         W.append(np.full(len(gx), pop / len(gx)))
         B.append(np.full(len(gx), bi))
     X, Y, W, B = map(np.concatenate, (X, Y, W, B))
-    log(f"población: {len(j['features'])} zonas, {len(X)} puntos, total {W.sum():.0f} hab.")
-    return X, Y, W, B.astype(int), bnames, barea
+    B = B.astype(int)
+    log(f"población 2011: {len(j['features'])} zonas, {len(X)} puntos, total {W.sum():.0f} hab.")
+    # Ajuste al Censo 2023: cada barrio se escala para sumar su población 2023,
+    # manteniendo cómo se reparte la gente dentro del barrio según 2011.
+    src = "2011"
+    p23 = pob2023()
+    if p23:
+        p11 = np.bincount(B, weights=W, minlength=len(bnames))
+        tot23 = sum(p23.values())
+        city = tot23 / p11.sum()
+        fac = np.ones(len(bnames))
+        sin = []
+        for i, b in enumerate(bnames):
+            v = p23.get(norm(b))
+            if v is not None and p11[i] > 0:
+                fac[i] = v / p11[i]
+            else:
+                fac[i] = city
+                if p11[i] > 0:
+                    sin.append(b)
+        if sin:
+            log("AVISO: barrios sin dato 2023 (se usa el ajuste promedio de la ciudad):", sin)
+        W = W * fac[B]
+        src = "2023"
+        log(f"población ajustada a Censo 2023: total {W.sum():.0f} hab.")
+    return X, Y, W, B, bnames, barea, src
 
 
 # ---------- 4. Hogares Sustentables ----------
@@ -293,7 +355,7 @@ def main():
         log("AVISO: no se pudo actualizar Hogares Sustentables, uso el último guardado:", e)
         H = open(os.path.join(DATA, "H.txt"), encoding="utf-8").read() if os.path.exists(os.path.join(DATA, "H.txt")) else ""
 
-    X, Y, W, Bz, bnames, barea = poblacion()
+    X, Y, W, Bz, bnames, barea, psrc = poblacion()
 
     withc = [o for o in conts if o["lon"] is not None and o["lat"] is not None]
     nocoord = len(conts) - len(withc)
@@ -378,7 +440,7 @@ def main():
           f"{bn[i][0]}:{bn[i][1]}:{bn[i][2]}:{round(b25[i])}" for i in order]
 
     A = "\n".join([
-        f"REF {ref:%Y-%m-%d %H:%M} NOCOORD {nocoord}",
+        f"REF {ref:%Y-%m-%d %H:%M} NOCOORD {nocoord} POB {psrc}",
         "##TL", *TL,
         "##CIRC", *circ_lines,
         "##CC", ",".join(CC),

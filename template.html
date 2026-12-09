@@ -120,7 +120,7 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}
   <div class="lbl" id="ulbl">Personas por km² que viven fuera del halo</div>
   <div class="steps" id="uleg"></div>
   <div class="row"><label class="lbl" for="uop" style="margin:0">Opacidad</label><input type="range" id="uop" min="20" max="100" value="80" style="flex:1"></div>
-  <p class="note">Superficie suavizada a partir de celdas de 250 m armadas con las zonas censales (Censo 2011). Pasá el mouse por el mapa para ver el valor de cada lugar. Conviene prender una sola de las dos capas a la vez.</p>
+  <p class="note">Superficie suavizada a partir de celdas de 250 m armadas con las zonas censales (<span id="psrc"></span>). Pasá el mouse por el mapa para ver el valor de cada lugar. Conviene prender una sola de las dos capas a la vez.</p>
  </div>
 
  <div class="sec"><details><summary>Tabla por barrio</summary>
@@ -131,7 +131,7 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}
   <p class="note">Contenedores, último levante e inactivos: <a href="https://catalogodatos.gub.uy/dataset/intendencia-montevideo-informacion-de-levantes-de-contenedores-domiciliarios">Información de levantes de contenedores domiciliarios</a> (foto del <span id="refd2"></span>). <span id="nocoord"></span><br>
   Circuitos y frecuencias: GeoServer de la Intendencia (capa de zonas de recorrido vigentes con turno).<br>
   Hogares Sustentables e islas: mapa de alcance del <a href="https://montevideo.gub.uy/tipo/area-tematica/ambiente/limpieza/programa-hogares-sustentables">Programa Hogares Sustentables</a>.<br>
-  Población: zonas censales del Censo 2011 (GeoServer de la Intendencia), repartida dentro de cada zona y agregada en celdas de 250 m.<br>
+  Población: <span id="psrc2"></span><br>
   Ranking y criterios de color: <a href="https://montevidata.montevideo.gub.uy/ambiental/ranking-de-contenedores">Montevidata – Ranking de contenedores</a>.<br>
   Halo: círculo de 50 m de diámetro (radio 25 m) alrededor de cada contenedor; se puede cambiar a radio 50 m. La cobertura se estima con puntos cada 20 m, por lo que es aproximada.<br>Los datos se actualizan solos todos los días a las 7:00 (hora de Montevideo).</p></details></div>
 </aside>
@@ -152,7 +152,7 @@ const $=id=>document.getElementById(id);
 const sec={};let cur=null,head='';
 for(const line of $('dA').textContent.trim().split('\n')){if(line.startsWith('##')){cur=line.slice(2);sec[cur]=[];continue}if(cur)sec[cur].push(line);else head=line}
 const ref=head.match(/REF (\S+ \S+)/)[1];const noCoord=+(head.match(/NOCOORD (\d+)/)||[0,0])[1];
-const refDate=new Date(ref.replace(' ','T')+':00');
+const refDate=new Date(ref.replace(' ','T')+':00');const pob=(head.match(/POB (\d+)/)||[0,'2011'])[1];
 const DAYN=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
 function parseTurno(s){
  const u=s.toUpperCase();let days,label;
@@ -380,6 +380,8 @@ drawT();
 /* ---------- static text ---------- */
 const rd=refDate.toLocaleDateString('es-UY',{day:'numeric',month:'long',year:'numeric'});
 $('refd').textContent=rd;$('refd2').textContent=rd;
+$('psrc').textContent=pob==='2023'?'Censo 2023 por barrio, repartido según zonas censales 2011':'Censo 2011';
+$('psrc2').textContent=pob==='2023'?'Censo 2023 del INE (población por barrio, cuadro 15). Dentro de cada barrio la gente se reparte según las zonas censales del Censo 2011 (GeoServer de la Intendencia), porque el INE todavía no publica la población 2023 por zona. Después se agrega en celdas de 250 m.':'zonas censales del Censo 2011 (GeoServer de la Intendencia), repartida dentro de cada zona y agregada en celdas de 250 m.';
 const setK3=()=>{$('k3').textContent=(barrios.reduce((s,b)=>s+b.cov,0)/totPop*100).toFixed(0)+'%'};setK3();
 $('hr').onchange=e=>{HR=+e.target.value;calcB();setK3();drawT();buildGrid();apply()};
 $('nocoord').textContent=fmt(noCoord)+' contenedores del listado no tenían coordenadas en esa fecha y no se dibujan.';

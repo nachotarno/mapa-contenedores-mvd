@@ -1,0 +1,530 @@
+M;Límites del Municipio A;-5625598 -3489948 4 2 -9 6 5 -8|-5625603 -3489939 -11 48 89 -18 -70 20 73 11 -53 74 311 161 494 58 -17 -61 237 83 62 -52 19 107 91 -13 -84 31 -42 351 17 75 134 17 -130 -16 64 67 -13 115 -60 -3 157 67 -161 0 53 145 -82 67 13 155 138 120 -42 101 -257 58 -95 308 68 133 534 162 361 -137 205 -249 498 -136 -248 100 67 122 298 -107 282 357 -8 132 304 498 572 145 191 235 1 185 619 473 422 148 296 10 58 102 -4628 2645 -104 71 122 108 -676 466 -417 -344 -314 439 163 58 10 191 266 103 -90 328 -1204 -255 -3958 2113 232 171 -478 195 -734 1048 -1301 197 -1106 -256 -403 65 -603 -153 -145 -305 137 -153 -19 -183 -245 -114 -47 -78 136 -43 -89 -164 -273 45 -217 -114 -56 -272 82 -35 -313 50 -2 -58 -485 -31 46 54 -349 -14 -565 141 -353 -59 -623 48 -114 -69 69 -64 -62 -138 -493 -339 -335 -138 -316 -17 -312 -237 -164 -27 116 -195 -239 -154 26 -135 -150 -240 -181 47 113 -72 -38 -115 -421 -58 -36 -127 -362 -132 49 -84 -145 -185 -167 55 -149 -38 -507 -437 -480 -116 64 -53 -20 -215 198 -24 -97 -105 125 -155 -53 -101 347 -74 12 -137 158 -113 -53 -15 311 10 252 -178 258 -60 355 58 185 -170 999 -74 186 -195 358 60 569 -204 103 -90 -24 -299 96 -82 360 -180 201 51 144 -67 20 -482 501 -154 -132 -237 87 18 243 -165 658 -82 -17 -224 165 13 123 -101 252 108 291 -162 326 83 150 -141 -116 -179 184 21 145 -174 -80 124 91 6 -18 134 82 -111 -65 142 69 130 133 -164 170 0 53 -163 202 -78 108 -21 188 97 276 -71 22 -154 91 31 28 -100 390 -190 111 -352 -106 -54 224 -257 85 -4 -109 -148 74 -83 -176 -214 8 -99 291 -166 -153 -199 694 -145 160 -214 279 -40 144 -99 41 -129 266 -138 17 -140 259 -210 -6 -63 -180 -60 -28 -178 91 -77 19 71 98 -3 69 -77 212 -5 40 214 97 -45 128 128 -296 137 87 199 57 -13 34 210 180 47 59 -77 65 24 175 226 534 164 378 17 329 -288 253 172 91 -155 166 -88 -227 -235 304 -106 206 34 -156 189 307 329 254 -28 36 -101 151 74 155 -307 -141 -139 -67 34 231 -193 205 -83 150 332 132 64 196 -20 163 -124 -53 -145 342 -159 216 26 161 -64 167 -145 -69 -166 171 -29 267 30 -117 38 118 68 -74 126 83 35 -133 -26 -23 57 78 -5 -156 299 50 72 204 -2
+M;Límites del Municipio B;-5616555 -3488939 83 153 -1624 -138 -42 -134 -436 -91 15 102 -222 46 -50 -96 -1132 -82 117 -98 -215 -130 229 -511 -627 -159 -289 180 -150 -63 251 -175 -505 -153 -316 154 155 -321 -93 -29 -307 193 -586 -300 112 -160 138 63 253 -62 -203 -18 -37 -87 128 -205 125 7 31 -85 -544 -200 808 257 434 -131 640 175 377 -53 69 -162 586 -17 861 -332 545 122 139 -48 55 71 630 -20 151 -312 -303 -198 108 -111 -48 -29 128 -42 -159 -264 79 -36 -101 -29 95 26 108 -93 478 -113 480 -376 -419 4114
+M;Límites del Municipio C;-5619156 -3484653 -165 -36 -248 -423 -354 -121 -117 -210 -182 -96 -54 -237 -326 -26 -416 -144 -627 -480 1 -182 -166 -216 -540 -132 -205 -267 38 -135 118 -31 -46 -124 58 121 320 -81 147 -202 -53 -163 -113 12 -58 -151 122 -42 -67 -175 -491 53 423 -98 113 43 230 646 239 -55 82 188 363 -152 295 -263 329 -149 324 -268 -21 -121 206 82 65 -163 -153 -171 13 -162 -214 58 -238 -140 49 -121 289 -121 -10 -191 216 131 1149 64 50 96 222 -46 -15 -102 435 91 42 134 1625 138 152 253 1195 867 -3748 2942 -283 78
+M;Límites del Municipio CH;-5615525 -3487930 -795 -610 -235 -406 439 -4095 59 11 -93 -59 104 -17 27 -114 -98 -71 -195 13 84 -3 -21 -51 -145 80 224 -187 -86 -46 140 -2 -47 -131 99 20 14 -207 70 22 -1 216 123 224 -23 183 89 18 -62 10 82 210 -60 14 201 67 -135 -9 -15 70 199 1 -25 54 300 205 208 -24 -41 -41 163 88 -135 -22 119 42 -139 40 -25 131 634 344 7 80 -275 -8 -47 73 30 235 164 235 544 310 271 -190 264 83 331 -82 249 88 -1 133 222 97 -223 -85 27 138 -37 -93 -12 103 -91 -110 36 113 -139 -144 9 70 -106 10 132 360 68 40 311 -132 210 37 -58 -341 88 229 91 -16 -84 3 50 53 -83 78 345 216 -75 172 143 166 -1633 1383 -403 -23 -562 -201 -765 952
+M;Límites del Municipio D;-5614249 -3471416 -673 -571 -498 -122 -214 -157 -292 116 -104 -396 -424 -206 -228 -312 -202 -1087 -273 -385 -16 -433 -161 -143 -205 -38 -169 -271 42 -117 -264 -94 -42 -154 148 -192 -54 -150 62 -75 -87 -87 -371 -4 -374 -138 -256 116 -140 -20 -163 -306 -120 -17 -62 -106 562 -474 11 -182 -270 -249 -47 -469 98 -260 -81 -196 66 -172 -102 -165 215 -303 484 -422 -205 -444 262 -267 -55 -101 177 -74 -306 -316 210 -138 24 -120 -235 -176 17 -270 -213 -338 -11 -219 259 -209 57 -355 174 -97 108 -202 -159 -351 214 -371 -45 -118 -155 -35 55 -136 -309 -277 -32 -253 -252 -207 3748 -2942 -400 -257 279 -270 1652 978 181 609 -209 94 -725 621 -95 559 -1114 685 1460 1767 461 2913 917 115 1591 787 468 15 59 156 1736 877 71 110 -154 -118 -158 40 -333 412 -162 -87 -233 140 68 231 -144 118 72 122 -158 127 273 148 12 139 234 223 -109 191 196 77 69 145 -251 368 -204 -69 -171 107 -67 96 38 196 -196 189 -250 109 -181 -18 -34 -122 -84 -9 -354 117 -169 -40 -309 238 -424 -12 -109 335 80 102 -32 310 -190 285 -313 20 -150 160 58 434 237 197 104 281 -122 253 -52 613 -377 215 -861 29 -195 210 -351 -4
+M;Límites del Municipio E;-5605707 -3486850 -285 184 -983 -343 -1107 8 -1423 -229 -728 57 -580 184 -1776 -347 -630 -22 -306 214 -1721 -1056 486 -682 562 201 402 23 1634 -1383 354 193 273 37 97 -60 111 89 407 58 691 -63 114 -102 -50 -83 71 -9 306 282 207 -44 506 199 192 -96 50 73 314 -9 211 -227 92 -247 158 14 272 209 231 32 252 -47 77 -88 -62 -30 140 -76 227 121 177 -70 285 15 623 539 497 313 3699 1706 -351 -84 -1058 -474 -444 185 -179 550 -324 122 -191 239 -560 121 -452 -202 -508 105
+M;Límites del Municipio F;-5605459 -3476030 -482 -928 -371 58 -158 102 -28 147 -144 53 -126 -209 -160 -28 29 -114 -161 -322 -481 93 -129 -257 -636 -247 53 -147 -212 28 -328 -113 -71 -110 -1736 -877 -59 -156 -468 -15 -1591 -787 -917 -115 -461 -2913 -1460 -1767 1114 -685 95 -559 727 -623 209 -75 -114 -548 306 -214 663 26 1727 342 1057 -248 1713 239 1056 -14 1011 347 -93 71 35 151 417 429 8 399 203 423 -83 2544 313 496 -101 543 554 837 255 202 365 -6 104 77 -148 152 156 200 -135 116 -6 208 88 95 185 10 9 91 -36 50 -255 -35 75 106 -213 288 135 129 221 -16 -66 131 283 292 19 270 190 44 256 -62 -48 235 168 -20 192 84 33 168 -20 250 -154 8 16 152 -245 124 -148 476 -235 176 -1 152 -134 41 -29 186 -623 128 -168 236 -382 -144 -424 149
+M;Límites del Municipio G;-5631370 -3470265 -199 81 -206 -102 -685 66 -251 -216 -354 -675 -600 -462 -335 242 -218 17 -430 -588 -93 -250 -342 -172 -242 -289 77 -99 121 17 12 -80 203 34 80 -207 158 -38 84 -146 -85 -80 109 -18 -104 -119 -72 93 -54 -41 250 -130 -25 -244 84 -108 271 -103 165 -146 -28 -80 98 -26 -273 -329 417 -272 -132 10 54 -167 58 12 -88 -151 129 -169 -95 -213 -67 70 -66 -289 -255 -260 -148 39 -91 -199 62 -348 257 -551 25 -647 -357 -557 -317 -192 403 -65 1106 256 1295 -195 724 -1033 494 -212 -232 -171 3958 -2113 1080 272 132 -21 82 -324 -266 -103 -10 -191 -163 -58 314 -439 417 344 676 -466 -122 -108 104 -71 4628 -2645 10 129 198 118 104 200 375 138 240 416 165 36 247 -96 206 148 95 101 44 272 287 240 -58 130 185 69 12 150 -211 301 159 355 -108 202 -174 97 -57 355 -259 209 11 219 213 338 -17 270 235 176 -24 120 -210 138 306 316 -177 74 55 101 -231 181 -36 135 213 388 -487 429 -215 303 102 165 -66 172 81 196 -98 260 48 472 269 246 -11 182 -562 478 62 102 120 17 163 306 140 20 250 -116 380 138 400 20 52 282 -150 206 42 154 267 98 -45 113 169 271 205 38 161 143 16 433 273 385 133 644 -47 125 -300 199 67 246 -251 257 34 178 -170 246 22 228 -101 72 -203 -2 -391 -202 -599 -28 -101 -61 -372 110 -127 -111 -49 -257 -241 -154 -298 -76 -436 -306 -189 -356 39 -104 -281 -305 -79 -292 -393 -241 15 -305 -252 -195 -209 -515 -285 -328 144 -291 -292 -250 -15 -295 -407 -100 -141 -142 -149 -27 -3 -126 -303 -98 -251 147 -130 340 -572 244 -340 257 -122 -39 -142 123 -337 42 -51 154 -529 340 -568 48 -113 -95 -468 343 -310 15 -405 641 209 501 -318 118 -231 -28 10 376 -111 125 -105 664 -188 84 -126 208 -320 72 -199 186 102 49 -40 102 -204 158 -242 -78 -288 112 -236 573 -149 132 -262 80 -35 166 -170 19 -2 127 -286 12 -196 87 -78 290 -338 -174 -115 227
+P;Cooperativa COPROVI II;40;;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635304 -3478746 51 -75 87 40 -51 74 -87 -39
+P;Complejo Habitacional 82;82;;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635111 -3478858 -55 77 -50 -23 14 -18 -37 -27 38 -51 90 42
+P;Complejo Habitacional Santiago Vázquez;49;;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635263 -3478876 33 15 -26 37 -33 -15 26 -37
+P;Edificio Los Olímpicos;11;;22/11/2025;Viernes a partir de las 7 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5624680 -3489271 5 -24 32 5 -5 24 -32 -5
+P;Cooperativa Grecia 3321;14;;22/11/2025;Viernes - turno matutino;Lunes, jueves y sábados - turno vespertino;-5624834 -3489165 45 6 -2 10 -46 -6 3 -10
+P;Cooperativa Grecia 3328;4;;22/11/2025;Viernes - turno matutino;Lunes, jueves y sábados - turno vespertino;-5624732 -3489131 -53 -7 2 -10 53 8 -2 9
+P;Edificio San Martín;23;;22/11/2025;Viernes a partir de las 7 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5624866 -3488750 -31 -5 3 -16 -22 -4 2 -9 54 8 -6 26
+P;Cooperativa Centro América 1745;65;;22/11/2025;Viernes a partir de las 7 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5624935 -3488943 4 -20 27 4 -4 20 -27 -4
+P;Cooperativa Chile 3424;65;;22/11/2025;Viernes a partir de las 7 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5624923 -3489002 41 6 -4 13 -39 -6 2 -13
+P;Cooperativa Chile 3430;65;;22/11/2025;Viernes a partir de las 7 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5624925 -3488989 27 4 -3 12 -27 -4 3 -12
+P;Cooperativa Chile 3440;65;;22/11/2025;Viernes a partir de las 7 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5624928 -3488977 27 4 -3 14 -27 -4 3 -14
+P;Edificio Chile 3319;;;22/11/2025;Viernes a partir de las 7 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5624921 -3489177 2 -11 32 4 -3 12 -31 -5
+P;Cooperativa COVICEN;50;1;27/12/2025;Martes a partir de las 7 h.;Lunes y jueves a partir de las 7 h.;-5626906 -3487898 25 -112 103 25 218 11 -23 116 -323 -40
+P;Cooperativa 1° de Febrero;50;1;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625163 -3484738 51 49 29 51 -40 23 -84 -104 44 -19
+P;Cooperativa Covijuntos 2011;46;1;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625121 -3484700 -42 -38 -36 -59 51 -23 69 87 -42 33
+P;Cooperativa COVISIN;28;1;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625278 -3484599 -16 -80 51 -6 14 79 -49 7
+P;Cooperativa COVI 19 Sueños;26;1;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625310 -3484679 -15 -79 67 -17 16 87 -68 9
+P;Cooperativa 19 de Abril;61;3;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625199 -3484567 169 -94 25 40 -162 93 -32 -39
+P;Cooperativa Covisueños 2011;39;1;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625240 -3484687 78 20 39 52 -43 23 -36 -41 -30 -10 -8 -44
+P;Complejo Habitacional 66;92;;11/04/2026;Jueves a partir de las 7 h.;Lunes y jueves a partir de las 7 h.;-5623233 -3486832 80 -65 78 63 -78 67 -80 -65
+P;Complejo Habitacional 53 (SO53);152;3;05/07/2022;Martes, jueves y sábados - turno matutino;Martes y viernes a partir de las 7 h.;-5622800 -3486865 -72 59 -33 -28 66 -61 39 30|-5622796 -3486862 32 26 -71 58 -32 -25 71 -59|-5622793 -3486872 -37 -31 74 -59 36 28 -73 62|-5622756 -3486842 -34 -28 74 -61 32 31 -72 58
+P;Cooperativa COPRO 96;50;1;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5623159 -3484170 11 -41 84 14 54 -41 24 81 -104 59 -23 -25 10 -36 -56 -11
+P;Cooperativa COVITINM;34;1;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5623003 -3484271 65 -35 66 81 -61 36 -70 -82
+P;Cooperativa 9 de Diciembre;14;1;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5622994 -3484277 -38 -45 53 -31 41 47 -56 29
+P;Cooperativa 27 de Enero;23;1;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5622977 -3484354 76 -43 37 44 -74 44 -39 -45
+P;Cooperativa TEBELPA III;70;2;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5622938 -3484309 106 -62 66 85 -104 60 -68 -83
+P;Cooperativa COVIFUM 1;36;;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5622708 -3484316 -56 29 -70 -89 56 -27 70 87
+P;Cooperativa ITACUMBU;20;1;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5622738 -3484353 62 -45 40 44 -72 38 -30 -37
+P;Cooperativa ARIPUCA;28;;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5622707 -3484435 -95 41 -36 -40 90 -49 41 48
+P;Cooperativa Un Lugar Para Todos;50;;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5622843 -3484504 -39 22 -41 -49 37 -20 -34 -40 27 -15 101 73 -20 11 41 48 -22 12 -50 -42
+P;Cooperativa COAVINP;65;3;02/05/2026;Lunes a partir de las 7.30 h.;Lunes y viernes a partir de las 7.30 h.;-5622699 -3484428 -47 -56 225 -125 45 57 -223 124
+P;Complejo Colectiva 4;72;1;02/05/2026;Lunes a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5622736 -3485192 -72 40 -54 -66 70 -38 56 64
+P;Cooperativa COVITEJA 25;29;1;24/08/2026;Jueves a partir de las 14.30 h.;Miércoles y sábados a partir de las 9 h.;-5624493 -3483993 -68 -59 56 -32 12 91
+P;Cooperativa ARTEABITA;21;1;24/08/2026;Jueves a partir de las 14.30 h.;Miércoles y sábados a partir de las 9 h.;-5624497 -3484190 -10 99 -52 -65 62 -34
+P;Cooperativa COVI 24 de Marzo;30;;10/11/2026;Sábados a partir de las 14 h.;Martes y viernes a partir de las 14 h.;-5626407 -3486010 -17 -57 75 8 -8 54 -50 -5
+P;Cooperativa Mesa 4;301;10;17/11/2026;Martes a partir de las 8 h.;Miércoles y sábados a partir de las 8 h.;-5625612 -3483864 -114 -123 -54 33 -97 -99 212 -144 210 233 -157 100
+P;Complejo Zapicán;396;9;18/06/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5618944 -3488089 -171 88 -9 25 -116 -24 52 -199 244 110
+P;Edificio Altos del Libertador;500;8;29/08/2026;Jueves a partir de las 14.30 h.;Miércoles y sábados a partir de las 14 h.;-5618472 -3488809 111 -41 44 76 -110 42 -45 -77
+P;Cooperativa La Fuga;50;1;29/08/2026;Jueves a partir de las 14.30 h.;Miércoles y sábados a partir de las 14 h.;-5618209 -3488590 -22 -41 41 -15 22 42 -41 14
+P;Cooperativa COVILIBRES;50;1;29/08/2026;Jueves a partir de las 14.30 h.;Miércoles y sábados a partir de las 14 h.;-5618149 -3488659 32 35 -39 16 -24 -39 31 -12
+P;Cooperativa COVIGOES I;18;;29/08/2026;Jueves a partir de las 14.30 h.;Miércoles y sábados a partir de las 14 h.;-5618345 -3488585 -20 -35 19 -7 18 35 -17 7
+P;Cooperativa COVIGOES II;20;;29/08/2026;Jueves a partir de las 14.30 h.;Miércoles y sábados a partir de las 14 h.;-5618336 -3488610 -10 -17 50 -18 10 18 -50 17
+P;Cooperativa COVIGOES III;52;;29/08/2026;Jueves a partir de las 14.30 h.;Miércoles y sábados a partir de las 14 h.;-5618335 -3488608 49 -19 -10 -20 40 -13 14 27 -38 28 -45 17 -10 -20
+P;Cooperativa COVISIMA 2005;50;2;12/09/2026;Lunes a partir de las 14 h.;Miércoles y sábados a partir de las 14 h.;-5616903 -3486433 84 -25 52 30 -57 45 -68 -11 -11 -39
+P;Cooperativa COVIGUAY;18;1;12/09/2026;Lunes a partir de las 14 h.;Miércoles y sábados a partir de las 14 h.;-5616910 -3486459 88 -42 3 43 -84 25 -7 -26
+P;Cooperativa COVIR;18;1;12/09/2026;Lunes a partir de las 14 h.;Miércoles y sábados a partir de las 14 h.;-5616849 -3486738 19 25 -18 10 -20 -24 19 -11
+P;Cooperativa COVIBRO;18;;12/09/2026;Lunes a partir de las 14 h.;Miércoles y sábados a partir de las 14 h.;-5616877 -3486740 52 -29 10 12 -52 30 -10 -13
+P;Cooperativa COVIFUCUS;37;2;20/10/2026;Martes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5619404 -3485181 -14 -15 54 -38 40 39 -80 14
+P;Cooperativa COVIFAMU;26;1;20/10/2026;Martes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5619324 -3485195 -40 -39 27 -18 28 54 -15 3
+P;Cooperativa COVIJUNTOS;27;;20/10/2026;Martes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5619356 -3485480 4 -22 27 -17 -7 -17 28 -6 17 49 -69 13
+P;Complejo Habitacional El Desafío;3;;20/10/2026;Martes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5619201 -3485649 -58 15 -7 -19 59 -15 6 19
+P;Complejo Habitacional Iporá;20;1;20/10/2026;Martes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5619201 -3485649 -3 -9 67 -19 7 10 -71 18
+P;Cooperativa 21 de Abril;23;1;20/10/2026;Martes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5619296 -3485681 -31 7 -3 -24 26 -6 8 23
+P;Torres Parque Atahualpa;98;2;20/10/2026;Martes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5619277 -3485685 -12 -31 30 -7 -6 -14 17 -14 10 14 40 -21 34 49 -113 24
+P;Complejo Habitacional Atahualpa I;27;;20/10/2026;Martes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5619089 -3485729 -87 -115 30 -10 90 118 -33 7
+P;Complejo Habitacional Bulevar Artigas;332;6;28/03/2023;Lunes, miércoles y viernes a partir de las 7 h.;Lunes, miércoles y sábados a partir de las 14 h.;-5616534 -3487917 -111 -8 22 -202 66 8 0 -40 48 4 -25 238
+P;Cooperativa COVITITANIO 12;19;;06/11/2026;Sábados a partir de las 7 h.;Lunes y jueves a partir de las 14 h.;-5616942 -3488005 2 -20 22 2 -2 17 -22 1
+P;Cooperativa ANDAMIOS;48;1;06/11/2026;Sábados a partir de las 7 h.;Lunes y jueves a partir de las 14 h.;-5616504 -3488025 9 -87 48 34 -57 53
+P;Cooperativa COPU;12;;06/11/2026;Sábados a partir de las 7 h.;Lunes y jueves a partir de las 14 h.;-5616433 -3487828 -24 -21 28 -18 39 1 -1 18 -42 20
+P;Cooperativa COVIUS;20;1;06/11/2026;Sábados a partir de las 7 h.;Lunes y jueves a partir de las 14 h.;-5616407 -3487908 3 -37 -12 -11 35 3 -3 42 -23 3
+P;Cooperativa La Carreta;12;;06/11/2026;Sábados a partir de las 7 h.;Lunes y jueves a partir de las 14 h.;-5615772 -3487975 -30 -37 16 -10 31 37 -17 10
+P;Cooperativa 2 de Octubre;13;;06/11/2026;Sábados a partir de las 7 h.;Lunes y jueves a partir de las 14 h.;-5615563 -3487654 -36 -23 23 -24 39 24 -26 23
+P;Cooperativa COVIMAM 2011;42;1;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5616345 -3488009 36 -44 30 22 -22 25 -44 -3
+P;Cooperativa Puebla;28;;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5616279 -3488031 -30 -22 31 -30 29 21 -30 31
+P;Cooperativa Del Navío;28;;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5616309 -3488053 -29 -21 31 -29 29 20 -31 30
+P;Cooperativa COVITV I;41;1;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5615995 -3488076 -17 -15 30 -28 20 16 -33 27
+P;Cooperativa COVITV II;20;;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5616012 -3488091 -10 -9 31 -26 9 7 -30 28
+P;Cooperativa Alondra del Prado;22;;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5615994 -3488075 32 -28 10 8 -33 28 -9 -8
+P;Cooperativa COVIGE;16;1;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5616025 -3488051 31 -24 9 8 -31 24 -9 -8
+P;Cooperativa COVIVENUS;40;1;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5616053 -3488076 31 -24 19 17 -31 24 -19 -17
+P;Cooperativa COVINES;21;;06/11/2026;Sábados a partir de las 7 h.;Martes y viernes a partir de las 14 h.;-5616034 -3488059 31 -24 9 8 -31 24 -9 -8
+P;Cooperativa Villa Española - COVIVE;15;;31/01/2026;Sábados a partir de las 7 h.;Martes y sábados a partir de las 7 h.;-5614496 -3485873 29 -48 91 59 3 22 -123 -33
+P;Complejo Retiro 2;112;;31/01/2026;Sábados a partir de las 7 h.;Martes y sábados a partir de las 7 h.;-5615200 -3482163 29 -177 152 10 -27 173 -154 -6
+P;Cooperativa COVITRIVIC;44;1;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616764 -3484055 60 -92 151 64 -56 90 -155 -62
+P;Cooperativa COFAVI;;;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616405 -3484156 -90 -32 -5 -136 48 -10 47 178
+P;Cooperativa VICOFRA;46;1;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616495 -3484188 -74 -31 48 -99 21 -6 5 136
+P;Cooperativa COVITAPO;50;;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616596 -3484266 -17 -40 78 12 -20 41 -41 -13
+P;Cooperativa COVIFAJ;16;;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616660 -3484259 -27 -38 68 -28 -7 49 -34 17
+P;Cooperativa COVIPRAUF;25;2;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616720 -3484345 -15 -26 99 -17 14 49 -13 5 -55 -22 -30 11
+P;Cooperativa 16 de Octubre;46;2;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616612 -3484308 -23 -79 78 -15 26 80 -81 14
+P;Cooperativa de Viviendas CUTCSA;50;1;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616523 -3484327 -22 -76 73 -14 16 73 -67 17
+P;Cooperativa COVINE 7;50;2;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616466 -3484432 -23 -89 133 -39 25 95 -135 33
+P;Cooperativa COVIMT 10;50;1;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616331 -3484465 -25 -95 109 -31 32 97 -116 29
+P;Cooperativa VB052;146;5;16/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5616489 -3484527 -29 -127 170 -44 42 119 -183 52
+P;Cooperativa COVICO 26;15;;21/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5615729 -3486094 -7 -13 78 -30 12 21 -83 22
+P;Cooperativa COVICO II;52;4;21/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5615763 -3486180 11 -35 60 -51 97 77 -113 52 -55 -43
+P;Cooperativa COVIFOEB IV;39;3;21/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5615882 -3486166 -27 -23 146 -136 33 28 -152 131
+P;Cooperativa COVIOSE IV;48;2;21/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5615909 -3486189 -30 -24 142 -138 34 26 -146 136
+P;Cooperativa COVIAMISTAD;58;2;21/05/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5615939 -3486213 -20 -14 111 -163 51 39 -142 138
+P;Complejo Habitacional 79;152;3;14/07/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8 h.;-5614483 -3482199 2 -50 28 2 3 -42 160 9 -8 91 -185 -10
+P;Cooperativa COVIADEOM 94;72;1;03/09/2026;Miércoles a partir de las 14 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5615708 -3486137 -54 16 -55 -4 -65 -41 152 -131 38 31 -60 51 -11 35 55 43
+P;Complejo Habitacional Centenario IV;418;6;03/09/2026;Viernes a partir de las 7 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5614928 -3485803 25 -30 59 46 63 10 42 -11 105 -67 31 -4 33 213 -305 96 -53 -253
+P;Complejo Habitacional 61;72;2;03/09/2026;Viernes a partir de las 7 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5614707 -3486109 32 -46 112 50 -40 60 -104 -64
+P;Complejo Habitacional Parque del Sol;159;3;03/09/2026;Viernes a partir de las 7 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5615025 -3486435 -38 6 -96 -99 23 -26 145 50 -34 69
+P;Cooperativa COVIVEUNO;21;1;03/09/2026;Viernes a partir de las 7 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5614860 -3486681 18 -44 82 48 -21 25 -79 -29
+P;Cooperativa COVIASU;17;1;12/09/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 8 h.;-5617005 -3486093 49 -23 21 28 23 -10 6 8 -35 16 -64 -19
+P;Complejo Habitacional 63;454;11;27/10/2026;Viernes a partir de las 8 h.;Miércoles y sábados a partir de las 14 h.;-5614843 -3485804 -46 -32 166 -235 245 155 -26 41 -115 -2 -135 83 -42 5 -47 -15
+P;Cooperativa COVITAMVE;25;1;27/10/2026;Viernes a partir de las 8 h.;Miércoles y sábados a partir de las 14 h.;-5614818 -3486208 129 57 -22 30 -119 -74 12 -13
+P;Cooperativa URBI 14;20;3;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5611314 -3487080 19 -58 96 13 -40 59 -33 -6 4 -13 -13 -3 -4 13 -29 -5
+P;Cooperativa URBI 15;18;1;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5611263 -3487135 -31 -7 59 -78 35 10 -63 75
+P;Cooperativa URBI 16;43;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5611263 -3487135 63 -75 54 15 -52 69 -65 -9
+P;Cooperativa Zapicán;50;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609766 -3487345 -65 31 -65 -88 65 -30 65 87
+P;Cooperativa Abayubá;46;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609831 -3487432 -65 30 -55 -76 65 -33 55 79
+P;Complejo José Pedro Varela - Zona 3;839;19;25/04/2026;Martes y sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609270 -3487478 -269 155 -218 -303 60 -38 199 -74 60 27 168 233
+P;Realojo Bolivia;39;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609484 -3487295 -11 -37 74 -39 16 64 -79 12
+P;Complejo Habitacional 78;148;2;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610383 -3487290 -71 -89 57 -67 188 264 -60 11 -91 -138 -23 19
+P;Complejo Habitacional 135;96;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610273 -3487367 -95 -112 21 -29 163 93 -89 48
+P;Complejo habitacional 19 de enero;95;2;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610269 -3487602 176 102 -34 40 -175 -102 33 -40
+P;Complejo Habitacional 154;100;;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610093 -3487500 -176 -102 73 -88 127 166 -24 24
+P;Cooperativa Jardín de la Cruz;84;2;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610069 -3487524 -127 -166 50 -62 134 185 -57 43
+P;Cooperativa COVINE 8;50;;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610012 -3487567 -134 -185 39 -48 146 205 -51 28
+P;Cooperativa COVIDIMA;25;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610009 -3487662 42 -20 40 70 -34 18 -48 -68
+P;Cooperativa UCOVICETA;22;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610009 -3487662 -48 -67 42 -20 48 67 -42 20
+P;Cooperativa COVICETA 1 / COVIIN;21;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5610057 -3487729 -50 -71 31 -39 61 90 -42 20
+P;Cooperativa COVICOES;82;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609960 -3487684 -114 -160 53 -67 78 103 -19 26 31 53 -29 45
+P;Cooperativas COVISUNCA Y COVIADEOM;610;9;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609960 -3487684 29 -45 -31 -53 19 -26 -78 -103 103 -120 223 302 -217 111 -48 -66
+P;Cooperativa de viviendas CUTCSA 7;69;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609916 -3488039 23 -30 16 22 26 -15 -7 -23 62 84 -53 56 -67 -94
+P;Asignaciones familiares CH 62;220;7;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609845 -3487944 139 -136 94 136 -173 87 -60 -87
+P;Cooperativa COVICOAL;30;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609752 -3487815 113 1 31 44 -82 40 -62 -85
+P;Cooperativa COVITOR;30;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609752 -3487815 -30 -38 83 -42 60 81 -113 -1
+P;Cooperativa COVIAMA;50;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609660 -3487915 36 -19 89 129 -35 16 -90 -126
+P;Cooperativa COVIPASO;49;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609771 -3488217 22 -28 149 68 -48 19 -123 -59
+P;Cooperativa COVIMAN;12;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609744 -3488163 -34 -46 7 -8 70 33 -43 21
+P;Cooperativa COVIAFCOM;22;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609744 -3488163 43 -21 53 26 -73 26 -23 -31
+P;Cooperativa COVIMP 2;22;1;25/04/2026;Sábados a partir de las 8 h.;La recolección comenzará el lunes 27 de abril del 2026 y se realizará cada 48 h a partir de las 14 h. * Cuando coincida la recolección con los días domingos, se realizará a partir de las 8 h.;-5609696 -3487897 36 -18 90 126 -34 17 -92 -125
+P;Complejo Habitacional Euskal Erría 71;1.471;15;09/05/2026;Miércoles y viernes a partir de las 14 h.;Todos los días a partir de las 7 h.;-5612029 -3487569 -49 2 6 95 -160 1 3 -208 411 -74 17 3 105 102 -43 164 -290 14 0 -47 40 0 0 -24 -40 1 0 -29
+P;Pilcomayo 5027;;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5610016 -3489352 -14 0 -1 -38 14 0 1 38
+P;Michigan 1375;10;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609980 -3489651 0 10 -72 2 0 -10 72 -2
+P;Michigan 1371;5;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609981 -3489670 1 10 -73 1 0 -9 72 -2
+P;Michigan 1355;10;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609982 -3489700 -12 0 0 -17 12 17
+P;Michigan 1374;11;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609962 -3489661 -1 -10 23 0 0 9 -22 1
+P;Rbla. O'Higgins 4999;24;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609851 -3489634 -5 -39 11 3 -6 36
+P;Orinoco 5096;10;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609850 -3489596 -1 -38 15 0 -4 38 -10 0
+P;Orinoco 5100;18;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609840 -3489596 4 -38 16 0 -6 38 -14 0
+P;Rbla. O'Higgins 5037;16;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609741 -3489663 13 -1 -20 39 -12 1 19 -39
+P;Dr. Enrique Estrazulas 1364;50;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609697 -3489600 -26 1 35 -67 65 2 -17 41 -58 5 1 18
+P;Orinoco 5177;19;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609619 -3489528 -15 -3 20 -45 13 4 -18 44
+P;Pilcomayo 5135;6;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609768 -3489348 -12 -4 18 -44 14 0 -20 48
+P;Missouri 1579;13;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609720 -3489188 -100 -7 16 -37 92 26 -8 18
+P;Missouri 1554;18;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609631 -3489237 -44 -11 6 -16 44 13 -6 14
+P;Missouri 1546;12;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609625 -3489251 -44 -13 6 -14 44 12 -6 15
+P;Missouri 1524;7;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609605 -3489299 -44 -12 7 -18 45 12 -8 18
+P;Mississipi 1565;12;;23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609644 -3489207 6 -15 47 13 -7 15 -46 -13
+P;Av. Gral. Rivera 5206;9;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609594 -3489123 -5 -22 33 10 0 13 -28 -1
+P;Cooperativa COVFI;50;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609492 -3489174 -38 46 -61 -34 7 -18 92 6
+P;Cooperativa COOPERFHI;56;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609443 -3489234 -33 40 -87 -37 9 -22 111 19
+P;Pilcomayo 5299;25;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609461 -3489238 -18 -5 30 -74 18 6 -30 73
+P;Aconcagua 5273;10;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609445 -3489372 -9 -3 14 -37 10 3 -15 37
+P;Aconcagua 5268;10;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609433 -3489426 18 -45 9 2 -18 45 -9 -2
+P;Orinoco 5262;14;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609415 -3489536 14 -29 10 3 -12 29 -12 -3
+P;Rbla. O'Higgins 5171;10;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609390 -3489530 12 -28 10 2 -12 29 -10 -3
+P;Rbla. O'Higgins 5181;8;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609351 -3489519 12 -28 10 3 -12 28 -10 -3
+P;Orinoco 5310;10;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609301 -3489505 11 -28 18 5 -12 28 -17 -5
+P;Orinoco 5312;5;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609284 -3489500 12 -28 12 3 -12 28 -12 -3
+P;Orinoco 5334;30;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609198 -3489507 -10 28 -25 -7 21 -25 14 4
+P;Orinoco 5039;10;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609308 -3489442 -18 -5 18 -43 18 5 -18 43
+P;Orinoco 5319;13;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609296 -3489437 19 -45 12 3 -19 45 -12 -3
+P;Dr. Alejandro Gallinal 1405;20;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609207 -3489434 -17 -10 9 -21 19 17 -11 14
+P;Aconcagua 5350;13;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609285 -3489386 18 -30 30 18 -25 19 -23 -7
+P;Rbla. O'Higgins 5277;3;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609106 -3489437 -9 -6 7 -43 16 2 -14 47
+P;Dr. Alejandro Gallinal 1543;16;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609406 -3489190 -50 -27 13 -15 49 27 -12 15
+P;Dr. Alejandro Gallinal 1559;16;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609439 -3489151 -49 -27 6 -8 49 28 -6 7
+P;Dr. Alejandro Gallinal 1384;4;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609120 -3489419 -44 -24 8 -9 43 24 -7 9
+P;Dr. Alejandro Gallinal 1420;7;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609144 -3489390 -8 9 -50 -28 8 -9 50 28
+P;Pilcomayo 5373;32;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609294 -3489171 -13 -7 43 -53 13 8 -43 52
+P;Pilcomayo 5408;31;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609189 -3489208 -20 -11 29 -36 22 13 -31 34
+P;C. Alejandro Fleming 1506;32;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609183 -3489142 -31 -18 28 -27 28 15 -25 30
+P;Pilcomayo 5429;42;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609143 -3489163 -2 41 -36 26 6 -8 -27 -15 44 -53 15 9
+P;Rbla. O'Higgins 5187;19;;23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609341 -3489516 12 -28 10 3 -12 28 -10 -3
+P;Complejo Habitacional Euskal Erría 92;692;7;23/07/2026;Martes, jueves y sábados a partir de las 14 h.;Todos los días a partir de las 7.30 h.;-5611809 -3487183 -123 -23 -11 -85 70 -15 -7 -165 143 -3 -72 291
+P;Cooperativa COVI 89;36;1;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605910 -3486952 49 -102 52 14 15 34 -19 7 23 50 -56 19 -64 -22
+P;Cooperativa Jardines Santa Mónica;20;2;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605861 -3487054 18 -49 16 -5 44 50 -39 14 -39 -10
+P;Cooperativa COVHI;50;2;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605681 -3487105 49 104 -101 33 -23 -50 24 -7 -26 -56 77 -24
+P;Cooperativa COVIMISU;44;2;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605842 -3487154 164 14 -3 35 -104 32 -57 -81
+P;Cooperativa COVIUN;90;2;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605609 -3487196 -8 91 38 87 -53 17 -49 -104 9 -97 63 6
+P;Cooperativa BANREP;29;1;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605583 -3487365 23 -202 38 4 -6 39 27 2 -20 161 -62 -4
+P;Edificios Verdenia;64;2;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605456 -3487292 8 -65 132 10 -9 65 -131 -10
+P;Cooperativa COVIPLAZ;30;1;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605334 -3487158 9 -66 134 12 -8 66 -135 -12
+P;Complejo French II;44;2;29/08/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5604745 -3486879 9 -130 109 10 -8 123 -110 -3
+P;Cooperativa COVIAMI;18;1;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14.;-5610834 -3487787 17 -25 -47 -19 6 -9 45 19 15 -25 50 26 -41 51 -45 -18
+P;Cooperativa COVICHÉ;12;1;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14.;-5610838 -3487920 20 10 -20 26 -20 -11 20 -25
+P;Cooperativa COVIREYES;49;1;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14.;-5611038 -3487504 32 -67 43 30 -45 54 -30 -17
+P;Cooperativa COOPOVI;50;;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14.;-5611141 -3487758 -30 65 -200 -68 81 -40 149 43
+P;Cooperativa Con Nuestro Esfuerzo;50;;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14.;-5611171 -3487693 -17 35 -210 -74 27 -29 200 68
+P;Cooperativa Vista Linda 2;50;1;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14.;-5611188 -3487658 -16 32 -304 -123 124 -9 -14 26 210 74
+P;Cooperativa COVIAM 11;27;1;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14.;-5611470 -3487559 97 25 -8 18 -89 -43
+P;Cooperativa Milenio;30;2;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14.;-5611440 -3487513 13 -16 110 44 -35 41 -83 -47 -5 -22
+P;Complejo Habitacional Malvín Alto;915;10;24/11/2026;Lunes a partir de las 14 h.;Todos los días a partir de las 8 h.;-5611416 -3487376 -174 227 -86 -26 47 -69 -22 -9 63 -115 27 12 53 -66 92 46|-5611530 -3487444 66 -84 25 14 6 24 81 45 -45 54 -133 -53
+P;Cooperativa Clave de Sol;35;2;03/01/2026;Jueves a partir de las 14 h.;Martes y viernes a partir de las 7 h.;-5613574 -3481922 11 -60 79 8 -14 62 -76 -10
+P;Cooperativa COVITRAS 1;27;;03/01/2026;Jueves a partir de las 14 h.;Martes y viernes a partir de las 7 h.;-5613558 -3481987 7 -37 73 9 -8 36 -72 -8
+P;Cooperativa 15 de Octubre;46;;21/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610775 -3481903 57 -78 106 52 -57 79 -106 -53
+P;Cooperativa COVICUARTA;50;1;14/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610776 -3481904 -104 -51 59 -79 102 52 -57 78
+P;Cooperativa COVIFUSION;50;1;14/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610977 -3482047 37 -49 85 46 -36 48 -86 -45
+P;Cooperativa COVIROSSEL;26;1;14/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5611085 -3482061 40 -53 62 29 -42 55 -60 -31
+P;Cooperativa Plan Tero;65;2;14/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610940 -3482097 23 -30 -118 -57 33 -46 237 116 -57 78 -118 -61
+P;Cooperativa COVIARI;50;1;14/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610820 -3482035 57 -78 103 52 -58 78 -102 -52
+P;Complejo Matos Rodríguez;75;1;14/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610762 -3482114 61 -81 101 53 -60 80 -102 -52
+P;Complejo Julia Guarino;50;1;14/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610967 -3482216 26 -35 49 24 -25 35 -50 -24
+P;Cooperativa COVISUPRA;26;1;14/02/2026;Jueves a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610941 -3482251 35 -47 49 25 -35 46 -49 -24
+P;Cooperativa COVIALUMNI;38;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610801 -3481682 71 -99 47 24 -71 99 -47 -24
+P;Cooperativa COVIUNSOL;50;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610728 -3481680 52 -75 56 28 -53 73 -55 -26
+P;Cooperativa COVINUSA;28;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610667 -3481650 54 -75 57 30 -54 73 -57 -28
+P;Cooperativa COVIFEB;42;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610621 -3481594 71 -99 59 29 -70 99 -60 -29
+P;Cooperativa Mesa 1;408;3;13/03/2026;Martes a partir de las 14 h.;Martes y sábados a partir de las 7 h.;-5611085 -3486470 159 -427 9 -70 24 -7 224 512 -193 43 -223 -51
+P;Cooperativa COVISOL 2;50;2;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612263 -3485654 -122 -57 43 -58 119 54 -40 61
+P;Cooperativa COVIESFE;90;3;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612211 -3485926 97 -144 118 27 -122 167 -93 -50
+P;Cooperativa JUCOVI-POSTAL;50;2;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612276 -3486046 35 -54 127 30 -50 75 -112 -51
+P;Cooperativa COVIFABI 9;50;3;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612312 -3485982 36 -58 107 45 -42 69 -101 -56
+P;Cooperativa COVIZONA 9;30;1;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612377 -3486012 33 -54 63 26 -36 58 -60 -30
+P;Cooperativa COVIADAGIO;;1;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612432 -3486061 66 30 -11 19 -66 -33 11 -16
+P;Cooperativa COVIFUC 182;39;2;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612281 -3486040 -63 -26 25 -51 76 16 -38 61
+P;Cooperativa COVIESPE 2;42;1;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612413 -3486088 27 -44 67 15 -27 55 -67 -26
+P;Cooperativa COVICENTELLA;33;2;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612122 -3486076 -115 -28 35 -54 98 31 -18 51
+P;Cooperativa COVIMAR;21;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612319 -3486236 16 -23 117 64 -9 15 -124 -56
+P;Cooperativa COVIVENUS 2;20;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612332 -3486214 13 -22 124 56 -7 12 -130 -46
+P;Cooperativa COVINUSU 2011;28;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612352 -3486190 29 -48 131 58 -22 32 -138 -42
+P;Cooperativa COVIFOEB 5;30;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612385 -3486133 37 -56 134 41 -28 46 -143 -31
+P;Cooperativa COVIORGULLO;33;1;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612242 -3486230 -63 -31 25 -35 62 32 -24 34
+P;Cooperativa COVIESPERANZA;36;1;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612242 -3486230 24 -34 59 30 -22 35 -61 -31
+P;Edificio Venecia 3488;40;;18/04/2026;;Lunes y jueves a partir de las 14 h.;-5612223 -3483744 11 -13 64 33 -13 16 -62 -36
+P;Edificio Turín 3548;12;;18/04/2026;;Lunes y jueves a partir de las 14 h.;-5612053 -3483471 8 -9 36 21 -7 8 -37 -20
+P;Complejo José Pedro Varela - Zona 6;214;8;07/08/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5610073 -3487194 233 -35 48 109 -223 66 -58 -140
+P;Cooperativa La Quinta;44;1;30/07/2026;Martes a partir de las 10 h.;Lunes y jueves a partir de las 14 h.;-5611103 -3482981 36 -45 18 37 67 -24 12 23 -68 22 13 25 -78 -38
+P;Cooperativa COVITREMA;50;1;30/07/2026;Martes a partir de las 10 h.;Lunes y jueves a partir de las 14 h.;-5610006 -3482780 -80 -47 -12 -125 209 -20 41 83 -158 109
+P;Cooperativa COVIMT 11;50;1;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611812 -3484351 -43 -100 92 -29 44 101 -93 28
+P;Cooperativa COVIOBO;32;2;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611630 -3484407 -89 28 -44 -101 91 -27 42 100
+P;Cooperativa COVIET;30;2;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611336 -3484883 -29 -59 82 -26 27 61 -80 24
+P;Cooperativa COVIFARRE;38;2;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611408 -3485053 77 -21 31 66 -84 27 -24 -72
+P;Cooperativa COVIVIC P.V.S.;28;;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611433 -3485128 70 -21 32 75 -77 21 -25 -75
+P;Cooperativa COVICPT;31;3;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611259 -3485021 -36 11 -63 -141 32 -9 10 23 -10 3 8 17 13 -4 46 100
+P;Cooperativa COVICUER 2010;31;;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611274 -3485177 -2 61 38 89 -21 6 -46 -100 -13 4 -8 -17 10 -3 -10 -23 52 -17
+P;Cooperativa Abejitas 95;32;;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611376 -3485244 -3 -36 142 -10 3 21 -43 2 2 16 -101 7
+P;Cooperativa COVILI;59;2;26/09/2026;Lunes a partir de las 14 h.;Martes y sábados a partir de las 14 h.;-5611386 -3485355 52 -16 1 14 88 -3 8 70 -142 10 -7 -75
+P;Cooperativa COVISUSA;28;;29/10/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 14 h.;-5611790 -3484017 62 -16 30 58 -64 21 -28 -63
+P;Cooperativa COVIPLAC;44;;29/10/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 14 h.;-5611681 -3483986 -28 -56 98 -28 29 53 -99 31
+P;Cooperativa COVILUYFA;39;;29/10/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 14 h.;-5611498 -3484098 8 53 -65 19 -35 -49 92 -23
+P;Cooperativa COVITFONO;44;;29/10/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 14 h.;-5611874 -3484008 -26 -40 147 -44 14 42 -135 42
+P;Cooperativa COVIAUFA;40;;29/10/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 14 h.;-5611159 -3484172 -25 -56 102 -32 25 57 -102 31
+P;Cooperativa Vista Linda;35;;29/10/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 14 h.;-5611336 -3484303 -16 -39 95 -28 15 40 -94 27
+P;Cooperativa COVIOBE;38;;29/10/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 14 h.;-5611238 -3484352 -22 -50 105 -31 23 49 -106 32
+P;Cooperativa El Hormiguero;36;1;06/12/2025;Martes a partir de las 7 h.;Martes, jueves y sábados a partir de las 7 h.;-5625664 -3479390 -66 -50 60 -52 66 56 -60 46
+P;Cooperativa COVIFUTE;26;1;06/12/2025;Martes a partir de las 7 h.;Martes, jueves y sábados a partir de las 7 h.;-5625565 -3479471 -39 35 -66 -56 42 -34 63 55
+P;Cooperativa COVIINTI;38;1;06/12/2025;Martes a partir de las 7 h.;Martes, jueves y sábados a partir de las 7 h.;-5625772 -3479473 31 -83 77 61 -66 55 -42 -33
+P;Viviendas Av. Islas Canarias 5230;24;;30/12/2025;MATUTINO;Lunes y jueves a partir de las 13.30 h.;-5620465 -3485180 -11 7 -32 -38 11 -6 32 37
+P;Edificio Bernardo Susviela 4132;;;30/12/2025;MATUTINO;Lunes y jueves a partir de las 13.30 h.;-5620359 -3485382 -9 5 -38 -45 9 -5 38 45
+P;Cooperativa Los Lobitos I;41;2;07/02/2026;Viernes a partir de las 14 h.;Martes, jueves y sábados a partir de las 7 h.;-5619944 -3484463 91 50 -109 74 -71 -68 89 -56
+P;Cooperativa COINFA;17;1;07/03/2026;Viernes a partir de las 14 h.;Martes, jueves y sábados a partir de las 7 h.;-5619847 -3484472 32 34 -38 25 -91 -50 102 -64 36 29 -41 26
+P;Cooperativa VICOTE;77;1;07/03/2026;Viernes a partir de las 14 h.;Martes, jueves y sábados a partir de las 7 h.;-5619765 -3484597 -41 42 -140 91 -28 -22 192 -130 17 19
+P;Cooperativa Tacuabé;42;;07/03/2026;Viernes a partir de las 14 h.;Martes, jueves y sábados a partir de las 7 h.;-5619913 -3484579 109 -61 22 24 -108 70 -23 -33
+P;Cooperativa Covipostal 2;38;;10/04/2026;Jueves a partir de las 7 h.;Martes y sábados a partir de las 7 h.;-5623488 -3479611 -67 -87 83 -45 72 79 -88 53
+P;Cooperativa Covisunca 7;36;;10/04/2026;Jueves a partir de las 7 h.;Martes y sábados a partir de las 7 h.;-5623400 -3479664 -72 -79 81 -39 81 -21 23 79 -113 60
+P;Cooperativa COFAVI 90;90;3;10/04/2026;Jueves a partir de las 7 h.;Martes y sábados a partir de las 7 h.;-5622812 -3479849 -32 -106 126 -78 71 95 -165 89
+P;Cooperativa COVIUNLE;41;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623368 -3482813 -11 -101 67 -6 22 -13 47 51 -2 35 -123 34
+P;Cooperativa COVIENBE;75;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623483 -3482914 -5 -61 -51 -57 83 -49 134 155 -161 12
+P;Cooperativa COVINUAR;33;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623338 -3482993 -21 12 -92 -104 21 -13 92 105
+P;Cooperativa COVIVENEROU;35;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623314 -3483008 -24 15 -92 -105 24 -14 92 104
+P;Cooperativa Grupo 64;64;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623270 -3483035 -90 -104 104 -63 95 103 -109 64
+P;Cooperativa COVIEMGRAF;20;;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623422 -3483110 -21 12 -116 -128 20 -13 117 129
+P;Cooperativa COVIAPTO;40;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623474 -3483079 -116 -129 31 -18 116 128 -31 19
+P;Cooperativa COVISET 4;32;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623503 -3483062 -113 -130 26 -16 116 129 -29 17
+P;Cooperativa Primero de Mayo 12;40;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5624026 -3483152 190 30 -62 40 -38 -42 -50 20 -40 -48
+P;Cooperativa COVISIESE;50;;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5624085 -3483099 -41 -50 107 16 -66 34
+P;Cooperativa Celeste Montevideo;37;2;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5624051 -3483180 -16 -17 16 -1 4 -14 60 -12 26 29 44 -26 64 74 -198 -33
+P;Cooperativa COVIFUR 2 P.V.S.;43;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623748 -3483175 -33 19 -137 -154 34 -19 136 154
+P;Cooperativa COVITRA MDEO;50;;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623884 -3483329 30 -18 138 153 -32 19 -136 -154
+P;Cooperativa COVIPAS;26;;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623970 -3483567 97 85 -26 17 -85 -92 14 -10
+P;Cooperativa 7 de Setiembre;50;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5624053 -3483247 -8 -116 83 -49 75 87 -150 78
+P;Cooperativa 24 de Mayo Villa Teresa;30;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622524 -3483498 -82 -89 83 -51 13 14 8 113 -22 13
+P;Cooperativa 29 de Mayo;50;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622754 -3483853 -81 46 -67 -89 103 -58 45 101
+P;Cooperativa COTDELAM;41;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623251 -3483706 -148 -155 10 -6 -29 -31 9 -6 177 186 -19 12
+P;Cooperativa COVIESPE;24;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623093 -3483531 -36 -40 88 -53 37 39 -89 54
+P;Cooperativa 4 de Enero;32;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623163 -3483496 61 -37 66 74 -60 35 -67 -72
+P;Cooperativa 13 de Junio;30;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623168 -3483398 -55 -62 59 -35 56 62 -60 35
+P;Cooperativa La Casona;20;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623063 -3483387 -31 -36 59 -35 34 35 -62 36
+P;Cooperativa 8 de Octubre;30;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623125 -3483352 -42 -45 60 -35 42 46 -60 34
+P;Cooperativa COVIAGUADA;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623026 -3483344 -37 -42 63 -36 36 42 -62 36
+P;Barrio cooperativo 26 de Octubre;600;9;01/06/2024;Martes y sábados a partir de las 10 h.;Martes, jueves y sábados a partir de las 7 h.;-5623253 -3483207 339 -199 221 259 -331 197 -229 -257
+P;Cooperativa COVIMP 1;20;;08/08/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 15.30 h.;-5619121 -3484374 -46 -52 53 -47 63 41 -70 58
+P;Cooperativa COVIMT 9;172;3;08/08/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 15.30 h.;-5619003 -3484231 -101 63 -65 -76 10 -6 -102 -114 89 -58 169 191
+P;Cooperativa COVITJO;30;;08/08/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 15.30 h.;-5619222 -3484231 -81 52 -33 -39 82 -48 32 35
+P;Cooperativa COVICOSANT 1;30;1;08/08/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 15.30 h.;-5619068 -3484519 65 41 -48 46 -63 -41 46 -46
+P;Cooperativa COVIIN 1;35;2;08/08/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 15.30 h.;-5619016 -3484573 67 40 -54 55 -65 -41 52 -54
+P;Cooperativa COVIAM 96;35;;08/08/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 15.30 h.;-5619356 -3484309 42 -25 60 68 -42 24 -60 -67
+P;Cooperativa COVIFAM I;38;1;08/08/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 15.30 h.;-5619404 -3484281 48 -28 60 67 -46 28 -62 -67
+P;Cooperativa COVIFAM II;30;;08/08/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 15.30 h.;-5619422 -3484167 86 -51 33 39 -81 51 -38 -39
+P;Cooperativa COVIMINTSS;100;;20/08/2026;Jueves a partir de las 7 h.;Lunes y viernes a partir de las 7 h.;-5621901 -3482038 30 -382 62 65 -8 91 -16 15 44 53 -36 22 53 61 -129 75
+P;Cooperativa COFEVI;91;1;20/08/2026;Jueves a partir de las 7 h.;Lunes y viernes a partir de las 7 h.;-5621689 -3482358 -9 82 67 79 -141 84 -53 -61 101 -62 -68 -81 2 -18 80 -47 21 24
+P;Cooperativa COFEVI II;40;1;20/08/2026;Jueves a partir de las 7 h.;Lunes y viernes a partir de las 7 h.;-5621636 -3482295 14 -7 58 68 -67 37 -67 -79 9 -82 53 63
+P;Cooperativa COVIFE;42;1;20/08/2026;Jueves a partir de las 7 h.;Lunes y viernes a partir de las 7 h.;-5621486 -3482278 -28 -33 83 -48 27 32 -82 49
+P;Cooperativa COVIGU;35;1;20/08/2026;Jueves a partir de las 7 h.;Lunes y viernes a partir de las 7 h.;-5621269 -3482711 -119 -9 104 -60 90 116 -79 -5 4 -42
+P;Cooperativa COVI 2000;50;1;20/08/2026;Jueves a partir de las 7 h.;Lunes y viernes a partir de las 7 h.;-5620953 -3482192 76 -44 64 75 -76 44 -64 -75
+P;Cooperativa COMUVI 13;45;2;20/08/2026;Jueves a partir de las 7 h.;Lunes y viernes a partir de las 7 h.;-5620859 -3482082 75 -44 69 82 -76 42 -68 -80
+P;Cooperativa COVIHIJOS 26;30;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623712 -3483429 68 78 -44 25 -68 -77 44 -26
+P;Cooperativa TEBELPA II;70;2;05/09/2026;Lunes a partir de las 7 h.;Martes y viernes a partir de las 7 h.;-5622208 -3484452 140 -78 45 57 -167 88 -18 -67
+P;Cooperativa COVISUD;35;3;05/09/2026;Lunes a partir de las 7 h.;Martes y viernes a partir de las 7 h.;-5621598 -3484366 12 -29 38 -23 58 62 -64 39 -44 -49
+P;Altos de Lezica;70;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625890 -3478774 49 -20 101 170 -50 20 -100 -170
+P;Cooperativa COVIAGROCONA;50;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625735 -3478707 -64 -103 103 -46 63 108 -102 41
+P;Cooperativa COVIMELILLA 2;48;1;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625704 -3478929 -64 -107 17 -24 75 121 -28 10
+P;Cooperativa COOVI 8 de Octubre;21;1;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625567 -3479219 55 -48 38 31 -54 47 -39 -30
+P;Cooperativa COVICOLON;30;2;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625627 -3479168 46 -40 81 65 -46 40 -81 -65
+P;Cooperativa Lezica 1;42;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625170 -3479564 33 -28 69 54 -34 28 -68 -54
+P;Complejo Habitacional La Vía;;;16/10/2026;Martes a partir de las 8 h.;Miércoles y sábados a partir de las 9.30 h.;-5621619 -3482739 -53 -27 -52 -142 33 -18 72 187
+P;Complejo Habitacional Millán 2;40;;16/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5621901 -3483599 13 -8 32 39 -4 15 -41 -46
+P;Complejo Habitacional Millán 1;45;;16/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5621992 -3483545 14 -9 35 38 -15 9 -34 -38
+P;Complejo Habitacional 28;140;2;01/01/2022;-;Martes, jueves y sábados - turno matutino;-5626838 -3487141 13 12 89 9 -21 102 -84 -108 3 -15|-5626824 -3487205 36 5 17 53 38 11 -2 11 -85 -9 -17 -12 13 -59|-5626922 -3487254 99 15 -7 37 -79 -11 -17 -22 4 -19|-5626832 -3487197 -14 65 -58 -75 72 10
+P;Cooperativa COVIUNI 2;16;1;01/01/2022;- turno matutino;Lunes y jueves - turno matutino;-5626609 -3487762 -52 -6 -5 22 -22 -3 6 -31 75 9 -2 9
+P;Cooperativa COVISOYLU;36;;01/01/2022;Lunes - turno matutino;-;-5623384 -3484144 -42 -48 35 -20 43 47 -36 21
+P;Cooperativa ACUARIUS;20;;02/02/2022;Lunes, miércoles y viernes - turno matutino;-;-5621647 -3485709 -12 -15 74 -62 -5 53 -9 -7 -48 31
+P;Cooperativa CURTICUER;50;5;05/07/2022;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5626885 -3486374 -19 88 -128 -18 18 -88 129 18
+P;Cooperativa COVIAFE 3;30;1;05/07/2022;Lunes - turno matutino;Lunes, miércoles y viernes - turno matutino;-5623418 -3484413 -61 34 -52 -62 62 -34 51 62
+P;Cooperativa COOVIPARQ PVS;43;2;14/07/2022;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5625100 -3486047 -10 -36 47 -8 -26 -95 57 -11 35 132 -103 18
+P;Cooperativa COVILAB;50;1;14/07/2022;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5625138 -3486078 -26 -94 75 -14 26 95 -75 13
+P;Cooperativa COVIUSOL;44;1;14/07/2022;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5626349 -3486004 19 -94 66 8 -18 90 -67 -4
+P;Cooperativa COVICENOVA;50;1;14/07/2022;-;Lunes, miércoles y viernes - turno matutino;-5626762 -3486995 -31 151 -206 -29 68 -339 169 217
+P;Cooperativa COVITRACE;20;1;17/08/2022;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5627342 -3486919 26 -125 79 10 -25 126 -80 -11
+P;Cooperativa COVIATU 18;26;1;17/08/2022;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5627106 -3487075 -37 183 -39 -5 36 -183 40 5
+P;Cooperativa COVINFU;50;2;26/09/2022;Viernes - turno matutino;Lunes, miércoles y viernes - turno matutino;-5627187 -3487291 -50 257 -79 -10 51 -258 78 11
+P;Cooperativa COOVIPO 2;12;;11/01/2024;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5627029 -3487581 -22 -2 12 -70 22 2 -12 70
+P;Cooperativa 30 de Setiembre;26;;18/10/2024;-;Lunes, miércoles y viernes - turno matutino;-5627146 -3487080 -36 183 -40 -6 36 -183 40 6
+P;Cooperativa COVIECUADOR;50;;07/11/2024;Martes - turno vespertino;-;-5625457 -3489201 -75 -11 -71 -32 48 -65 27 7 -9 39 19 3 7 -34 71 16 -17 77
+P;Cooperativa COVIATRE;45;1;21/11/2024;Miércoles - turno matutino;Martes, jueves y sábados - turno matutino;-5625535 -3484117 -37 23 -84 -94 38 -23 83 94
+P;Cooperativa COVIUNVE 2009;16;1;15/01/2025;Martes y viernes - turno matutino;Martes, jueves y sábados - turno matutino;-5625471 -3484158 -23 15 -81 -94 23 -14 81 93
+P;Cooperativa Los Espinillos;45;1;14/02/2025;Martes y viernes - turno matutino;Martes, jueves y sábados - turno matutino;-5625535 -3484117 -83 -94 43 -26 80 94 -40 26
+P;Viviendas Renacer;20;1;07/03/2025;- turno matutino;Lunes, miércoles y viernes - turno vespertino;-5623991 -3484086 -20 12 -69 -58 22 -13 67 59
+P;COMPLEJO 3 OMBUES;568;9;01/01/2026;Miércoles - turno matutino;Lunes, miércoles y viernes - turno matutino;-5624590 -3485092 -85 47 -116 -136 157 -86 15 141 29 34|-5624581 -3485097 -27 -34 -9 -84 73 -38 29 120 -66 36|-5624533 -3485255 67 -9 59 72 -97 53 -29 -116|-5624473 -3485273 -94 17 -52 31 -6 -47 105 -58 47 57
+P;Edificio Galería del Virrey;;;01/01/2022;Miércoles - turno matutino;-;-5617457 -3491336 2 -38 30 2 -4 38 -28 -2
+P;Edificio Guapore;210;;22/12/2022;Jueves y sábados - turno matutino;-;-5619273 -3489748 -1 15 33 3 -91 23 5 -45 54 4
+P;Cooperativa COVISUR 1;90;;22/12/2022;Miércoles y sábados - turno matutino;-;-5619893 -3491028 -87 -11 90 -25 -3 36
+P;Edificio Torre de la Bahía;103;;18/10/2024;Martes, jueves y sábados - turno matutino;-;-5619250 -3489639 -3 31 -45 -3 4 -32 44 4
+P;Complejo Habitacional Goes;32;;07/11/2024;Viernes - turno matutino;-;-5617037 -3489271 -46 -4 6 -40 44 6 -4 38
+P;Edificio DOO;70;3;15/01/2025;-;Lunes, miércoles y viernes - turno matutino;-5617850 -3490651 2 -37 14 1 3 32 -19 4
+P;Edificio Giardino Di Francesca;75;3;15/01/2025;-;Lunes, miércoles y viernes - turno matutino;-5617842 -3490601 -11 -37 46 -7 7 36 -42 8
+P;Edificio Plaza Lamaro;71;1;07/03/2025;-;Miércoles - turno vespertino;-5617846 -3491326 3 -27 47 3 -2 28 -48 -4
+P;Edificio Charrúa;17;;07/03/2025;Miércoles - turno matutino;Martes, jueves y sábados - turno matutino;-5617253 -3490584 -15 -1 6 -41 28 4 -19 38
+P;Complejo Espinillo;140;;01/01/2022;Lunes y jueves - turno matutino;-;-5619500 -3487443 42 32 -90 73 -47 -29 95 -76|-5619476 -3487452 40 1 -22 18 -18 -19
+P;Edificio Torres Nuevo Centro;437;3;14/07/2022;Lunes a sábados - turno matutino;Lunes a sábados - turno matutino;-5617046 -3486792 -57 -67 29 -24 -25 -22 8 -6 24 22 39 -32 -22 -20 16 -12 21 19 21 -19 -18 -19 10 -7 115 8 61 71 -123 51 -7 -8 -2 13 -90 52
+P;Complejo Panamá Carve;240;;14/07/2022;Lunes, miércoles y viernes - turno vespertino;-;-5619401 -3489059 10 -77 53 4 -2 19 33 2 -6 58 -88 -6
+P;Complejo Larrobla;96;3;14/07/2022;Lunes, miércoles y viernes - turno vespertino;Lunes, miércoles y viernes - turno matutino;-5620575 -3487130 32 -41 -22 -12 32 -39 66 35 -42 74 -66 -17
+P;Edificio Marvic;59;;28/03/2023;Martes, jueves y sábados - turno vespertino;-;-5617454 -3486826 -35 -35 14 -13 35 34 -14 14
+P;Complejo Cutcsa;50;;18/10/2024;Jueves - turno vespertino;-;-5619655 -3486211 -95 -14 3 -34 98 17 -6 31
+P;Cooperativa Delta;24;;01/01/2022;Viernes - turno matutino;-;-5615264 -3490829 -22 24 -11 -5 24 -26 9 7
+P;Edificio Cruz del Sur;27;;01/01/2022;Viernes - turno matutino;-;-5614766 -3491265 -21 -23 22 -15 19 21 -20 17
+P;Edificio Dorysol;20;;01/01/2022;Viernes - turno matutino;-;-5614645 -3490947 -29 -19 8 -8 28 19 -7 8
+P;Edificio Ramón Masini 3369;36;;01/01/2022;Viernes - turno matutino;-;-5614815 -3491187 13 -14 20 15 -13 12 -20 -13
+P;Edificio Banaue;20;;01/01/2022;Viernes - turno vespertino;-;-5615063 -3491955 -39 8 -4 -11 39 -8 4 11
+P;Edificio Bellagio;22;;01/01/2022;Viernes - turno vespertino;-;-5614239 -3490801 -9 7 -10 -40 11 -2 8 35
+P;Edificio Cristal Plaza;17;;01/01/2022;Viernes - turno vespertino;-;-5614272 -3490849 -2 -15 9 -2 3 16 -10 1
+P;Edificio Saint Marten;42;;01/01/2022;Viernes - turno vespertino;-;-5615025 -3491649 -18 4 -3 -7 19 -4 2 7
+P;Edificio 18 de Julio Montevideo;38;;01/01/2022;Sábados - turno matutino;-;-5616186 -3491697 -18 12 -28 -3 2 -15 31 -7 13 13
+P;Edificio Acqua Di Fredda;18;;01/01/2022;Sábados - turno matutino;-;-5615342 -3491467 36 -14 3 8 -39 6
+P;Edificio Cornavi;20;;01/01/2022;Sábados - turno matutino;-;-5615022 -3491773 -19 4 -5 -25 18 -4 6 25
+P;Edificio Figures;24;;01/01/2022;Sábados - turno matutino;-;-5615097 -3491630 38 -8 2 8 -38 8 -2 -8
+P;Edificio Nautilus;36;;01/01/2022;Sábados - turno matutino;-;-5615278 -3492296 -8 -13 9 -9 13 9 -14 13
+P;Edificio Pont Dugar;25;;01/01/2022;Sábados - turno matutino;-;-5615040 -3491981 -11 -31 9 -2 11 31 -9 2
+P;Edificio Torre Galileo;40;;01/01/2022;Sábados - turno matutino;-;-5615045 -3492080 -6 -21 10 -9 24 18 -28 12
+P;Edificio Génesis;131;;05/04/2025;Lunes - turno matutino;-;-5615743 -3489003 -26 14 -23 -33 33 -11 16 30
+P;Complejo Habitacional Serratosa;48;;14/07/2022;Miércoles - turno vespertino;-;-5614492 -3486076 -46 71 -65 -40 40 -60 71 29
+P;Cooperativa COVIPOLO;40;;07/03/2025;-;Lunes a domingos;-5615782 -3480277 28 -134 278 37 -27 133 -279 -36
+P;Cooperativa COVISEVI;50;2;07/03/2025;-;Martes, jueves y sábados - turno matutino;-5615432 -3484922 -14 19 -74 -92 53 12 12 15 28 -15 77 10 8 9 -90 42
+P;Edificio Araucaria;46;;01/01/2022;Miércoles - turno vespertino;-;-5603974 -3487437 -12 75 -69 -7 10 -74 71 6
+P;Complejo Habitacional Euskal Erría 70;1.474;15;19/08/2022;Lunes, miércoles y viernes - turno vespertino;Todos los días - turno matutino;-5611390 -3488152 12 -41 -40 -9 8 -26 -51 -11 -19 68 -110 -22 -46 -197 139 -12 62 6 162 52 135 29 -14 55 -5 157 -175 -37 12 -30 -16 -3 -10 31 -44 -10
+P;Edificio Be Park Life;164;;07/08/2024;Sábados - turno vespertino;Lunes, miércoles y viernes - turno matutino;-5608919 -3488184 -10 36 -43 13 -71 -94 38 -55 87 16 -25 50 24 34
+P;Complejo Habitacional 100;296;2;24/09/2024;-;Lunes a sábados - turno matutino;-5613538 -3487704 -78 -52 -51 12 -70 -51 27 -23 -33 -22 117 -95 179 159 -91 72
+P;Cooperativa Los Lobitos III;50;1;24/09/2024;Sábados - turno vespertino;Lunes, jueves y sábados - turno matutino;-5613388 -3487824 -32 26 -68 -53 32 -28 68 55
+P;Cooperativa VICMAN;410;6;03/01/2025;Lunes, miércoles y viernes - turno vespertino;Martes y sábados - turno matutino;-5611873 -3487306 -70 15 11 85 -318 -62 15 -43 5 -146 350 -14 7 165
+P;Cooperativa COVIPOSTAL 4;39;;22/01/2025;Miércoles - turno vespertino;-;-5610403 -3488468 -82 3 -4 -54 84 0 2 51
+P;Cooperativa COVISUNCA 8;28;;07/03/2025;Martes - turno vespertino;Lunes, miércoles y viernes - turno matutino;-5612354 -3487656 5 28 -105 17 -3 -25 103 -20
+P;BARRIO LOS OLIVOS;120;;01/01/2022;Martes y sábados - turno vespertino;-;-5606726 -3486121 -140 6 -11 -67 141 -12 10 73|-5606713 -3486191 30 -10 14 11 32 230 -10 10 -101 1 0 -36 66 9 12 -7 -18 -36 -25 -172|-5606763 -3486220 -73 17 -12 -8 -22 -150 70 -30 12 7 25 164|-5606742 -3486221 -48 -264 45 -5 -3 -17 42 -5 37 251 -21 2 6 36 -58 2|-5606890 -3486297 -123 16 -13 -22 -21 2 -3 19 -31 1 -27 -166 143 -14 2 14 43 -1 16 66 -35 10 2 15 40 1 7 59|-5606797 -3486410 -76 26 -19 -73 38 -23 42 -5 15 75|-5606787 -3486011 -65 11 -13 -97 145 -2 14 92 -81 -4|-5606876 -3486023 -38 4 3 21 -55 -2 -37 -166 -7 -100 89 -3 45 246|-5606799 -3485961 -15 13 -186 2 -40 -27 -35 -283 27 -3 10 10 31 129 14 138 167 -2 27 23|-5606874 -3486007 -37 9 -3 -21 38 -4 2 16|-5606772 -3485961 24 -24 0 36 -24 -12
+P;BARRIO SAN NICOLAS;140;;01/01/2022;Martes y sábados - turno vespertino;-;-5607579 -3485810 -6 -68 -35 -51 77 -7 46 351 -47 -15 -29 -37 -10 -36 43 -19 -39 -118|-5607796 -3485874 -23 -25 16 -25 40 -12 81 4 66 41 13 67 -18 8 -175 -58|-5607633 -3485960 15 -105 -20 -168 50 -13 45 285 -90 1|-5607594 -3486281 -62 -3 -26 16 -112 -11 -68 15 -23 -27 -8 -43 288 -32 11 85|-5607807 -3485858 119 31 77 39 22 19 20 67 -23 7 -31 -47 -49 -35 -199 -72 33 -38 31 29|-5607652 -3486076 -15 119 -70 2 -11 -35 32 -41 17 -132 29 5 18 82|-5607771 -3486022 -43 -48 45 0 22 5 -24 43|-5607744 -3486087 -79 -4 -21 -74 110 -1 -10 79|-5607678 -3486180 -171 -11 3 -56 163 -3 5 70
+P;Cooperativa COVICOTER I;43;;07/03/2025;Sábados - turno vespertino;Lunes, miércoles y viernes - turno matutino;-5612023 -3484452 -15 -36 -40 12 -6 -11 41 -13 -10 -24 46 -15 33 72 -49 15
+P;Cooperativa COVIMA;18;;01/01/2022;Miércoles - turno matutino;-;-5619639 -3484739 -61 39 -18 -18 66 -39 13 18
+P;Complejo Town Park;284;4;01/11/2024;Viernes - turno vespertino;Martes, jueves, sábados y domingos - turno matutino;-5619964 -3484746 91 113 58 -15 8 12 -167 74 -105 -124 115 -60
+P;Cooperativa COVIESSU;29;;06/01/2026;Viernes - turno matutino;Martes y viernes - turno matutino;-5620687 -3484875 42 -24 19 21 -37 23 -24 -20
+P;Cooperativa CAMVU;50;2;19/08/2022;- turno matutino;Lunes, miércoles y viernes - turno matutino;-5622297 -3484447 14 18 -67 36 -28 -35 135 -69 5 18 -59 32
+P;Cooperativa COVIMT 3;44;3;10/11/2022;Martes, jueves y sábados - turno matutino;Miércoles y domingos - turno vespertino;-5622890 -3483737 -58 35 -99 -105 46 -27 111 97
+P;Cooperativa COVIPLAZA 2010;30;1;19/08/2022;Martes, jueves y sábados - turno matutino;Miércoles y domingos - turno vespertino;-5623706 -3483320 -38 22 -63 -74 38 -21 63 73
+P;Cooperativa COVIJAVE II;40;1;19/08/2022;Martes, jueves y sábados - turno matutino;Miércoles y domingos - turno vespertino;-5623638 -3483241 -38 22 -68 -79 38 -22 68 79
+P;Cooperativa COVISER;30;;22/09/2022;Martes, jueves y sábados - turno matutino;Miércoles y domingos - turno vespertino;-5623586 -3483271 -38 22 -68 -79 38 -21 68 78
+P;Cooperativa JUAN PABLO II;60;2;07/03/2025;Sábados - turno matutino;Miércoles y domingos - turno vespertino;-5623148 -3482905 -13 -14 -15 8 -50 -63 113 -71 71 86 -106 54
+P;Complejo Danubio;50;;18/10/2024;Jueves - turno matutino;Martes y viernes - turno matutino;-5621863 -3483049 -50 17 -24 -57 52 -30 22 70
+P;Cooperativa MESA 3;257;4;14/07/2022;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5622034 -3482697 28 16 13 77 -275 169 -62 -98 296 -164
+P;Cooperativa COVIMT 1;30;2;14/07/2022;Martes, jueves y sábados - turno vespertino;Lunes, miércoles y viernes - turno matutino;-5620398 -3482663 -73 -51 79 -56 60 59 -66 48
+P;Cooperativa COVIFUTURA;41;1;14/07/2022;Martes y viernes - turno vespertino;Lunes, miércoles y viernes - turno matutino;-5620132 -3481741 -85 -112 59 -34 35 46 28 -15 50 64 -87 51
+P;Cooperativa COVIAUTE 2;50;2;14/07/2022;Martes, jueves y sábados - turno matutino;Lunes, miércoles y viernes - turno matutino;-5623362 -3481351 -114 -74 54 -48 38 32 59 -35 50 35 -87 90
+P;Cooperativa COVI 6 de MAYO;35;;18/10/2024;Martes, jueves y sábados - turno matutino;Martes - turno matutino;-5623560 -3480692 61 -10 29 102 -60 12 -30 -104
+P;Complejo América;1.168;;01/01/2022;Martes, jueves y sábados - turno matutino;-;-5622939 -3480073 -39 95 -36 26 -44 112 -72 -29 -14 24 -60 -18 70 -168 195 -42|-5622964 -3479774 -97 -27 46 -124 83 22 6 -14 78 23 -14 33 35 10 -137 77|-5623269 -3479697 -7 -21 46 -79 -7 -11 19 -48 81 20 10 -24 35 9 -75 185 -102 -31|-5623010 -3479934 40 -38 40 -103 42 -8 50 180 -92 -26 -7 15 -73 -20|-5623356 -3479983 211 -47 -46 111 -160 -44 -5 -20|-5623348 -3479955 153 44 -42 80 -81 -24 -30 -100|-5623086 -3479838 25 6 -13 37 102 26 -186 103 72 -172|-5623315 -3479845 73 20 2 28 -40 69 -35 -117|-5623246 -3479616 -22 -73 100 29 -78 44
+P;Cooperativa COVISAP 2;17;2;18/10/2024;Jueves - turno matutino;Martes y sábados - turno matutino;-5623264 -3479614 -62 38 -74 -88 113 -60 23 110
+P;Cooperativa COVIONODRA;14;1;14/07/2022;Martes, jueves y sábados - turno matutino;Martes, jueves y sábados - turno matutino;-5625454 -3479086 -22 20 -58 -45 22 -20 58 45
+I;Circunvalación Durango 1374;;-5620769 -3490791
+I;Ituzaingó esquina Sarandí;;-5620378 -3490711
+I;Juan Lindolfo Cuestas entre Washington y 25 de Mayo;;-5621328 -3490892
+I;Juan Lindolfo Cuestas y Buenos Aires;;-5621180 -3491063
+I;Ituzaingó entre Piedras y Cerrito;;-5620534 -3490468
+I;Juncal esquina Buenos Aires;;-5620075 -3490708
+I;Reconquista entre Pérez Castellano y Colón;;-5620847 -3491051
+I;Juncal entre Rambla Franklin D. Roosvelt y Piedras;;-5620237 -3490251
+I;Misiones esquina Reconquista;;-5620507 -3490969
+I;Ciudadela esquina Camacuá;;-5620038 -3490938
+I;Convención esquina Canelones;;-5619678 -3490882
+I;Río Negro esquina Carlos Gardel;;-5619307 -3491146
+I;Paraguay esquina Soriano;;-5619221 -3490801
+I;Carlos Quijano esquina Soriano;;-5618892 -3490773
+I;Florida esquina Cerro Largo;;-5619960 -3490227
+I;Colonia esquina Andes;;-5619821 -3490522
+I;Avenida Libertador esquina Río Negro;;-5619382 -3490452
+I;Carlos Quijano esquina Durazno;;-5618854 -3491066
+I;Río Negro esquina Paysandú;;-5619413 -3490177
+I;Cuareim esquina Uruguay;;-5619057 -3490232
+I;Club de Pesca Villa del Cerro;;-5624726 -3489546
+I;Supermercado Ta-Ta;;-5624801 -3489027
+I;Cancha Rampla Jrs.;A partir de las 10 h.;-5624673 -3489096
+I;Camino Castro y Camino Carlos María de Pena;;-5620057 -3485089
+I;Camino Castro y Avenida Islas Canarias;;-5620054 -3485088
+I;Ramón Cáceres esquina Mauá;;-5620052 -3485088
+I;Camino Paso Calpino (detrás de la ferretería Colonos);;-5622372 -3478579
+I;Av. Carlos María Ramírez y Concordia (Farmacia Gerard);;-5623948 -3486895
+I;Av. Carlos María Ramírez y Rivera Indarte (Veterinaria Safari);;-5623631 -3486629
+I;Av. Carlos María Ramírez y Carlos Tellier (Nany Motos, Pelumania y Juan Ikatch bicicletas);;-5623232 -3486304
+I;Camambu y Benito Riquet (Autoservice D & D);;-5623792 -3487157
+I;Baltasar Montero Vidaurreta y Heredia (Almacén y Salón TITO);;-5623393 -3486967
+I;Emilio Romero y Agustín Muñoz (Salón Jamaica);;-5622834 -3486769
+I;Al lado de la garita del Anfiteatro de los Fogones;;-5622611 -3483374
+I;Atrás de la Cooperativa Nilo Villa Teresa;;-5622710 -3483301
+I;Av. José Belloni esq. Cno. Proción (ex garita policial);;-5613664 -3478071
+I;San José, 172 (Salón Comunal Villa Camila);;-5613938 -3477736
+I;Génova y Cno. Maldonado (Supermercado 24 h);;-5611559 -3483621
+I;Turín y Cno. Maldonado (Estación de servicio Axion);;-5611813 -3483763
+I;Libia y Cno. Maldonado (Club de Leones);;-5612456 -3484155
+I;Rafael y Tesino (Pizzería Merce & Gabo);;-5612372 -3483498
+I;Cno. Capitán Mateo Tula Dufort esq. Av. Don Pedro de Mendoza;;-5615622 -3482162
+I;Av. Don Pedro de Mendoza esq. Cno. Domingo Arena.;;-5615688 -3481876
+I;Yaguareté esq. Paralela a Guaviyú;;-5612050 -3485788
+I;Urutau esq. Ñacurutú;;-5611837 -3485843
+I;Antonio Pena y Av. Arq. Horacio Acosta y Lara;;-5605352 -3487048
+I;Parque Débora Céspedes;Lunes a viernes de 8 a 19 h.;-5624723 -3488180
+I;FOICA;Lunes a viernes de 10 a 17 h;-5624931 -3488512
+I;Escuela Luisa Casterán;Lunes a viernes de 8 a 12 h.;-5625427 -3488081
+I;Plaza de Deportes N° 11 Treinta y Tres Orientales;Lunes a viernes de 8 a 19 h.;-5625231 -3488125
+I;Conocida Sepastopol esq. C. 3 de 15 Metros;;-5611518 -3483991
+I;12 de Octubre entre C. 15 Metros y C. 17 Metros;;-5611212 -3484262
+I;Club Verdirrojo;Lunes a viernes de 15 a 20 h.;-5624725 -3488647
+I;Escuela N° 30;Lunes a viernes de 8.30 a 12 h.;-5625015 -3489162
+I;Seccional de Policía N° 24;Todos los días de 7 a 22 h.;-5625289 -3488729
+I;Colegio Santa María de la Ayuda;Lunes a viernes de 8 a 16 h.;-5625212 -3488721
+I;Sede del Centro Comunal Zonal 18;Lunes a viernes de 10.30 a 15.30 h.;-5627425 -3483973
+I;Club de Baby Fútbol Naranja Mecánica;Lunes a viernes de 10 a 18 h.;-5627697 -3484506
+I;Sede social Las Torres y Tomkinson;Sábados de 10 a 13 h.;-5627399 -3484569
+D;Santiago Vázquez;808;29;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635457 -3478520 -82 -146 189 -375 -84 -31 799 -1009 28 -15 167 77 663 -326 249 316 -729 310 -140 115 -292 497 -226 275 -57 123 65 69 -429 75 -121 45
+D;Nuevo Llamas;1.144;34;30/04/2025;Viernes a partir de las 14 h.;Lunes y jueves a partir de las 13.30 h.;-5629636 -3480990 -840 -1118 1714 -776 687 895 -326 199 97 175 -458 239 -874 386
+D;Los Bulevares;834;35;30/04/2025;Martes a partir de las 14 h.;Martes y viernes a partir de las 13.30 h.;-5628075 -3481989 -466 -607 375 -188 -255 -314 346 -167 1116 1442 -1592 763 -211 -316 458 -239 -97 -175 326 -199
+D;Cerro - zona 0;750;27;22/11/2025;-;Lunes, jueves y sábados a partir de las 13.30 h.;-5624827 -3489473 212 30 -67 353 97 14 10 12 -70 345 -327 -46 145 -708
+D;Cerro - zona 1;1.691;47;17/10/2026;-;Martes y viernes a partir de las 14 h.;-5624718 -3487362 -523 -69 269 -1334 460 64 71 27 -66 7 -28 206 59 103 103 22 -3 9 -39 0 -26 100 -283 -40 -67 359 24 175 55 13 -12 84 63 12 -9 87 19 64 -47 22 -20 89
+D;Cerro - zona 2;1.880;48;24/10/2026;-;Lunes y jueves a partir de las 14 h.;-5625239 -3487433 -542 -71 216 -1072 541 76 -215 1067
+D;Cerro - zona 3;1.948;57;31/10/2026;-;Miércoles y sábados a partir de las 14 h.;-5625028 -3488498 -539 -76 126 -620 -89 -12 -79 -37 -2 -17 77 -58 -3 -75 11 -9 118 34 25 -176 21 -5 535 76 -201 975
+D;Cooperativa COVISUTD;38;2;27/12/2025;Miércoles a partir de las 9 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5627160 -3487286 48 8 -39 205 -49 -6 40 -207
+D;Cooperativa COVICOA II;30;3;27/12/2025;Miércoles a partir de las 9 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5627101 -3487276 39 4 -38 204 -39 -4 38 -204
+D;Cooperativa Plan Juntos;152;2;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625349 -3484871 87 -9 99 38 15 21 -53 23 35 57 -43 19 -27 -41 -23 -12 -68 17 -22 -113
+D;La Teja - zona 1;1.014;28;11/04/2026;-;Miércoles y sábados a partir de las 7 h.;-5623714 -3486688 -459 -371 149 -118 80 -42 88 -31 122 -18 93 0 485 108 -558 472
+D;La Teja - zona 2;1.110;27;11/04/2026;-;Lunes y jueves a partir de las 7 h.;-5623714 -3486688 558 -472 185 44 91 36 143 103 -660 548 -317 -259
+D;La Teja - zona 3;1.418;26;11/04/2026;-;Martes y viernes a partir de las 7 h.;-5623397 -3486429 660 -548 43 35 115 59 94 27 121 15 111 -9 -822 684 -322 -263
+D;Las Torres y Parque Tomkinson - zona 1;897;29;14/11/2026;-;Lunes y jueves a partir de las 7 h.;-5628249 -3485050 306 64 783 53 -166 616 -122 -6 -25 -52 -75 -19 -44 -44 -28 -96 -180 -23 -110 -67 -26 -33 6 -63 -36 -64 -55 -25 -60 -67 -28 -52 -59 -31 -73 -13 -52 -60 2 -16 42 -2
+D;Las Torres y Parque Tomkinson - zona 2;839;23;14/11/2026;-;Martes y viernes a partir de las 7 h.;-5628419 -3485088 -465 -69 -42 -15 106 -38 293 -71 294 -37 297 -14 339 30 495 92 27 15 -42 86 -43 176 -783 -53 -476 -102
+D;Las Torres y Parque Tomkinson - zona 3;574;20;14/11/2026;-;Miércoles y sábados a partir de las 7 h.;-5628884 -3485157 465 69 170 38 -42 2 -2 16 52 60 73 13 59 31 28 52 60 67 55 25 36 64 -6 63 26 33 110 67 180 23 28 96 44 44 75 19 25 52 122 6 -139 474 -47 4 -50 -11 -1465 -1266 101 -56 42 15
+D;Capurro - zona 1;802;17;30/01/2026;Martes a partir de las 7 h.;Lunes y jueves a partir de las 7 h.;-5621498 -3486460 -88 -75 -34 -96 -95 -147 -106 -110 -40 -20 -70 11 -102 -21 320 -247 80 35 304 202 -151 115 235 202 -203 293 -136 -93 86 -49
+D;Capurro - zona 2;809;19;30/01/2026;Jueves a partir de las 7 h.;Martes y viernes a partir de las 7 h.;-5621245 -3486611 -235 -202 151 -115 -304 -202 -80 -35 101 -82 345 142 355 110 -333 384
+D;Capurro - zona 3;730;15;30/01/2026;Sábados a partir de las 7 h.;Miércoles y sábados a partir de las 7 h.;-5621612 -3487247 111 -81 43 -18 340 -87 113 8 461 124 -228 147 -140 159 -355 -110 -345 -142
+D;A PARTIR DEL JUEVES 10/12 - Aires Puros;;;10/12/2026;;;-5619616 -3485740 128 -30 -63 244 -113 -18 -3 12 114 18 -53 84 -48 191 85 36 81 -84 127 -169 9 -46 27 -17 -16 -103 18 -67 -80 -102 159 -39 135 176 5 23 4 132 -46 278 -255 46 -59 -3 -60 41 -83 -66 -137 -26 90 -429 34 -82
+D;Complejo Habitacional Tobas;46;1;31/12/2025;-;Martes y sábados a partir de las 8.30 h.;-5615917 -3485974 -134 -171 45 -23 133 158 -44 36
+D;Transatlántico;430;14;02/06/2026;-;Lunes y jueves a partir de las 14 h.;-5612761 -3477244 -743 -150 44 -125 -285 -27 -13 -85 108 -445 14 -17 37 23 838 826
+D;Villa Camila;371;8;02/06/2026;-;Lunes y jueves a partir de las 10 h.;-5613748 -3477550 -443 -60 47 -278 433 51 -49 205 12 82
+D;Cooperativa Dionisio Díaz N.° 10;129;2;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5616155 -3481957 64 -287 120 18 -57 288 -127 -19
+D;Cooperativa Dionisio Díaz N.° 4;129;2;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5616028 -3481938 57 -288 122 17 -65 288 -114 -17
+D;Cooperativa Dionisio Díaz N.° 8;129;4;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5615759 -3482197 6 301 -161 -25 65 -288 90 12
+D;Carrasco "Sur" - zona 1;1.005;58;13/03/2026;Miércoles a partir de las 7 h.;Lunes y viernes a partir de las 8 h.;-5605857 -3488622 269 -510 398 146 156 105 158 82 361 132 999 468 -179 328 -2162 -751
+D;Carrasco "Sur" - zona 2;1.276;76;13/03/2026;Viernes a partir de las 7 h.;Martes y sábados a partir de las 8 h.;-5606218 -3487770 -105 -224 85 -37 78 -53 46 -51 332 -636 -76 148 2163 752 -70 170 -89 141 -2364 -210
+D;Carrasco "Sur" - zona 3;738;33;21/11/2026;Miércoles a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5607230 -3489100 1202 -416 55 84 155 129 152 101 48 46 10 26 -249 506 -1373 -476
+D;Carrasco "Sur" - zona 4;929;45;21/11/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5605857 -3488624 -187 359 -120 -42 -31 60 -1683 -579 281 -139 367 -135 1373 476
+D;Carrasco "Sur" - zona 5;768;35;28/11/2026;Miércoles a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5608217 -3488562 114 -114 225 -150 1355 467 -165 334 -1529 -537
+D;Carrasco "Sur" - zona 6;859;37;28/11/2026;Miércoles a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5606523 -3488359 328 112 31 -60 120 42 -56 106 -52 65 -80 59 -71 31 -12 26 94 198 -793 -78 -1314 -454 70 -192 41 -58 1529 537 165 -334
+D;Parque Rivera 1;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609697 -3487251 -189 -265 153 -74 192 273 -156 66
+D;Parque Rivera 2;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610035 -3487469 182 237 -348 53 -97 -133 214 -118 -6 -10 55 -29
+D;Parque Rivera 3;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609796 -3488001 -62 -84 7 23 -26 15 -16 -22 113 -141 83 119 -99 90
+D;Parque Rivera 4;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609146 -3487501 -188 120 -16 -36 176 -112 28 28
+D;Parque Rivera 5;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610551 -3487311 762 -942 164 -238 34 8 -172 246 -761 938 -27 -12
+D;Realojo Zum Felde;39;;25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610350 -3487508 44 -54 96 60 -41 48 -99 -54
+D;Cooperativa COVICOFU;14;;25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609624 -3487934 14 -7 90 128 -15 8 -89 -129
+D;Malvín - zona 1;*652 intradomiciliarios *1.634 intraprediales (entre las dos zonas);42 (entre las 2 zonas);23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609955 -3489113 -17 -608 182 51 154 -9 136 73 74 25 -194 466 -335 2
+D;Malvín - zona 2;*652 intradomiciliarios *1.634 intraprediales (entre las dos zonas);42 (entre las 2 zonas);23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609105 -3489064 -83 -20 -432 -31 194 -466 321 87 62 1 123 -24 3 34 -59 70 -47 97 -82 252
+D;Malvín - zona 3;1.952;33;07/11/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5610308 -3489656 20 552 -337 8 -9 -258 50 -234 276 -68
+D;Malvín - zona 4;1.952;33;07/11/2026;Viernes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5610288 -3489104 -20 -552 201 -78 79 0 56 14 17 607 -333 9
+D;Carrasco Norte;250;11;26/09/2026;-;Lunes y viernes a partir de las 14 h.;-5605812 -3486937 332 -103 132 -15 143 5 -9 65 -167 16 -401 106 -30 -74
+D;Cooperativa 25 de Agosto;12;;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5611095 -3487248 89 49 -8 8 -87 -47 6 -10
+D;Complejo 27 Sueños;47;3;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5610848 -3487686 84 -105 88 45 -94 93 -78 -33
+D;Sociedad Civil El Arenal;7;;26/09/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605323 -3487238 58 4 -2 15 -58 -5 2 -14
+D;Carrasco Norte;2.985;114;05/12/2026;-;Miércoles y domingos a partir de las 8 h.;-5603577 -3487542 -55 247 -42 64 -60 35 -196 54 -142 87 -57 58 -17 90 -35 31 -76 19 -100 -7 -150 14 -113 60 -105 35 -97 -22 -271 -115 -69 -48 -56 -12 13 -98 -142 -4 -133 14 -332 103 43 104 -83 24 -54 42 -85 101 -166 -81 -699 -231 -182 -37 -31 -674 77 -142 3024 279 391 10
+D;Cooperativa 8 de Abril PVS;35;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610653 -3481602 -68 96 -34 -18 66 -96 36 18
+D;Realojo Chacarita;51;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610760 -3481526 -58 -29 68 -95 56 27 -66 97
+D;Realojo Zitarrosa;27;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612181 -3486196 25 -37 213 116 -28 35 -210 -114
+D;Bella Italia;1.351;50;13/06/2026;-;Lunes y jueves a partir de las 14 h.;-5611613 -3483043 -773 -447 -19 -67 -256 -152 202 -99 204 -244 980 576 -307 356 -31 77
+D;Parque Guaraní;333;10;11/07/2026;-;Martes y sábados a partir de las 14 h.;-5612263 -3485654 267 -389 75 32 55 43 93 101 33 66 -523 147
+D;Cooperativa COVITIERRITA;24;1;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611232 -3484339 -6 -13 106 -32 6 20 -106 25
+D;Cooperativa TALIMIR;40;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611043 -3484210 -26 -56 69 -21 26 57 -69 20
+D;Cooperativa COVIMABE;28;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611587 -3484092 -15 -46 108 -32 -6 50 -87 28
+D;Cooperativa COVIFAMI II;30;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611722 -3484060 -16 -37 120 -36 3 48 -107 25
+D;Cooperativa COVIFAMI III;40;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611595 -3483933 -66 -41 98 -29 60 33 -4 11 -88 26
+D;Cooperativa COVITESOL;28;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611686 -3483908 -76 -46 64 -21 64 44 -52 23
+D;Abayubá;593;40;07/12/2024;A demanda por hogar - 092 250 260;Martes y viernes a partir de las 14 h.;-5622556 -3477704 108 -351 50 -212 -5 -166 155 -99 -23 198 215 371 149 193 -110 430 166 399 -134 82 -366 21 -11 -111 -253 12 -150 72 209 -839
+D;San Bartolo y Anexo;954;12;14/12/2024;A demanda por hogar - 092 250 260;Miércoles y sábados a partir de las 14 h.;-5621282 -3476388 -571 369 -112 -53 -38 -101 -59 -20 -32 -29 -18 -46 1 -65 -25 -40 31 -104 -6 -43 -32 -22 -184 -22 -45 -24 -155 -39 -53 -45 -27 -59 -59 -43 -112 -4 13 -87 150 -72 253 -12 11 111 366 -21 134 -82 175 218 394 335
+D;Colón "Norte";21;2;27/12/2025;-;Martes y viernes a partir de las 13.30 h.;-5622383 -3478619 11 -5 8 15 89 -44 -5 126 -64 36 -39 -128
+D;Prado “Norte”;633;20;30/12/2025;-;Lunes y jueves a partir de las 13.30 h.;-5620848 -3485320 473 -275 363 431 -148 140 -533 -175 -155 -121
+D;Barrio 14;259;10;15/05/2026;Sábados a partir de las 8 h.;Lunes y jueves a partir de las 9 h.;-5622718 -3482479 -171 -175 301 -181 161 188 -15 -1 -263 148 -13 21
+D;Barrio 31 de Agosto;75;;15/05/2026;-;Martes y viernes a partir de las 9 h.;-5622920 -3482503 36 -20 -67 -74 75 -45 159 162 -132 73 -71 -96
+D;Cooperativa Nilo Villa Teresa;82;2;29/05/2026;-;Miércoles y domingos a partir de las 14 h.;-5622517 -3483255 -180 106 -154 -185 39 -19 97 52 22 28 103 -18 73 36
+D;Cooperativa COVIFUR 1;28;;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623333 -3483038 -69 -78 61 -36 68 79 -60 35
+D;Cooperativa COVITELIZ;24;3;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623603 -3482903 -11 -38 -29 -32 98 -56 47 56 5 59 -110 11
+D;Cooperativa COVIGRUP 35;20;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623515 -3483054 -111 -129 12 -8 111 129 -12 8
+D;Cooperativa COVI TEJA 12;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623124 -3483351 60 -34 37 42 -58 35 -39 -43
+D;Cooperativa COVICIM;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623226 -3483465 -29 -43 113 -68 36 39 -120 72
+D;Cooperativa COVICON;14;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622725 -3484305 21 -12 82 98 -23 10 -80 -96
+D;Av. Lezica 6676;10;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625809 -3478741 -32 -53 42 -16 32 52 -42 17
+D;Paso de las Duranas;1.041;40;03/12/2026;-;Martes y viernes a partir de las 7 h.;-5619765 -3485142 82 12 80 51 49 97 20 59 -10 60 66 143 287 289 -534 326 -505 -497 304 -188 88 -168 -102 -22 37 -97 105 19 33 -84
+D;La Isla;449;11;08/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5624086 -3487186 -33 -270 26 -71 54 -41 260 6 93 50 67 19 38 -2 219 131 -3 124 -272 -57 -136 -5 -152 35 -161 81

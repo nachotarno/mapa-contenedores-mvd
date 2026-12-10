@@ -44,6 +44,8 @@ h1{font-size:20px;line-height:1.15;margin:0 0 4px;text-wrap:balance}
 .chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 10px;font:inherit;font-size:12.5px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;min-height:32px}
 .chip[aria-pressed=false]{background:transparent;color:var(--ink2);text-decoration:line-through;opacity:.75}
 .chip .sw{width:10px;height:10px}
+.chip .cnt{color:var(--ink2);font-size:11.5px;font-variant-numeric:tabular-nums;border-left:1px solid var(--line);padding-left:6px}
+.ctot{font-size:12px;color:var(--ink2);margin:-4px 0 10px}
 .chip:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .lbl{font-size:12px;color:var(--ink2);margin:6px 0 2px}
 select,.btn{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;padding:6px 8px;min-height:34px}
@@ -95,7 +97,7 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}
  </div>
 
  <div class="sec"><h2>Filtrar contenedores</h2>
-  <div class="lbl">Color · días desde el último levante</div><div class="chips" id="fColor"></div>
+  <div class="lbl">Color · días desde el último levante</div><div class="chips" id="fColor"></div><div class="ctot" id="ctot"></div>
   <div class="lbl">Frecuencia (días de recolección)</div><div class="chips" id="fFreq"></div>
   <div class="lbl">Se recolecta el día…</div><div class="chips" id="fDay"></div>
   <div class="lbl">Turno</div><div class="chips" id="fTurno"></div>
@@ -364,7 +366,7 @@ const F={cat:new Set([0,1,2,3,4]),freq:new Set(),day:null,turno:new Set(['Matuti
 const freqLabels=[...new Set(TL.map(t=>t.label))];freqLabels.forEach(l=>F.freq.add(l));
 function chip(cont,label,sw,pressed,onclick){const b=document.createElement('button');b.className='chip';b.type='button';b.setAttribute('aria-pressed',pressed);b.innerHTML=(sw?`<span class="sw dot" style="background:${sw}"></span>`:'')+esc(label);b.onclick=()=>{onclick(b);apply()};cont.appendChild(b);return b}
 const toggleSet=(set,v)=>b=>{if(set.has(v))set.delete(v);else set.add(v);b.setAttribute('aria-pressed',set.has(v))};
-CATS.forEach((c,i)=>chip($('fColor'),c.l,c.c,true,toggleSet(F.cat,i)));
+const catBtns=CATS.map((c,i)=>{const b=chip($('fColor'),c.l,c.c,true,toggleSet(F.cat,i));const n=document.createElement('span');n.className='cnt';b.appendChild(n);return n});
 freqLabels.forEach(l=>chip($('fFreq'),l,null,true,toggleSet(F.freq,l)));
 const dayBtns=[1,2,3,4,5,6,0].map(d=>chip($('fDay'),DAYN[d],null,false,b=>{F.day=F.day===d?null:d;dayBtns.forEach(x=>x.setAttribute('aria-pressed',x===b&&F.day!==null))}));
 dayBtns.forEach(b=>b.setAttribute('aria-pressed','true'));
@@ -379,16 +381,19 @@ $('fMun').onchange=e=>{F.mun=e.target.value;F.circ='';fillCirc();apply()};
 $('fCirc').onchange=e=>{F.circ=e.target.value;apply();if(F.circ&&circLayers[F.circ])map.fitBounds(circLayers[F.circ].getBounds(),{maxZoom:16})};
 $('reset').onclick=()=>{F.cat=new Set([0,1,2,3,4]);F.freq=new Set(freqLabels);F.day=null;F.turno=new Set(['Matutino','Vespertino','Nocturno']);F.est=new Set(['a','i']);F.mun='';F.circ='';$('fMun').value='';fillCirc();document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed','true'));apply()};
 
-const pass=o=>{const tl=TL[o.t];if(!tl)return false;if(!F.cat.has(o.cat))return false;if(!F.freq.has(tl.label))return false;if(F.day!==null&&!tl.days.includes(F.day))return false;if(!F.turno.has(tl.turno))return false;if(!F.est.has(o.ina?'i':'a'))return false;if(F.mun&&o.mun!==F.mun)return false;if(F.circ&&o.c!==F.circ)return false;return true};
+const pass=(o,noCat)=>{const tl=TL[o.t];if(!tl)return false;if(!noCat&&!F.cat.has(o.cat))return false;if(!F.freq.has(tl.label))return false;if(F.day!==null&&!tl.days.includes(F.day))return false;if(!F.turno.has(tl.turno))return false;if(!F.est.has(o.ina?'i':'a'))return false;if(F.mun&&o.mun!==F.mun)return false;if(F.circ&&o.c!==F.circ)return false;return true};
 let visible=[];
 function apply(){
- ptsL.clearLayers();inaL.clearLayers();haloL.clearLayers();visible=conts.filter(pass);
+ ptsL.clearLayers();inaL.clearLayers();haloL.clearLayers();visible=conts.filter(o=>pass(o));
  const zoomR=map.getZoom()>=15?6:map.getZoom()>=13?4.5:3.2;
  for(const o of visible){const col=CATS[o.cat].c;
   if(o.ina){L.circleMarker([o.lat,o.lon],{pane:'pts',renderer:canvas,radius:zoomR+2,color:'#191919',weight:2,fillColor:'#ffffff',fillOpacity:1}).bindPopup(()=>contPop(o)).addTo(inaL)}
   else L.circleMarker([o.lat,o.lon],{pane:'pts',renderer:canvas,radius:zoomR,color:'#fff',weight:.8,fillColor:col,fillOpacity:1}).bindPopup(()=>contPop(o)).addTo(ptsL);
   if(map.hasLayer(haloL))L.circle([o.lat,o.lon],{pane:'halo',renderer:canvas,radius:HR,stroke:true,color:o.ina?'#191919':col,weight:.6,opacity:.6,fillColor:o.ina?'#999':col,fillOpacity:.14,interactive:false}).addTo(haloL)}
  const act=visible.filter(o=>!o.ina);
+ const base=conts.filter(o=>pass(o,true)),cc=[0,0,0,0,0];base.forEach(o=>cc[o.cat]++);
+ catBtns.forEach((n,i)=>{n.textContent=fmt(cc[i])+' · '+(base.length?(cc[i]/base.length*100).toFixed(1).replace('.',','):'0')+'%'});
+ $('ctot').textContent='Total: '+fmt(base.length)+' contenedores con los demás filtros aplicados. Mostrando '+fmt(visible.length)+'.';
  $('k1').textContent=fmt(visible.length);$('k2').textContent=fmt(act.filter(o=>o.d>3).length);
  counts()}
 map.on('zoomend',()=>apply());

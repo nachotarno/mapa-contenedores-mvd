@@ -466,9 +466,12 @@ D;Cooperativa Plan Juntos;152;2;20/03/2026;Lunes a partir de las 7 h.;Miércoles
 D;La Teja - zona 1;1.014;28;11/04/2026;-;Miércoles y sábados a partir de las 7 h.;-5623714 -3486688 -459 -371 149 -118 80 -42 88 -31 122 -18 93 0 485 108 -558 472
 D;La Teja - zona 2;1.110;27;11/04/2026;-;Lunes y jueves a partir de las 7 h.;-5623714 -3486688 558 -472 185 44 91 36 143 103 -660 548 -317 -259
 D;La Teja - zona 3;1.418;26;11/04/2026;-;Martes y viernes a partir de las 7 h.;-5623397 -3486429 660 -548 43 35 115 59 94 27 121 15 111 -9 -822 684 -322 -263
+D;A PARTIR DEL SÁBADO 12/12 - La Teja - zona 4;;;12/12/2026;;;-5624339 -3486403 18 -40 12 -169 -18 -36 -62 -63 -34 -87 -33 -24 291 -246 609 502 -476 400 -307 -237
+D;A PARTIR DEL SÁBADO 12/12 - La Teja - zona 6;;;12/12/2026;;;-5623233 -3486304 403 325 -480 400 -401 -326 478 -399
 D;Las Torres y Parque Tomkinson - zona 1;897;29;14/11/2026;-;Lunes y jueves a partir de las 7 h.;-5628249 -3485050 306 64 783 53 -166 616 -122 -6 -25 -52 -75 -19 -44 -44 -28 -96 -180 -23 -110 -67 -26 -33 6 -63 -36 -64 -55 -25 -60 -67 -28 -52 -59 -31 -73 -13 -52 -60 2 -16 42 -2
 D;Las Torres y Parque Tomkinson - zona 2;839;23;14/11/2026;-;Martes y viernes a partir de las 7 h.;-5628419 -3485088 -465 -69 -42 -15 106 -38 293 -71 294 -37 297 -14 339 30 495 92 27 15 -42 86 -43 176 -783 -53 -476 -102
 D;Las Torres y Parque Tomkinson - zona 3;574;20;14/11/2026;-;Miércoles y sábados a partir de las 7 h.;-5628884 -3485157 465 69 170 38 -42 2 -2 16 52 60 73 13 59 31 28 52 60 67 55 25 36 64 -6 63 26 33 110 67 180 23 28 96 44 44 75 19 25 52 122 6 -139 474 -47 4 -50 -11 -1465 -1266 101 -56 42 15
+D;La Isla;449;11;08/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5624086 -3487186 -33 -270 26 -71 54 -41 260 6 93 50 67 19 38 -2 219 131 -3 124 -272 -57 -136 -5 -152 35 -161 81
 D;Capurro - zona 1;802;17;30/01/2026;Martes a partir de las 7 h.;Lunes y jueves a partir de las 7 h.;-5621498 -3486460 -88 -75 -34 -96 -95 -147 -106 -110 -40 -20 -70 11 -102 -21 320 -247 80 35 304 202 -151 115 235 202 -203 293 -136 -93 86 -49
 D;Capurro - zona 2;809;19;30/01/2026;Jueves a partir de las 7 h.;Martes y viernes a partir de las 7 h.;-5621245 -3486611 -235 -202 151 -115 -304 -202 -80 -35 101 -82 345 142 355 110 -333 384
 D;Capurro - zona 3;730;15;30/01/2026;Sábados a partir de las 7 h.;Miércoles y sábados a partir de las 7 h.;-5621612 -3487247 111 -81 43 -18 340 -87 113 8 461 124 -228 147 -140 159 -355 -110 -345 -142
@@ -527,4 +530,4 @@ D;Cooperativa COVICIM;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y 
 D;Cooperativa COVICON;14;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622725 -3484305 21 -12 82 98 -23 10 -80 -96
 D;Av. Lezica 6676;10;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625809 -3478741 -32 -53 42 -16 32 52 -42 17
 D;Paso de las Duranas;1.041;40;03/12/2026;-;Martes y viernes a partir de las 7 h.;-5619765 -3485142 82 12 80 51 49 97 20 59 -10 60 66 143 287 289 -534 326 -505 -497 304 -188 88 -168 -102 -22 37 -97 105 19 33 -84
-D;La Isla;449;11;08/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5624086 -3487186 -33 -270 26 -71 54 -41 260 6 93 50 67 19 38 -2 219 131 -3 124 -272 -57 -136 -5 -152 35 -161 81
+D;A PARTIR DEL SÁBADO 12/12 - La Teja - zona 5;;;12/12/2026;;;-5623556 -3486566 323 262 -478 399 -321 -261 476 -400

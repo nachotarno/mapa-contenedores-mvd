@@ -467,6 +467,7 @@ D;La Teja - zona 1;1.014;28;11/04/2026;-;Miércoles y sábados a partir de las 7
 D;La Teja - zona 2;1.110;27;11/04/2026;-;Lunes y jueves a partir de las 7 h.;-5623714 -3486688 558 -472 185 44 91 36 143 103 -660 548 -317 -259
 D;La Teja - zona 3;1.418;26;11/04/2026;-;Martes y viernes a partir de las 7 h.;-5623397 -3486429 660 -548 43 35 115 59 94 27 121 15 111 -9 -822 684 -322 -263
 D;A PARTIR DEL SÁBADO 12/12 - La Teja - zona 4;;;12/12/2026;;;-5624339 -3486403 18 -40 12 -169 -18 -36 -62 -63 -34 -87 -33 -24 291 -246 609 502 -476 400 -307 -237
+D;A PARTIR DEL SÁBADO 12/12 - La Teja - zona 5;;;12/12/2026;;;-5623556 -3486566 323 262 -478 399 -321 -261 476 -400
 D;A PARTIR DEL SÁBADO 12/12 - La Teja - zona 6;;;12/12/2026;;;-5623233 -3486304 403 325 -480 400 -401 -326 478 -399
 D;Las Torres y Parque Tomkinson - zona 1;897;29;14/11/2026;-;Lunes y jueves a partir de las 7 h.;-5628249 -3485050 306 64 783 53 -166 616 -122 -6 -25 -52 -75 -19 -44 -44 -28 -96 -180 -23 -110 -67 -26 -33 6 -63 -36 -64 -55 -25 -60 -67 -28 -52 -59 -31 -73 -13 -52 -60 2 -16 42 -2
 D;Las Torres y Parque Tomkinson - zona 2;839;23;14/11/2026;-;Martes y viernes a partir de las 7 h.;-5628419 -3485088 -465 -69 -42 -15 106 -38 293 -71 294 -37 297 -14 339 30 495 92 27 15 -42 86 -43 176 -783 -53 -476 -102
@@ -530,4 +531,3 @@ D;Cooperativa COVICIM;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y 
 D;Cooperativa COVICON;14;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622725 -3484305 21 -12 82 98 -23 10 -80 -96
 D;Av. Lezica 6676;10;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625809 -3478741 -32 -53 42 -16 32 52 -42 17
 D;Paso de las Duranas;1.041;40;03/12/2026;-;Martes y viernes a partir de las 7 h.;-5619765 -3485142 82 12 80 51 49 97 20 59 -10 60 66 143 287 289 -534 326 -505 -497 304 -188 88 -168 -102 -22 37 -97 105 19 33 -84
-D;A PARTIR DEL SÁBADO 12/12 - La Teja - zona 5;;;12/12/2026;;;-5623556 -3486566 323 262 -478 399 -321 -261 476 -400

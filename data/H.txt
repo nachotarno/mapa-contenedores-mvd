@@ -466,6 +466,7 @@ D;Cooperativa Plan Juntos;152;2;20/03/2026;Lunes a partir de las 7 h.;Miércoles
 D;La Teja - zona 1;1.014;28;11/04/2026;-;Miércoles y sábados a partir de las 7 h.;-5623714 -3486688 -459 -371 149 -118 80 -42 88 -31 122 -18 93 0 485 108 -558 472
 D;La Teja - zona 2;1.110;27;11/04/2026;-;Lunes y jueves a partir de las 7 h.;-5623714 -3486688 558 -472 185 44 91 36 143 103 -660 548 -317 -259
 D;La Teja - zona 3;1.418;26;11/04/2026;-;Martes y viernes a partir de las 7 h.;-5623397 -3486429 660 -548 43 35 115 59 94 27 121 15 111 -9 -822 684 -322 -263
+D;La Teja - zona 4;992;24;12/12/2026;-;Lunes y jueves a partir de las 7 h.;-5624339 -3486403 18 -40 12 -169 -18 -36 -62 -63 -34 -87 -33 -24 291 -246 609 502 -476 400 -307 -237
 D;La Teja - zona 5;1.176;23;12/12/2026;-;Martes y viernes a partir de las 7 h.;-5623556 -3486566 323 262 -478 399 -321 -261 476 -400
 D;La Teja - zona 6;969;24;12/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5623233 -3486304 403 325 -480 400 -401 -326 478 -399
 D;Las Torres y Parque Tomkinson - zona 1;897;29;14/11/2026;-;Lunes y jueves a partir de las 7 h.;-5628249 -3485050 306 64 783 53 -166 616 -122 -6 -25 -52 -75 -19 -44 -44 -28 -96 -180 -23 -110 -67 -26 -33 6 -63 -36 -64 -55 -25 -60 -67 -28 -52 -59 -31 -73 -13 -52 -60 2 -16 42 -2
@@ -476,6 +477,9 @@ D;Capurro - zona 1;802;17;30/01/2026;Martes a partir de las 7 h.;Lunes y jueves 
 D;Capurro - zona 2;809;19;30/01/2026;Jueves a partir de las 7 h.;Martes y viernes a partir de las 7 h.;-5621245 -3486611 -235 -202 151 -115 -304 -202 -80 -35 101 -82 345 142 355 110 -333 384
 D;Capurro - zona 3;730;15;30/01/2026;Sábados a partir de las 7 h.;Miércoles y sábados a partir de las 7 h.;-5621612 -3487247 111 -81 43 -18 340 -87 113 8 461 124 -228 147 -140 159 -355 -110 -345 -142
 D;Aires Puros;665;18;10/12/2026;-;Lunes y jueves a partir de las 7 h.;-5619616 -3485740 128 -30 -63 244 -113 -18 -3 12 114 18 -53 84 -48 191 85 36 81 -84 127 -169 9 -46 27 -17 -16 -103 18 -67 -80 -102 159 -39 135 176 5 23 4 132 -46 278 -255 46 -59 -3 -60 41 -83 -66 -137 -26 90 -429 34 -82
+D;A PARTIR DEL SÁBADO 19/12 - Atahualpa - zona 1;;;19/12/2026;;;-5619362 -3486210 63 23 461 -196 162 -55 -14 186 61 146 -213 104 -154 91 -107 36 -296 83 -105 17 -100 -14 2 -42 81 -163 159 -216
+D;A PARTIR DEL SÁBADO 19/12 - Atahualpa - zona 2;;;19/12/2026;;;-5619025 -3487135 425 30 -63 489 -151 -10 -37 -118 -316 80 -26 2 -32 -18 64 -245 136 -210
+D;A PARTIR DEL SÁBADO 19/12 - Atahualpa - zona 3;;;19/12/2026;;;-5619225 -3486680 32 18 26 -2 316 -80 37 118 151 10 -13 178 -162 55 -461 196 -53 -19 -10 -4 26 -38 111 -432
 D;Complejo Habitacional Tobas;46;1;31/12/2025;-;Martes y sábados a partir de las 8.30 h.;-5615917 -3485974 -134 -171 45 -23 133 158 -44 36
 D;Transatlántico;430;14;02/06/2026;-;Lunes y jueves a partir de las 14 h.;-5612761 -3477244 -743 -150 44 -125 -285 -27 -13 -85 108 -445 14 -17 37 23 838 826
 D;Villa Camila;371;8;02/06/2026;-;Lunes y jueves a partir de las 10 h.;-5613748 -3477550 -443 -60 47 -278 433 51 -49 205 12 82
@@ -504,6 +508,9 @@ D;Cooperativa 25 de Agosto;12;;26/09/2026;Lunes a partir de las 8 h.;Martes y s�
 D;Complejo 27 Sueños;47;3;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5610848 -3487686 84 -105 88 45 -94 93 -78 -33
 D;Sociedad Civil El Arenal;7;;26/09/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605323 -3487238 58 4 -2 15 -58 -5 2 -14
 D;Carrasco Norte;2.985;114;05/12/2026;-;Miércoles y domingos a partir de las 8 h.;-5603577 -3487542 -55 247 -42 64 -60 35 -196 54 -142 87 -57 58 -17 90 -35 31 -76 19 -100 -7 -150 14 -113 60 -105 35 -97 -22 -271 -115 -69 -48 -56 -12 13 -98 -142 -4 -133 14 -332 103 43 104 -83 24 -54 42 -85 101 -166 -81 -699 -231 -182 -37 -31 -674 77 -142 3024 279 391 10
+D;A PARTIR DEL JUEVES 17/12 - Punta Gorda - zona 1;;;17/12/2026;;;-5606803 -3489247 -195 -50 -154 -63 -128 -83 4 -25 -15 -25 -29 -7 -24 15 -42 -17 -187 -131 2 -47 242 -20 275 -115 198 -28 118 -44 105 -23 111 -3 101 40 393 357 -775 269
+D;A PARTIR DEL JUEVES 17/12 - Punta Gorda - zona 2;;;17/12/2026;;;-5607294 -3489078 -710 5 12 -215 -111 -530 65 -107 370 230 97 15 -2 47 187 131 42 17 -5 39 24 21 23 0 22 -18 128 83 89 40 260 73 -491 169
+D;A PARTIR DEL JUEVES 17/12 - Punta Gorda - zona 3;;;17/12/2026;;;-5609064 -3489062 29 -174 220 -271 -32 -22 242 -1 78 11 85 -8 45 -49 146 -253 23 -94 21 -36 66 -19 103 53 -65 107 111 530 -12 215 -1060 11
 D;Cooperativa 8 de Abril PVS;35;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610653 -3481602 -68 96 -34 -18 66 -96 36 18
 D;Realojo Chacarita;51;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610760 -3481526 -58 -29 68 -95 56 27 -66 97
 D;Realojo Zitarrosa;27;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612181 -3486196 25 -37 213 116 -28 35 -210 -114
@@ -530,4 +537,3 @@ D;Cooperativa COVICIM;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y 
 D;Cooperativa COVICON;14;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622725 -3484305 21 -12 82 98 -23 10 -80 -96
 D;Av. Lezica 6676;10;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625809 -3478741 -32 -53 42 -16 32 52 -42 17
 D;Paso de las Duranas;1.041;40;03/12/2026;-;Martes y viernes a partir de las 7 h.;-5619765 -3485142 82 12 80 51 49 97 20 59 -10 60 66 143 287 289 -534 326 -505 -497 304 -188 88 -168 -102 -22 37 -97 105 19 33 -84
-D;La Teja - zona 4;992;24;12/12/2026;-;Lunes y jueves a partir de las 7 h.;-5624339 -3486403 18 -40 12 -169 -18 -36 -62 -63 -34 -87 -33 -24 291 -246 609 502 -476 400 -307 -237

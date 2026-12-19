@@ -6,90 +6,6 @@ M;Límites del Municipio D;-5614249 -3471416 -673 -571 -498 -122 -214 -157 -292 
 M;Límites del Municipio E;-5605707 -3486850 -285 184 -983 -343 -1107 8 -1423 -229 -728 57 -580 184 -1776 -347 -630 -22 -306 214 -1721 -1056 486 -682 562 201 402 23 1634 -1383 354 193 273 37 97 -60 111 89 407 58 691 -63 114 -102 -50 -83 71 -9 306 282 207 -44 506 199 192 -96 50 73 314 -9 211 -227 92 -247 158 14 272 209 231 32 252 -47 77 -88 -62 -30 140 -76 227 121 177 -70 285 15 623 539 497 313 3699 1706 -351 -84 -1058 -474 -444 185 -179 550 -324 122 -191 239 -560 121 -452 -202 -508 105
 M;Límites del Municipio F;-5605459 -3476030 -482 -928 -371 58 -158 102 -28 147 -144 53 -126 -209 -160 -28 29 -114 -161 -322 -481 93 -129 -257 -636 -247 53 -147 -212 28 -328 -113 -71 -110 -1736 -877 -59 -156 -468 -15 -1591 -787 -917 -115 -461 -2913 -1460 -1767 1114 -685 95 -559 727 -623 209 -75 -114 -548 306 -214 663 26 1727 342 1057 -248 1713 239 1056 -14 1011 347 -93 71 35 151 417 429 8 399 203 423 -83 2544 313 496 -101 543 554 837 255 202 365 -6 104 77 -148 152 156 200 -135 116 -6 208 88 95 185 10 9 91 -36 50 -255 -35 75 106 -213 288 135 129 221 -16 -66 131 283 292 19 270 190 44 256 -62 -48 235 168 -20 192 84 33 168 -20 250 -154 8 16 152 -245 124 -148 476 -235 176 -1 152 -134 41 -29 186 -623 128 -168 236 -382 -144 -424 149
 M;Límites del Municipio G;-5631370 -3470265 -199 81 -206 -102 -685 66 -251 -216 -354 -675 -600 -462 -335 242 -218 17 -430 -588 -93 -250 -342 -172 -242 -289 77 -99 121 17 12 -80 203 34 80 -207 158 -38 84 -146 -85 -80 109 -18 -104 -119 -72 93 -54 -41 250 -130 -25 -244 84 -108 271 -103 165 -146 -28 -80 98 -26 -273 -329 417 -272 -132 10 54 -167 58 12 -88 -151 129 -169 -95 -213 -67 70 -66 -289 -255 -260 -148 39 -91 -199 62 -348 257 -551 25 -647 -357 -557 -317 -192 403 -65 1106 256 1295 -195 724 -1033 494 -212 -232 -171 3958 -2113 1080 272 132 -21 82 -324 -266 -103 -10 -191 -163 -58 314 -439 417 344 676 -466 -122 -108 104 -71 4628 -2645 10 129 198 118 104 200 375 138 240 416 165 36 247 -96 206 148 95 101 44 272 287 240 -58 130 185 69 12 150 -211 301 159 355 -108 202 -174 97 -57 355 -259 209 11 219 213 338 -17 270 235 176 -24 120 -210 138 306 316 -177 74 55 101 -231 181 -36 135 213 388 -487 429 -215 303 102 165 -66 172 81 196 -98 260 48 472 269 246 -11 182 -562 478 62 102 120 17 163 306 140 20 250 -116 380 138 400 20 52 282 -150 206 42 154 267 98 -45 113 169 271 205 38 161 143 16 433 273 385 133 644 -47 125 -300 199 67 246 -251 257 34 178 -170 246 22 228 -101 72 -203 -2 -391 -202 -599 -28 -101 -61 -372 110 -127 -111 -49 -257 -241 -154 -298 -76 -436 -306 -189 -356 39 -104 -281 -305 -79 -292 -393 -241 15 -305 -252 -195 -209 -515 -285 -328 144 -291 -292 -250 -15 -295 -407 -100 -141 -142 -149 -27 -3 -126 -303 -98 -251 147 -130 340 -572 244 -340 257 -122 -39 -142 123 -337 42 -51 154 -529 340 -568 48 -113 -95 -468 343 -310 15 -405 641 209 501 -318 118 -231 -28 10 376 -111 125 -105 664 -188 84 -126 208 -320 72 -199 186 102 49 -40 102 -204 158 -242 -78 -288 112 -236 573 -149 132 -262 80 -35 166 -170 19 -2 127 -286 12 -196 87 -78 290 -338 -174 -115 227
-D;Santiago Vázquez;808;29;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635457 -3478520 -82 -146 189 -375 -84 -31 799 -1009 28 -15 167 77 663 -326 249 316 -729 310 -140 115 -292 497 -226 275 -57 123 65 69 -429 75 -121 45
-D;Nuevo Llamas;1.144;34;30/04/2025;Viernes a partir de las 14 h.;Lunes y jueves a partir de las 13.30 h.;-5629636 -3480990 -840 -1118 1714 -776 687 895 -326 199 97 175 -458 239 -874 386
-D;Los Bulevares;834;35;30/04/2025;Martes a partir de las 14 h.;Martes y viernes a partir de las 13.30 h.;-5628075 -3481989 -466 -607 375 -188 -255 -314 346 -167 1116 1442 -1592 763 -211 -316 458 -239 -97 -175 326 -199
-D;Cerro - zona 0;750;27;22/11/2025;-;Lunes, jueves y sábados a partir de las 13.30 h.;-5624827 -3489473 212 30 -67 353 97 14 10 12 -70 345 -327 -46 145 -708
-D;Cerro - zona 1;1.691;47;17/10/2026;-;Martes y viernes a partir de las 14 h.;-5624718 -3487362 -523 -69 269 -1334 460 64 71 27 -66 7 -28 206 59 103 103 22 -3 9 -39 0 -26 100 -283 -40 -67 359 24 175 55 13 -12 84 63 12 -9 87 19 64 -47 22 -20 89
-D;Cerro - zona 2;1.880;48;24/10/2026;-;Lunes y jueves a partir de las 14 h.;-5625239 -3487433 -542 -71 216 -1072 541 76 -215 1067
-D;Cerro - zona 3;1.948;57;31/10/2026;-;Miércoles y sábados a partir de las 14 h.;-5625028 -3488498 -539 -76 126 -620 -89 -12 -79 -37 -2 -17 77 -58 -3 -75 11 -9 118 34 25 -176 21 -5 535 76 -201 975
-D;Cooperativa COVISUTD;38;2;27/12/2025;Miércoles a partir de las 9 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5627160 -3487286 48 8 -39 205 -49 -6 40 -207
-D;Cooperativa COVICOA II;30;3;27/12/2025;Miércoles a partir de las 9 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5627101 -3487276 39 4 -38 204 -39 -4 38 -204
-D;Cooperativa Plan Juntos;152;2;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625349 -3484871 87 -9 99 38 15 21 -53 23 35 57 -43 19 -27 -41 -23 -12 -68 17 -22 -113
-D;La Teja - zona 1;1.014;28;11/04/2026;-;Miércoles y sábados a partir de las 7 h.;-5623714 -3486688 -459 -371 149 -118 80 -42 88 -31 122 -18 93 0 485 108 -558 472
-D;La Teja - zona 2;1.110;27;11/04/2026;-;Lunes y jueves a partir de las 7 h.;-5623714 -3486688 558 -472 185 44 91 36 143 103 -660 548 -317 -259
-D;La Teja - zona 3;1.418;26;11/04/2026;-;Martes y viernes a partir de las 7 h.;-5623397 -3486429 660 -548 43 35 115 59 94 27 121 15 111 -9 -822 684 -322 -263
-D;La Teja - zona 4;992;24;12/12/2026;-;Lunes y jueves a partir de las 7 h.;-5624339 -3486403 18 -40 12 -169 -18 -36 -62 -63 -34 -87 -33 -24 291 -246 609 502 -476 400 -307 -237
-D;La Teja - zona 5;1.176;23;12/12/2026;-;Martes y viernes a partir de las 7 h.;-5623556 -3486566 323 262 -478 399 -321 -261 476 -400
-D;La Teja - zona 6;969;24;12/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5623233 -3486304 403 325 -480 400 -401 -326 478 -399
-D;Las Torres y Parque Tomkinson - zona 1;897;29;14/11/2026;-;Lunes y jueves a partir de las 7 h.;-5628249 -3485050 306 64 783 53 -166 616 -122 -6 -25 -52 -75 -19 -44 -44 -28 -96 -180 -23 -110 -67 -26 -33 6 -63 -36 -64 -55 -25 -60 -67 -28 -52 -59 -31 -73 -13 -52 -60 2 -16 42 -2
-D;Las Torres y Parque Tomkinson - zona 2;839;23;14/11/2026;-;Martes y viernes a partir de las 7 h.;-5628419 -3485088 -465 -69 -42 -15 106 -38 293 -71 294 -37 297 -14 339 30 495 92 27 15 -42 86 -43 176 -783 -53 -476 -102
-D;Las Torres y Parque Tomkinson - zona 3;574;20;14/11/2026;-;Miércoles y sábados a partir de las 7 h.;-5628884 -3485157 465 69 170 38 -42 2 -2 16 52 60 73 13 59 31 28 52 60 67 55 25 36 64 -6 63 26 33 110 67 180 23 28 96 44 44 75 19 25 52 122 6 -139 474 -47 4 -50 -11 -1465 -1266 101 -56 42 15
-D;La Isla;449;11;08/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5624086 -3487186 -33 -270 26 -71 54 -41 260 6 93 50 67 19 38 -2 219 131 -3 124 -272 -57 -136 -5 -152 35 -161 81
-D;Capurro - zona 1;802;17;30/01/2026;Martes a partir de las 7 h.;Lunes y jueves a partir de las 7 h.;-5621498 -3486460 -88 -75 -34 -96 -95 -147 -106 -110 -40 -20 -70 11 -102 -21 320 -247 80 35 304 202 -151 115 235 202 -203 293 -136 -93 86 -49
-D;Capurro - zona 2;809;19;30/01/2026;Jueves a partir de las 7 h.;Martes y viernes a partir de las 7 h.;-5621245 -3486611 -235 -202 151 -115 -304 -202 -80 -35 101 -82 345 142 355 110 -333 384
-D;Capurro - zona 3;730;15;30/01/2026;Sábados a partir de las 7 h.;Miércoles y sábados a partir de las 7 h.;-5621612 -3487247 111 -81 43 -18 340 -87 113 8 461 124 -228 147 -140 159 -355 -110 -345 -142
-D;Aires Puros;665;18;10/12/2026;-;Lunes y jueves a partir de las 7 h.;-5619616 -3485740 128 -30 -63 244 -113 -18 -3 12 114 18 -53 84 -48 191 85 36 81 -84 127 -169 9 -46 27 -17 -16 -103 18 -67 -80 -102 159 -39 135 176 5 23 4 132 -46 278 -255 46 -59 -3 -60 41 -83 -66 -137 -26 90 -429 34 -82
-D;A PARTIR DEL SÁBADO 19/12 - Atahualpa - zona 1;;;19/12/2026;;;-5619362 -3486210 63 23 461 -196 162 -55 -14 186 61 146 -213 104 -154 91 -107 36 -296 83 -105 17 -100 -14 2 -42 81 -163 159 -216
-D;A PARTIR DEL SÁBADO 19/12 - Atahualpa - zona 2;;;19/12/2026;;;-5619025 -3487135 425 30 -63 489 -151 -10 -37 -118 -316 80 -26 2 -32 -18 64 -245 136 -210
-D;A PARTIR DEL SÁBADO 19/12 - Atahualpa - zona 3;;;19/12/2026;;;-5619225 -3486680 32 18 26 -2 316 -80 37 118 151 10 -13 178 -162 55 -461 196 -53 -19 -10 -4 26 -38 111 -432
-D;Complejo Habitacional Tobas;46;1;31/12/2025;-;Martes y sábados a partir de las 8.30 h.;-5615917 -3485974 -134 -171 45 -23 133 158 -44 36
-D;Transatlántico;430;14;02/06/2026;-;Lunes y jueves a partir de las 14 h.;-5612761 -3477244 -743 -150 44 -125 -285 -27 -13 -85 108 -445 14 -17 37 23 838 826
-D;Villa Camila;371;8;02/06/2026;-;Lunes y jueves a partir de las 10 h.;-5613748 -3477550 -443 -60 47 -278 433 51 -49 205 12 82
-D;Cooperativa Dionisio Díaz N.° 10;129;2;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5616155 -3481957 64 -287 120 18 -57 288 -127 -19
-D;Cooperativa Dionisio Díaz N.° 4;129;2;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5616028 -3481938 57 -288 122 17 -65 288 -114 -17
-D;Cooperativa Dionisio Díaz N.° 8;129;4;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5615759 -3482197 6 301 -161 -25 65 -288 90 12
-D;Carrasco "Sur" - zona 1;1.005;58;13/03/2026;Miércoles a partir de las 7 h.;Lunes y viernes a partir de las 8 h.;-5605857 -3488622 269 -510 398 146 156 105 158 82 361 132 999 468 -179 328 -2162 -751
-D;Carrasco "Sur" - zona 2;1.276;76;13/03/2026;Viernes a partir de las 7 h.;Martes y sábados a partir de las 8 h.;-5606218 -3487770 -105 -224 85 -37 78 -53 46 -51 332 -636 -76 148 2163 752 -70 170 -89 141 -2364 -210
-D;Carrasco "Sur" - zona 3;738;33;21/11/2026;Miércoles a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5607230 -3489100 1202 -416 55 84 155 129 152 101 48 46 10 26 -249 506 -1373 -476
-D;Carrasco "Sur" - zona 4;929;45;21/11/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5605857 -3488624 -187 359 -120 -42 -31 60 -1683 -579 281 -139 367 -135 1373 476
-D;Carrasco "Sur" - zona 5;768;35;28/11/2026;Miércoles a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5608217 -3488562 114 -114 225 -150 1355 467 -165 334 -1529 -537
-D;Carrasco "Sur" - zona 6;859;37;28/11/2026;Miércoles a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5606523 -3488359 328 112 31 -60 120 42 -56 106 -52 65 -80 59 -71 31 -12 26 94 198 -793 -78 -1314 -454 70 -192 41 -58 1529 537 165 -334
-D;Parque Rivera 1;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609697 -3487251 -189 -265 153 -74 192 273 -156 66
-D;Parque Rivera 2;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610035 -3487469 182 237 -348 53 -97 -133 214 -118 -6 -10 55 -29
-D;Parque Rivera 3;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609796 -3488001 -62 -84 7 23 -26 15 -16 -22 113 -141 83 119 -99 90
-D;Parque Rivera 4;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609146 -3487501 -188 120 -16 -36 176 -112 28 28
-D;Parque Rivera 5;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610551 -3487311 762 -942 164 -238 34 8 -172 246 -761 938 -27 -12
-D;Realojo Zum Felde;39;;25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610350 -3487508 44 -54 96 60 -41 48 -99 -54
-D;Cooperativa COVICOFU;14;;25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609624 -3487934 14 -7 90 128 -15 8 -89 -129
-D;Malvín - zona 1;*652 intradomiciliarios *1.634 intraprediales (entre las dos zonas);42 (entre las 2 zonas);23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609955 -3489113 -17 -608 182 51 154 -9 136 73 74 25 -194 466 -335 2
-D;Malvín - zona 2;*652 intradomiciliarios *1.634 intraprediales (entre las dos zonas);42 (entre las 2 zonas);23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609105 -3489064 -83 -20 -432 -31 194 -466 321 87 62 1 123 -24 3 34 -59 70 -47 97 -82 252
-D;Malvín - zona 3;1.952;33;07/11/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5610308 -3489656 20 552 -337 8 -9 -258 50 -234 276 -68
-D;Malvín - zona 4;1.952;33;07/11/2026;Viernes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5610288 -3489104 -20 -552 201 -78 79 0 56 14 17 607 -333 9
-D;Carrasco Norte - Av. Arq. Horacio Acosta y Lara;250;11;26/09/2026;-;Lunes y viernes a partir de las 14 h.;-5605812 -3486937 332 -103 132 -15 143 5 -9 65 -167 16 -401 106 -30 -74
-D;Cooperativa 25 de Agosto;12;;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5611095 -3487248 89 49 -8 8 -87 -47 6 -10
-D;Complejo 27 Sueños;47;3;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5610848 -3487686 84 -105 88 45 -94 93 -78 -33
-D;Sociedad Civil El Arenal;7;;26/09/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605323 -3487238 58 4 -2 15 -58 -5 2 -14
-D;Carrasco Norte;2.985;114;05/12/2026;-;Miércoles y domingos a partir de las 8 h.;-5603577 -3487542 -55 247 -42 64 -60 35 -196 54 -142 87 -57 58 -17 90 -35 31 -76 19 -100 -7 -150 14 -113 60 -105 35 -97 -22 -271 -115 -69 -48 -56 -12 13 -98 -142 -4 -133 14 -332 103 43 104 -83 24 -54 42 -85 101 -166 -81 -699 -231 -182 -37 -31 -674 77 -142 3024 279 391 10
-D;Punta Gorda - zona 1;;;17/12/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5606803 -3489247 -195 -50 -154 -63 -128 -83 4 -25 -15 -25 -29 -7 -24 15 -42 -17 -187 -131 2 -47 242 -20 275 -115 198 -28 118 -44 105 -23 111 -3 101 40 393 357 -775 269
-D;Punta Gorda - zona 2;;;17/12/2026;Sábados a partir de las 8 h.;Martes y viernes a partir de las 8 h.;-5607294 -3489078 -710 5 12 -215 -140 -688 464 281 97 15 -2 47 187 131 42 17 -5 39 24 21 23 0 22 -18 128 83 89 40 260 73 -491 169
-D;Punta Gorda - zona 3;;;17/12/2026;Jueves a partir de las 8 h.;Miércoles y domingos a partir de las 8 h.;-5609064 -3489062 29 -174 220 -271 -32 -22 242 -1 78 11 85 -8 45 -49 146 -253 30 -113 26 -26 63 -8 140 688 -12 215 -1060 11
-D;Cooperativa 8 de Abril PVS;35;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610653 -3481602 -68 96 -34 -18 66 -96 36 18
-D;Realojo Chacarita;51;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610760 -3481526 -58 -29 68 -95 56 27 -66 97
-D;Realojo Zitarrosa;27;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612181 -3486196 25 -37 213 116 -28 35 -210 -114
-D;Bella Italia;1.351;50;13/06/2026;-;Lunes y jueves a partir de las 14 h.;-5611613 -3483043 -773 -447 -19 -67 -256 -152 202 -99 204 -244 980 576 -307 356 -31 77
-D;Parque Guaraní;333;10;11/07/2026;-;Martes y sábados a partir de las 14 h.;-5612263 -3485654 267 -389 75 32 55 43 93 101 33 66 -523 147
-D;Cooperativa COVITIERRITA;24;1;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611232 -3484339 -6 -13 106 -32 6 20 -106 25
-D;Cooperativa TALIMIR;40;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611043 -3484210 -26 -56 69 -21 26 57 -69 20
-D;Cooperativa COVIMABE;28;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611587 -3484092 -15 -46 108 -32 -6 50 -87 28
-D;Cooperativa COVIFAMI II;30;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611722 -3484060 -16 -37 120 -36 3 48 -107 25
-D;Cooperativa COVIFAMI III;40;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611595 -3483933 -66 -41 98 -29 60 33 -4 11 -88 26
-D;Cooperativa COVITESOL;28;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611686 -3483908 -76 -46 64 -21 64 44 -52 23
-D;Abayubá;593;40;07/12/2024;A demanda por hogar - 092 250 260;Martes y viernes a partir de las 14 h.;-5622556 -3477704 108 -351 50 -212 -5 -166 155 -99 -23 198 215 371 149 193 -110 430 166 399 -134 82 -366 21 -11 -111 -253 12 -150 72 209 -839
-D;San Bartolo y Anexo;954;12;14/12/2024;A demanda por hogar - 092 250 260;Miércoles y sábados a partir de las 14 h.;-5621282 -3476388 -571 369 -112 -53 -38 -101 -59 -20 -32 -29 -18 -46 1 -65 -25 -40 31 -104 -6 -43 -32 -22 -184 -22 -45 -24 -155 -39 -53 -45 -27 -59 -59 -43 -112 -4 13 -87 150 -72 253 -12 11 111 366 -21 134 -82 175 218 394 335
-D;Colón "Norte";21;2;27/12/2025;-;Martes y viernes a partir de las 13.30 h.;-5622383 -3478619 11 -5 8 15 89 -44 -5 126 -64 36 -39 -128
-D;Prado “Norte”;633;20;30/12/2025;-;Lunes y jueves a partir de las 13.30 h.;-5620848 -3485320 473 -275 363 431 -148 140 -533 -175 -155 -121
-D;Barrio 14;259;10;15/05/2026;Sábados a partir de las 8 h.;Lunes y jueves a partir de las 9 h.;-5622718 -3482479 -171 -175 301 -181 161 188 -15 -1 -263 148 -13 21
-D;Barrio 31 de Agosto;75;;15/05/2026;-;Martes y viernes a partir de las 9 h.;-5622920 -3482503 36 -20 -67 -74 75 -45 159 162 -132 73 -71 -96
-D;Cooperativa Nilo Villa Teresa;82;2;29/05/2026;-;Miércoles y domingos a partir de las 14 h.;-5622517 -3483255 -180 106 -154 -185 39 -19 97 52 22 28 103 -18 73 36
-D;Cooperativa COVIFUR 1;28;;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623333 -3483038 -69 -78 61 -36 68 79 -60 35
-D;Cooperativa COVITELIZ;24;3;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623603 -3482903 -11 -38 -29 -32 98 -56 47 56 5 59 -110 11
-D;Cooperativa COVIGRUP 35;20;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623515 -3483054 -111 -129 12 -8 111 129 -12 8
-D;Cooperativa COVI TEJA 12;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623124 -3483351 60 -34 37 42 -58 35 -39 -43
-D;Cooperativa COVICIM;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623226 -3483465 -29 -43 113 -68 36 39 -120 72
-D;Cooperativa COVICON;14;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622725 -3484305 21 -12 82 98 -23 10 -80 -96
-D;Av. Lezica 6676;10;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625809 -3478741 -32 -53 42 -16 32 52 -42 17
-D;Paso de las Duranas;1.041;40;03/12/2026;-;Martes y viernes a partir de las 7 h.;-5619765 -3485142 82 12 80 51 49 97 20 59 -10 60 66 143 287 289 -534 326 -505 -497 304 -188 88 -168 -102 -22 37 -97 105 19 33 -84
 P;Complejo Habitacional 28;140;2;01/01/2022;-;Martes, jueves y sábados - turno matutino;-5626838 -3487141 13 12 89 9 -21 102 -84 -108 3 -15|-5626824 -3487205 36 5 17 53 38 11 -2 11 -85 -9 -17 -12 13 -59|-5626922 -3487254 99 15 -7 37 -79 -11 -17 -22 4 -19|-5626832 -3487197 -14 65 -58 -75 72 10
 P;Cooperativa COVIUNI 2;16;1;01/01/2022;- turno matutino;Lunes y jueves - turno matutino;-5626609 -3487762 -52 -6 -5 22 -22 -3 6 -31 75 9 -2 9
 P;Cooperativa COVISOYLU;36;;01/01/2022;Lunes - turno matutino;-;-5623384 -3484144 -42 -48 35 -20 43 47 -36 21
@@ -538,3 +454,88 @@ P;Complejo Habitacional La Vía;;;16/10/2026;Martes a partir de las 8 h.;Miérco
 P;Complejo Habitacional Millán 2;40;;16/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5621901 -3483599 13 -8 32 39 -4 15 -41 -46
 P;Complejo Habitacional Millán 1;45;;16/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5621992 -3483545 14 -9 35 38 -15 9 -34 -38
 P;Complejo Habitacional Rond Point;110;2;15/12/2026;Viernes a partir de las 8 h.;Miércoles a partir de las 14 h y domingos a partir de las 8 h.;-5615161 -3486536 -30 -77 3 -90 126 50 -99 117
+D;Santiago Vázquez;808;29;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635457 -3478520 -82 -146 189 -375 -84 -31 799 -1009 28 -15 167 77 663 -326 249 316 -729 310 -140 115 -292 497 -226 275 -57 123 65 69 -429 75 -121 45
+D;Nuevo Llamas;1.144;34;30/04/2025;Viernes a partir de las 14 h.;Lunes y jueves a partir de las 13.30 h.;-5629636 -3480990 -840 -1118 1714 -776 687 895 -326 199 97 175 -458 239 -874 386
+D;Los Bulevares;834;35;30/04/2025;Martes a partir de las 14 h.;Martes y viernes a partir de las 13.30 h.;-5628075 -3481989 -466 -607 375 -188 -255 -314 346 -167 1116 1442 -1592 763 -211 -316 458 -239 -97 -175 326 -199
+D;Cerro - zona 0;750;27;22/11/2025;-;Lunes, jueves y sábados a partir de las 13.30 h.;-5624827 -3489473 212 30 -67 353 97 14 10 12 -70 345 -327 -46 145 -708
+D;Cerro - zona 1;1.691;47;17/10/2026;-;Martes y viernes a partir de las 14 h.;-5624718 -3487362 -523 -69 269 -1334 460 64 71 27 -66 7 -28 206 59 103 103 22 -3 9 -39 0 -26 100 -283 -40 -67 359 24 175 55 13 -12 84 63 12 -9 87 19 64 -47 22 -20 89
+D;Cerro - zona 2;1.880;48;24/10/2026;-;Lunes y jueves a partir de las 14 h.;-5625239 -3487433 -542 -71 216 -1072 541 76 -215 1067
+D;Cerro - zona 3;1.948;57;31/10/2026;-;Miércoles y sábados a partir de las 14 h.;-5625028 -3488498 -539 -76 126 -620 -89 -12 -79 -37 -2 -17 77 -58 -3 -75 11 -9 118 34 25 -176 21 -5 535 76 -201 975
+D;Cooperativa COVISUTD;38;2;27/12/2025;Miércoles a partir de las 9 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5627160 -3487286 48 8 -39 205 -49 -6 40 -207
+D;Cooperativa COVICOA II;30;3;27/12/2025;Miércoles a partir de las 9 h.;Lunes, jueves y sábados a partir de las 13.30 h.;-5627101 -3487276 39 4 -38 204 -39 -4 38 -204
+D;Cooperativa Plan Juntos;152;2;20/03/2026;Lunes a partir de las 7 h.;Miércoles y sábados a partir de las 9.30 h.;-5625349 -3484871 87 -9 99 38 15 21 -53 23 35 57 -43 19 -27 -41 -23 -12 -68 17 -22 -113
+D;La Teja - zona 1;1.014;28;11/04/2026;-;Miércoles y sábados a partir de las 7 h.;-5623714 -3486688 -459 -371 149 -118 80 -42 88 -31 122 -18 93 0 485 108 -558 472
+D;La Teja - zona 2;1.110;27;11/04/2026;-;Lunes y jueves a partir de las 7 h.;-5623714 -3486688 558 -472 185 44 91 36 143 103 -660 548 -317 -259
+D;La Teja - zona 3;1.418;26;11/04/2026;-;Martes y viernes a partir de las 7 h.;-5623397 -3486429 660 -548 43 35 115 59 94 27 121 15 111 -9 -822 684 -322 -263
+D;La Teja - zona 4;992;24;12/12/2026;-;Lunes y jueves a partir de las 7 h.;-5624339 -3486403 18 -40 12 -169 -18 -36 -62 -63 -34 -87 -33 -24 291 -246 609 502 -476 400 -307 -237
+D;La Teja - zona 5;1.176;23;12/12/2026;-;Martes y viernes a partir de las 7 h.;-5623556 -3486566 323 262 -478 399 -321 -261 476 -400
+D;La Teja - zona 6;969;24;12/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5623233 -3486304 403 325 -480 400 -401 -326 478 -399
+D;Las Torres y Parque Tomkinson - zona 1;897;29;14/11/2026;-;Lunes y jueves a partir de las 7 h.;-5628249 -3485050 306 64 783 53 -166 616 -122 -6 -25 -52 -75 -19 -44 -44 -28 -96 -180 -23 -110 -67 -26 -33 6 -63 -36 -64 -55 -25 -60 -67 -28 -52 -59 -31 -73 -13 -52 -60 2 -16 42 -2
+D;Las Torres y Parque Tomkinson - zona 2;839;23;14/11/2026;-;Martes y viernes a partir de las 7 h.;-5628419 -3485088 -465 -69 -42 -15 106 -38 293 -71 294 -37 297 -14 339 30 495 92 27 15 -42 86 -43 176 -783 -53 -476 -102
+D;Las Torres y Parque Tomkinson - zona 3;574;20;14/11/2026;-;Miércoles y sábados a partir de las 7 h.;-5628884 -3485157 465 69 170 38 -42 2 -2 16 52 60 73 13 59 31 28 52 60 67 55 25 36 64 -6 63 26 33 110 67 180 23 28 96 44 44 75 19 25 52 122 6 -139 474 -47 4 -50 -11 -1465 -1266 101 -56 42 15
+D;La Isla;449;11;08/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5624086 -3487186 -33 -270 26 -71 54 -41 260 6 93 50 67 19 38 -2 219 131 -3 124 -272 -57 -136 -5 -152 35 -161 81
+D;Capurro - zona 1;802;17;30/01/2026;Martes a partir de las 7 h.;Lunes y jueves a partir de las 7 h.;-5621498 -3486460 -88 -75 -34 -96 -95 -147 -106 -110 -40 -20 -70 11 -102 -21 320 -247 80 35 304 202 -151 115 235 202 -203 293 -136 -93 86 -49
+D;Capurro - zona 2;809;19;30/01/2026;Jueves a partir de las 7 h.;Martes y viernes a partir de las 7 h.;-5621245 -3486611 -235 -202 151 -115 -304 -202 -80 -35 101 -82 345 142 355 110 -333 384
+D;Capurro - zona 3;730;15;30/01/2026;Sábados a partir de las 7 h.;Miércoles y sábados a partir de las 7 h.;-5621612 -3487247 111 -81 43 -18 340 -87 113 8 461 124 -228 147 -140 159 -355 -110 -345 -142
+D;Aires Puros;665;18;10/12/2026;-;Lunes y jueves a partir de las 7 h.;-5619616 -3485740 128 -30 -63 244 -113 -18 -3 12 114 18 -53 84 -48 191 85 36 81 -84 127 -169 9 -46 27 -17 -16 -103 18 -67 -80 -102 159 -39 135 176 5 23 4 132 -46 278 -255 46 -59 -3 -60 41 -83 -66 -137 -26 90 -429 34 -82
+D;Atahualpa - zona 1;;;19/12/2026;-;Lunes y jueves a partir de las 7 h.;-5619362 -3486210 63 23 461 -196 162 -55 -14 186 61 146 -213 104 -154 91 -107 36 -296 83 -105 17 -100 -14 2 -42 81 -163 159 -216
+D;Atahualpa - zona 2;;;19/12/2026;-;Martes y viernes a partir de las 7 h.;-5619025 -3487135 425 30 -63 489 -151 -10 -37 -118 -316 80 -26 2 -32 -18 64 -245 136 -210
+D;Atahualpa - zona 3;;;19/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5619225 -3486680 32 18 26 -2 316 -80 37 118 151 10 -13 178 -162 55 -461 196 -53 -19 -10 -4 26 -38 111 -432
+D;Complejo Habitacional Tobas;46;1;31/12/2025;-;Martes y sábados a partir de las 8.30 h.;-5615917 -3485974 -134 -171 45 -23 133 158 -44 36
+D;Transatlántico;430;14;02/06/2026;-;Lunes y jueves a partir de las 14 h.;-5612761 -3477244 -743 -150 44 -125 -285 -27 -13 -85 108 -445 14 -17 37 23 838 826
+D;Villa Camila;371;8;02/06/2026;-;Lunes y jueves a partir de las 10 h.;-5613748 -3477550 -443 -60 47 -278 433 51 -49 205 12 82
+D;Cooperativa Dionisio Díaz N.° 10;129;2;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5616155 -3481957 64 -287 120 18 -57 288 -127 -19
+D;Cooperativa Dionisio Díaz N.° 4;129;2;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5616028 -3481938 57 -288 122 17 -65 288 -114 -17
+D;Cooperativa Dionisio Díaz N.° 8;129;4;20/06/2026;-;Martes y viernes a partir de las 14 h.;-5615759 -3482197 6 301 -161 -25 65 -288 90 12
+D;A PARTIR DEL MARTES 22/12 - Toledo Chico;328;;22/12/2026;;;-5611010 -3476024 -3 160 24 334 -433 -424 181 41 58 -147 173 36
+D;Carrasco "Sur" - zona 1;1.005;58;13/03/2026;Miércoles a partir de las 7 h.;Lunes y viernes a partir de las 8 h.;-5605857 -3488622 269 -510 398 146 156 105 158 82 361 132 999 468 -179 328 -2162 -751
+D;Carrasco "Sur" - zona 2;1.276;76;13/03/2026;Viernes a partir de las 7 h.;Martes y sábados a partir de las 8 h.;-5606218 -3487770 -105 -224 85 -37 78 -53 46 -51 332 -636 -76 148 2163 752 -70 170 -89 141 -2364 -210
+D;Carrasco "Sur" - zona 3;738;33;21/11/2026;Miércoles a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5607230 -3489100 1202 -416 55 84 155 129 152 101 48 46 10 26 -249 506 -1373 -476
+D;Carrasco "Sur" - zona 4;929;45;21/11/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5605857 -3488624 -187 359 -120 -42 -31 60 -1683 -579 281 -139 367 -135 1373 476
+D;Carrasco "Sur" - zona 5;768;35;28/11/2026;Miércoles a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5608217 -3488562 114 -114 225 -150 1355 467 -165 334 -1529 -537
+D;Carrasco "Sur" - zona 6;859;37;28/11/2026;Miércoles a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5606523 -3488359 328 112 31 -60 120 42 -56 106 -52 65 -80 59 -71 31 -12 26 94 198 -793 -78 -1314 -454 70 -192 41 -58 1529 537 165 -334
+D;Parque Rivera 1;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609697 -3487251 -189 -265 153 -74 192 273 -156 66
+D;Parque Rivera 2;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610035 -3487469 182 237 -348 53 -97 -133 214 -118 -6 -10 55 -29
+D;Parque Rivera 3;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609796 -3488001 -62 -84 7 23 -26 15 -16 -22 113 -141 83 119 -99 90
+D;Parque Rivera 4;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609146 -3487501 -188 120 -16 -36 176 -112 28 28
+D;Parque Rivera 5;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610551 -3487311 762 -942 164 -238 34 8 -172 246 -761 938 -27 -12
+D;Realojo Zum Felde;39;;25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610350 -3487508 44 -54 96 60 -41 48 -99 -54
+D;Cooperativa COVICOFU;14;;25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609624 -3487934 14 -7 90 128 -15 8 -89 -129
+D;Malvín - zona 1;*652 intradomiciliarios *1.634 intraprediales (entre las dos zonas);42 (entre las 2 zonas);23/05/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609955 -3489113 -17 -608 182 51 154 -9 136 73 74 25 -194 466 -335 2
+D;Malvín - zona 2;*652 intradomiciliarios *1.634 intraprediales (entre las dos zonas);42 (entre las 2 zonas);23/05/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5609105 -3489064 -83 -20 -432 -31 194 -466 321 87 62 1 123 -24 3 34 -59 70 -47 97 -82 252
+D;Malvín - zona 3;1.952;33;07/11/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5610308 -3489656 20 552 -337 8 -9 -258 50 -234 276 -68
+D;Malvín - zona 4;1.952;33;07/11/2026;Viernes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5610288 -3489104 -20 -552 201 -78 79 0 56 14 17 607 -333 9
+D;Carrasco Norte - Av. Arq. Horacio Acosta y Lara;250;11;26/09/2026;-;Lunes y viernes a partir de las 14 h.;-5605812 -3486937 332 -103 132 -15 143 5 -9 65 -167 16 -401 106 -30 -74
+D;Cooperativa 25 de Agosto;12;;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5611095 -3487248 89 49 -8 8 -87 -47 6 -10
+D;Complejo 27 Sueños;47;3;26/09/2026;Lunes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5610848 -3487686 84 -105 88 45 -94 93 -78 -33
+D;Sociedad Civil El Arenal;7;;26/09/2026;Miércoles a partir de las 14 h.;Lunes y viernes a partir de las 14 h.;-5605323 -3487238 58 4 -2 15 -58 -5 2 -14
+D;Carrasco Norte;2.985;114;05/12/2026;-;Miércoles y domingos a partir de las 8 h.;-5603577 -3487542 -55 247 -42 64 -60 35 -196 54 -142 87 -57 58 -17 90 -35 31 -76 19 -100 -7 -150 14 -113 60 -105 35 -97 -22 -271 -115 -69 -48 -56 -12 13 -98 -142 -4 -133 14 -332 103 43 104 -83 24 -54 42 -85 101 -166 -81 -699 -231 -182 -37 -31 -674 77 -142 3024 279 391 10
+D;Punta Gorda - zona 1;1.068;42;17/12/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5606803 -3489247 -195 -50 -154 -63 -128 -83 4 -25 -15 -25 -29 -7 -24 15 -42 -17 -187 -131 2 -47 242 -20 275 -115 198 -28 118 -44 105 -23 111 -3 101 40 393 357 -775 269
+D;Punta Gorda - zona 2;948;34;17/12/2026;Sábados a partir de las 8 h.;Martes y viernes a partir de las 8 h.;-5607294 -3489078 -710 5 12 -215 -140 -688 464 281 97 15 -2 47 187 131 42 17 -5 39 24 21 23 0 22 -18 128 83 89 40 260 73 -491 169
+D;Punta Gorda - zona 3;997;29;17/12/2026;Jueves a partir de las 8 h.;Miércoles y domingos a partir de las 8 h.;-5609064 -3489062 29 -174 220 -271 -32 -22 242 -1 78 11 85 -8 45 -49 146 -253 30 -113 26 -26 63 -8 140 688 -12 215 -1060 11
+D;Cooperativa 8 de Abril PVS;35;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610653 -3481602 -68 96 -34 -18 66 -96 36 18
+D;Realojo Chacarita;51;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610760 -3481526 -58 -29 68 -95 56 27 -66 97
+D;Realojo Zitarrosa;27;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612181 -3486196 25 -37 213 116 -28 35 -210 -114
+D;Bella Italia;1.351;50;13/06/2026;-;Lunes y jueves a partir de las 14 h.;-5611613 -3483043 -773 -447 -19 -67 -256 -152 202 -99 204 -244 980 576 -307 356 -31 77
+D;Parque Guaraní;333;10;11/07/2026;-;Martes y sábados a partir de las 14 h.;-5612263 -3485654 267 -389 75 32 55 43 93 101 33 66 -523 147
+D;Cooperativa COVITIERRITA;24;1;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611232 -3484339 -6 -13 106 -32 6 20 -106 25
+D;Cooperativa TALIMIR;40;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611043 -3484210 -26 -56 69 -21 26 57 -69 20
+D;Cooperativa COVIMABE;28;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611587 -3484092 -15 -46 108 -32 -6 50 -87 28
+D;Cooperativa COVIFAMI II;30;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611722 -3484060 -16 -37 120 -36 3 48 -107 25
+D;Cooperativa COVIFAMI III;40;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611595 -3483933 -66 -41 98 -29 60 33 -4 11 -88 26
+D;Cooperativa COVITESOL;28;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611686 -3483908 -76 -46 64 -21 64 44 -52 23
+D;Abayubá;593;40;07/12/2024;A demanda por hogar - 092 250 260;Martes y viernes a partir de las 14 h.;-5622556 -3477704 108 -351 50 -212 -5 -166 155 -99 -23 198 215 371 149 193 -110 430 166 399 -134 82 -366 21 -11 -111 -253 12 -150 72 209 -839
+D;San Bartolo y Anexo;954;12;14/12/2024;A demanda por hogar - 092 250 260;Miércoles y sábados a partir de las 14 h.;-5621282 -3476388 -571 369 -112 -53 -38 -101 -59 -20 -32 -29 -18 -46 1 -65 -25 -40 31 -104 -6 -43 -32 -22 -184 -22 -45 -24 -155 -39 -53 -45 -27 -59 -59 -43 -112 -4 13 -87 150 -72 253 -12 11 111 366 -21 134 -82 175 218 394 335
+D;Colón "Norte";21;2;27/12/2025;-;Martes y viernes a partir de las 13.30 h.;-5622383 -3478619 11 -5 8 15 89 -44 -5 126 -64 36 -39 -128
+D;Prado “Norte”;633;20;30/12/2025;-;Lunes y jueves a partir de las 13.30 h.;-5620848 -3485320 473 -275 363 431 -148 140 -533 -175 -155 -121
+D;Barrio 14;259;10;15/05/2026;Sábados a partir de las 8 h.;Lunes y jueves a partir de las 9 h.;-5622718 -3482479 -171 -175 301 -181 161 188 -15 -1 -263 148 -13 21
+D;Barrio 31 de Agosto;75;;15/05/2026;-;Martes y viernes a partir de las 9 h.;-5622920 -3482503 36 -20 -67 -74 75 -45 159 162 -132 73 -71 -96
+D;Cooperativa Nilo Villa Teresa;82;2;29/05/2026;-;Miércoles y domingos a partir de las 14 h.;-5622517 -3483255 -180 106 -154 -185 39 -19 97 52 22 28 103 -18 73 36
+D;Cooperativa COVIFUR 1;28;;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623333 -3483038 -69 -78 61 -36 68 79 -60 35
+D;Cooperativa COVITELIZ;24;3;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623603 -3482903 -11 -38 -29 -32 98 -56 47 56 5 59 -110 11
+D;Cooperativa COVIGRUP 35;20;1;29/05/2026;Lunes a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623515 -3483054 -111 -129 12 -8 111 129 -12 8
+D;Cooperativa COVI TEJA 12;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623124 -3483351 60 -34 37 42 -58 35 -39 -43
+D;Cooperativa COVICIM;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5623226 -3483465 -29 -43 113 -68 36 39 -120 72
+D;Cooperativa COVICON;14;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622725 -3484305 21 -12 82 98 -23 10 -80 -96
+D;Av. Lezica 6676;10;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625809 -3478741 -32 -53 42 -16 32 52 -42 17
+D;Paso de las Duranas;1.041;40;03/12/2026;-;Martes y viernes a partir de las 7 h.;-5619765 -3485142 82 12 80 51 49 97 20 59 -10 60 66 143 287 289 -534 326 -505 -497 304 -188 88 -168 -102 -22 37 -97 105 19 33 -84

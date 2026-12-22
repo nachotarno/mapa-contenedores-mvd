@@ -138,6 +138,10 @@ def levantes():
     if miss:
         raise RuntimeError(f"El archivo de levantes cambió de formato, faltan columnas: {miss}")
     cur, rows = None, []
+    # para "levantados vs no levantados por día": contenedores activos de cada foto y levantes por día
+    actd = defaultdict(int)          # (fecha de la foto, circuito) -> contenedores activos
+    liftd = defaultdict(int)         # (día del levante, circuito) -> contenedores levantados
+    vistos = set()
     for row in rd:
         if not row:
             continue
@@ -145,6 +149,18 @@ def levantes():
         if f != cur:  # el archivo viene ordenado por fecha: me quedo con la última foto
             cur, rows = f, []
         rows.append([row[ix[n]] for n in need])
+        c = row[ix["circuito"]].strip()
+        if row[ix["cod_motivo_inactiva"]].strip() in ("0", ""):
+            actd[(f[:10], c)] += 1
+        ult = row[ix["ult_levante"]].strip()
+        if len(ult) >= 16:
+            k = (row[ix["cod_recorrido"]].strip(), row[ix["posicion"]].strip(), ult[:16])
+            if k not in vistos:
+                vistos.add(k)
+                d = ult[:10]
+                if int(ult[11:13]) < 6:  # el nocturno (22 a 06) cuenta para el día en que empezó
+                    d = (dt.date.fromisoformat(d) - dt.timedelta(days=1)).isoformat()
+                liftd[(d, c)] += 1
     if not rows:
         raise RuntimeError("El archivo de levantes vino vacío")
     ref = dt.datetime.strptime(cur[:19], "%Y-%m-%d %H:%M:%S")
@@ -159,7 +175,22 @@ def levantes():
         out.append(dict(c=circ.strip(), rec=rec.strip(), pos=int(float(pos)),
                         ina=(mot.strip() not in ("0", "")), d=d,
                         lon=float(lon) if lon else None, lat=float(lat) if lat else None))
-    return ref, out
+    # últimos 30 días completos antes de la foto: activos (según la foto del día siguiente) y levantados
+    dias = [(ref.date() - dt.timedelta(days=i)) for i in range(30, 0, -1)]
+    snaps = {k[0] for k in actd}
+    circs = sorted({k[1] for k in actd})
+    pd = {}
+    for c in circs:
+        vals = []
+        for d in dias:
+            s = (d + dt.timedelta(days=1)).isoformat()
+            if s not in snaps:  # falta la foto de ese día: se marca sin dato
+                vals.append("")
+                continue
+            vals.append(f"{actd.get((s, c), 0)}/{liftd.get((d.isoformat(), c), 0)}")
+        pd[c] = vals
+    log(f"levantes por día: {len(dias)} días, {len(circs)} circuitos, {sum(1 for d in dias if (d + dt.timedelta(days=1)).isoformat() not in snaps)} días sin foto")
+    return ref, out, ([d.isoformat() for d in dias], pd)
 
 
 # ---------- 2. circuitos ----------
@@ -348,7 +379,7 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(SITE, exist_ok=True)
 
-    ref, conts = levantes()
+    ref, conts, PD = levantes()
     TL, circ_lines, turno_rec = circuitos()
 
     # Hogares: si falla, se usa el último guardado
@@ -459,6 +490,7 @@ def main():
         "##GC", ",".join(map(str, GC)),
         "##GC25", ",".join(map(str, GC25)),
         "##B", *BL,
+        "##PD", ",".join(PD[0]), *[f"{c}:{','.join(v)}" for c, v in sorted(PD[1].items())],
     ])
     open(os.path.join(DATA, "A.txt"), "w", encoding="utf-8").write(A)
 

@@ -44,6 +44,11 @@ h1{font-size:20px;line-height:1.15;margin:0 0 4px;text-wrap:balance}
 .chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 10px;font:inherit;font-size:12.5px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;min-height:32px}
 .chip[aria-pressed=false]{background:transparent;color:var(--ink2);text-decoration:line-through;opacity:.75}
 .chip .sw{width:10px;height:10px}
+.seg{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:4px 10px;font:inherit;font-size:12.5px;cursor:pointer;min-height:30px}
+.seg[aria-pressed=true]{background:var(--ink);color:var(--bg,#fff);border-color:var(--ink)}
+.navb{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;min-width:32px;min-height:32px;cursor:pointer;font:inherit}
+.pdsum{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:10px 0 6px}.pdsum div{background:var(--chip);border-radius:8px;padding:6px 8px}.pdsum small{display:block;font-size:11px;color:var(--ink2)}.pdsum b{font-size:16px;font-weight:600}
+.pie-ic{background:none;border:0}.pie-ic svg{display:block;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}
 .chip .cnt{color:var(--ink2);font-size:11.5px;font-variant-numeric:tabular-nums;border-left:1px solid var(--line);padding-left:6px}
 .ctot{font-size:12px;color:var(--ink2);margin:-4px 0 10px}
 .chip:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -107,6 +112,14 @@ details summary{cursor:pointer;font-weight:700;font-size:13px;padding:6px 0}
    <button class="btn" id="reset" style="align-self:flex-end">Quitar filtros</button></div>
   <p class="note">Los filtros afectan a los puntos, los inactivos y los halos.</p>
   <div class="row"><span class="lbl" style="margin:0">Tamaño del halo</span><select id="hr"><option value="25" selected>50 m de diámetro (radio 25 m)</option><option value="50">100 m de diámetro (radio 50 m)</option></select></div>
+ </div>
+
+ <div class="sec"><h2>Levantados vs no levantados</h2>
+  <p class="note" style="margin-top:0">Una torta por circuito con los contenedores que tenían recolección programada ese día y turno (según la frecuencia del circuito): <b style="color:#0aac23">verde</b> levantados, <b style="color:#dc3c3d">rojo</b> no levantados. El tamaño es la cantidad programada.</p>
+  <div class="row" style="gap:6px;flex-wrap:nowrap"><button class="navb" id="pdPrev" type="button" aria-label="Día anterior">‹</button><select id="pdDay" aria-label="Día" style="flex:1"></select><button class="navb" id="pdNext" type="button" aria-label="Día siguiente">›</button></div>
+  <div class="row" id="pdTur" role="group" aria-label="Turno" style="gap:6px;margin-top:8px"></div>
+  <div class="pdsum" aria-live="polite"><div><small>Levantados</small><b id="pdL" style="color:#0aac23">–</b></div><div><small>No levantados</small><b id="pdN" style="color:#dc3c3d">–</b></div><div><small>Cumplimiento</small><b id="pdP">–</b></div></div>
+  <p class="note" id="pdNote" style="margin:0"></p>
  </div>
 
  <div class="sec"><h2>Circuitos con mayor acumulación</h2>
@@ -383,7 +396,7 @@ $('reset').onclick=()=>{F.cat=new Set([0,1,2,3,4]);F.freq=new Set(freqLabels);F.
 
 const pass=(o,noCat)=>{const tl=TL[o.t];if(!tl)return false;if(!noCat&&!F.cat.has(o.cat))return false;if(!F.freq.has(tl.label))return false;if(F.day!==null&&!tl.days.includes(F.day))return false;if(!F.turno.has(tl.turno))return false;if(!F.est.has(o.ina?'i':'a'))return false;if(F.mun&&o.mun!==F.mun)return false;if(F.circ&&o.c!==F.circ)return false;return true};
 let visible=[];
-function apply(){
+function apply(){try{if(map.hasLayer(pieL))pdDraw()}catch(e){}
  ptsL.clearLayers();inaL.clearLayers();haloL.clearLayers();visible=conts.filter(o=>pass(o));
  const zoomR=map.getZoom()>=15?6:map.getZoom()>=13?4.5:3.2;
  for(const o of visible){const col=CATS[o.cat].c;
@@ -397,6 +410,39 @@ function apply(){
  $('k1').textContent=fmt(visible.length);$('k2').textContent=fmt(act.filter(o=>o.d>3).length);
  counts()}
 map.on('zoomend',()=>apply());
+/* ---------- levantados vs no levantados por circuito (tortas) ---------- */
+const PDdays=(sec.PD&&sec.PD[0]?sec.PD[0].split(','):[]),PDc={};
+(sec.PD||[]).slice(1).forEach(l=>{const i=l.indexOf(':');PDc[l.slice(0,i)]=l.slice(i+1).split(',').map(v=>{if(!v)return null;const [a,b]=v.split('/').map(Number);return [a,b]})});
+const pieL=L.layerGroup();let pdI=PDdays.length-1,pdT='all';
+const TIDX={Matutino:0,Vespertino:1,Nocturno:2};
+const ringC=r=>{let A=0,cx=0,cy=0;for(let i=0,j=r.length-1;i<r.length;j=i++){const p=r[i],q=r[j],f=q[1]*p[0]-p[1]*q[0];A+=f;cx+=(q[1]+p[1])*f;cy+=(q[0]+p[0])*f}return A?{a:Math.abs(A),ll:[cy/(3*A),cx/(3*A)]}:{a:0,ll:r[0]}};
+circs.forEach(c=>{if(!c.rings.length)return;const best=c.rings.map(ringC).sort((a,b)=>b.a-a.a)[0];c.ctr=best.ll});
+function pieSvg(p,l,r){const s=2*r+2,c=r+1,no=p-l;if(!p)return '';
+ if(l<=0||no<=0)return `<svg width="${s}" height="${s}"><circle cx="${c}" cy="${c}" r="${r}" fill="${l>0?'#0aac23':'#dc3c3d'}" stroke="#fff" stroke-width="1"/></svg>`;
+ const a=l/p*2*Math.PI,x=c+r*Math.sin(a),y=c-r*Math.cos(a);
+ return `<svg width="${s}" height="${s}"><path d="M${c},${c}L${c},${c-r}A${r},${r} 0 ${a>Math.PI?1:0} 1 ${x.toFixed(2)},${y.toFixed(2)}Z" fill="#0aac23"/><path d="M${c},${c}L${x.toFixed(2)},${y.toFixed(2)}A${r},${r} 0 ${a>Math.PI?0:1} 1 ${c},${c-r}Z" fill="#dc3c3d"/><circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="#fff" stroke-width="1"/></svg>`}
+const pdDate=i=>{const d=new Date(PDdays[i]+'T12:00:00');return d};
+const pdLabel=i=>{const d=pdDate(i);return DAYN[d.getDay()]+' '+String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear()};
+function pdDraw(){pieL.clearLayers();if(!PDdays.length){$('pdNote').textContent='Sin datos de levantes por día.';return}
+ $('pdDay').value=pdI;[...$('pdTur').children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===String(pdT))));
+ $('pdPrev').disabled=pdI<=0;$('pdNext').disabled=pdI>=PDdays.length-1;
+ const wd=pdDate(pdI).getDay(),z=map.getZoom(),k=Math.max(.7,Math.min(1.8,1+(z-12)*.25));let L1=0,N1=0,n=0,miss=false;
+ circs.forEach(c=>{const tl=TL[c.t];if(!tl||!c.ctr||!tl.days.includes(wd))return;if(pdT!=='all'&&TIDX[tl.turno]!==pdT)return;
+  if(F.mun&&c.name.split('_')[0]!==F.mun)return;if(F.circ&&c.name!==F.circ)return;
+  const v=(PDc[c.name]||[])[pdI];if(v===null){miss=true;return}if(!v||!v[0])return;
+  const p=v[0],l=Math.min(v[1],p),no=p-l,r=Math.round((4+Math.sqrt(p)*.85)*k);L1+=l;N1+=no;n++;
+  L.marker(c.ctr,{pane:'pts',icon:L.divIcon({className:'pie-ic',html:pieSvg(p,l,r),iconSize:[2*r+2,2*r+2],iconAnchor:[r+1,r+1]}),keyboard:false})
+   .bindTooltip(`<b>${esc(c.name)}</b> · ${esc(tl.label)} ${esc(tl.turno.toLowerCase())}<br>${fmt(p)} programados · <b style="color:#0aac23">${fmt(l)} levantados</b> (${Math.round(l/p*100)}%) · <b style="color:#dc3c3d">${fmt(no)} no levantados</b>`,{direction:'top',offset:[0,-r]})
+   .on('click',()=>{if(circLayers[c.name])map.fitBounds(circLayers[c.name].getBounds(),{maxZoom:16})}).addTo(pieL)});
+ $('pdL').textContent=fmt(L1);$('pdN').textContent=fmt(N1);$('pdP').textContent=L1+N1?Math.round(L1/(L1+N1)*100)+'%':'–';
+ $('pdNote').textContent=(miss?'Falta la foto de la Intendencia de ese día en algunos circuitos. ':'')+`${n} circuitos con recolección programada el ${pdLabel(pdI)}${pdT==='all'?'':' en el turno '+['matutino','vespertino','nocturno'][pdT]}${F.mun?' (municipio '+F.mun+')':''}. Se cuenta como levantado si tuvo levante ese día; el nocturno (22 a 06) cuenta para el día en que empieza.`;
+ if(lc.pie)lc.pie.textContent=n}
+$('pdDay').innerHTML=PDdays.map((d,i)=>`<option value="${i}">${pdLabel(i)}</option>`).join('');
+[['all','Todos'],[0,'Matutino'],[1,'Vespertino'],[2,'Nocturno']].forEach(([v,l])=>{const b=document.createElement('button');b.type='button';b.className='seg';b.textContent=l;b.dataset.v=v;b.onclick=()=>{pdT=v;pdOn();pdDraw()};$('pdTur').appendChild(b)});
+function pdOn(){const cb=document.querySelector('#layers input[data-k="pie"]');if(cb&&!cb.checked){cb.checked=true;pieL.addTo(map)}}
+$('pdDay').onchange=e=>{pdI=+e.target.value;pdOn();pdDraw()};$('pdPrev').onclick=()=>{if(pdI>0){pdI--;pdOn();pdDraw()}};$('pdNext').onclick=()=>{if(pdI<PDdays.length-1){pdI++;pdOn();pdDraw()}};
+map.on('zoomend',()=>{if(map.hasLayer(pieL))pdDraw()});
+
 map.on('overlayadd',()=>{});
 
 /* ---------- layer list ---------- */
@@ -406,6 +452,7 @@ const LAYERS=[
  {k:'halo',l:'Halo alrededor de cada contenedor',lay:haloL,sw:'rgba(37,125,224,.25)',dot:1,on:0},
  {k:'acc',l:'Acumulación por circuito',lay:accL,sw:'#e8663e',on:0},
  {k:'rec',l:'Recorridos (circuitos por turno)',lay:recL,sw:'#257de0',on:0},
+ {k:'pie',l:'Levantados vs no levantados por circuito (día elegido)',lay:pieL,sw:'conic-gradient(#0aac23 0 65%,#dc3c3d 0)',dot:1,on:0},
  {k:'hogP',l:'Hogares Sustentables · intraprediales',lay:hogL.P,sw:HCOL.P,on:1},
  {k:'hogD',l:'Hogares Sustentables · intradomiciliarios',lay:hogL.D,sw:HCOL.D,on:1},
  {k:'isl',l:'Islas de reciclables',lay:islL,sw:'#e24d8b',dot:1,on:1},
@@ -416,9 +463,9 @@ const LAYERS=[
  {k:'call',l:'Nombres de calles (desde zoom 15)',lay:callL,sw:'#8a8a8a',on:1}];
 const lc={};
 LAYERS.forEach(o=>{const lab=document.createElement('label');lab.className='lay';
- lab.innerHTML=`<input type="checkbox" ${o.on?'checked':''}><span class="sw ${o.dot?'dot':''}" style="background:${o.sw};${o.ring?'border:2px solid #191919':''}${o.k==='mun'?'border:1.5px dashed #444':''}"></span><span>${o.l}</span><small></small>`;
+ lab.innerHTML=`<input type="checkbox" data-k="${o.k}" ${o.on?'checked':''}><span class="sw ${o.dot?'dot':''}" style="background:${o.sw};${o.ring?'border:2px solid #191919':''}${o.k==='mun'?'border:1.5px dashed #444':''}"></span><span>${o.l}</span><small></small>`;
  const cb=lab.querySelector('input');lc[o.k]=lab.querySelector('small');
- cb.onchange=()=>{if(cb.checked){o.lay.addTo(map)}else map.removeLayer(o.lay);if(o.k==='halo')apply()};
+ cb.onchange=()=>{if(cb.checked){o.lay.addTo(map)}else map.removeLayer(o.lay);if(o.k==='halo')apply();if(o.k==='pie'&&cb.checked)pdDraw()};
  if(o.on)o.lay.addTo(map);$('layers').appendChild(lab)});
 function counts(){const act=visible.filter(o=>!o.ina);lc.pts.textContent=fmt(act.length);lc.ina.textContent=fmt(visible.length-act.length);lc.halo.textContent=fmt(visible.length);lc.acc.textContent=circs.filter(c=>c.rings.length).length;lc.rec.textContent=circs.filter(c=>c.rings.length).length;lc.hogP.textContent=hog.filter(h=>h.tipo==='P').length;lc.hogD.textContent=hog.filter(h=>h.tipo==='D').length;lc.isl.textContent=islas.length;lc.mun.textContent=munis.length}
 
@@ -445,7 +492,7 @@ const setK3=()=>{$('k3').textContent=(barrios.reduce((s,b)=>s+b.cov,0)/totPop*10
 $('hr').onchange=e=>{HR=+e.target.value;calcB();setK3();drawT();buildGrid();apply()};
 $('nocoord').textContent=fmt(noCoord)+' contenedores del listado no tenían coordenadas en esa fecha y no se dibujan.';
 $('tgl').onclick=()=>{const s=$('side');s.classList.toggle('open');$('tgl').setAttribute('aria-expanded',s.classList.contains('open'))};
-apply();
+apply();pdDraw();
 window.__ok={conts:conts.length,circs:circs.length,hog:hog.length,islas:islas.length,grid:grid.length,barrios:barrios.length,totPop};
 }
 </script>

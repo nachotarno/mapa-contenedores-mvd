@@ -515,7 +515,6 @@ I;Camambu y Benito Riquet (Autoservice D & D);;-5623792 -3487157
 I;Baltasar Montero Vidaurreta y Heredia (Almacén y Salón TITO);;-5623393 -3486967
 I;Emilio Romero y Agustín Muñoz (Salón Jamaica);;-5622834 -3486769
 I;Al lado de la garita del Anfiteatro de los Fogones;;-5622611 -3483374
-I;Atrás de la Cooperativa Nilo Villa Teresa;;-5622710 -3483301
 I;Av. José Belloni esq. Cno. Proción (ex garita policial);;-5613664 -3478071
 I;San José, 172 (Salón Comunal Villa Camila);;-5613938 -3477736
 I;Génova y Cno. Maldonado (Supermercado 24 h);;-5611559 -3483621

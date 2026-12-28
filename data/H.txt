@@ -26,6 +26,7 @@ D;Las Torres y Parque Tomkinson - zona 1;897;29;14/11/2026;-;Lunes y jueves a pa
 D;Las Torres y Parque Tomkinson - zona 2;839;23;14/11/2026;-;Martes y viernes a partir de las 7 h.;-5628419 -3485088 -465 -69 -42 -15 106 -38 293 -71 294 -37 297 -14 339 30 495 92 27 15 -42 86 -43 176 -783 -53 -476 -102
 D;Las Torres y Parque Tomkinson - zona 3;574;20;14/11/2026;-;Miércoles y sábados a partir de las 7 h.;-5628884 -3485157 465 69 170 38 -42 2 -2 16 52 60 73 13 59 31 28 52 60 67 55 25 36 64 -6 63 26 33 110 67 180 23 28 96 44 44 75 19 25 52 122 6 -139 474 -47 4 -50 -11 -1465 -1266 101 -56 42 15
 D;La Isla;449;11;08/12/2026;-;Miércoles y sábados a partir de las 7 h.;-5624086 -3487186 -33 -270 26 -71 54 -41 260 6 93 50 67 19 38 -2 219 131 -3 124 -272 -57 -136 -5 -152 35 -161 81
+D;A PARTIR DEL MARTES 29/12 - 19 de Abril;850;;29/12/2026;;;-5625343 -3484419 338 -196 31 38 148 -71 50 8 -5 48 20 102 77 87 -692 404 33 -420
 D;Capurro - zona 1;802;17;30/01/2026;Martes a partir de las 7 h.;Lunes y jueves a partir de las 7 h.;-5621498 -3486460 -88 -75 -34 -96 -95 -147 -106 -110 -40 -20 -70 11 -102 -21 320 -247 80 35 304 202 -151 115 235 202 -203 293 -136 -93 86 -49
 D;Capurro - zona 2;809;19;30/01/2026;Jueves a partir de las 7 h.;Martes y viernes a partir de las 7 h.;-5621245 -3486611 -235 -202 151 -115 -304 -202 -80 -35 101 -82 345 142 355 110 -333 384
 D;Capurro - zona 3;730;15;30/01/2026;Sábados a partir de las 7 h.;Miércoles y sábados a partir de las 7 h.;-5621612 -3487247 111 -81 43 -18 340 -87 113 8 461 124 -228 147 -140 159 -355 -110 -345 -142
@@ -45,7 +46,7 @@ D;Carrasco "Sur" - zona 2;1.276;76;13/03/2026;Viernes a partir de las 7 h.;Marte
 D;Carrasco "Sur" - zona 3;738;33;21/11/2026;Miércoles a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5607230 -3489100 1202 -416 55 84 155 129 152 101 48 46 10 26 -249 506 -1373 -476
 D;Carrasco "Sur" - zona 4;929;45;21/11/2026;Jueves a partir de las 8 h.;Martes y sábados a partir de las 8 h.;-5605857 -3488624 -187 359 -120 -42 -31 60 -1683 -579 281 -139 367 -135 1373 476
 D;Carrasco "Sur" - zona 5;768;35;28/11/2026;Miércoles a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5608217 -3488562 114 -114 225 -150 1355 467 -165 334 -1529 -537
-D;Carrasco "Sur" - zona 6;859;37;28/11/2026;Miércoles a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5606523 -3488359 328 112 31 -60 120 42 -56 106 -52 65 -80 59 -71 31 -12 26 94 198 -793 -78 -1314 -454 70 -192 41 -58 1529 537 165 -334
+D;Carrasco "Sur" - zona 6;859;37;28/11/2026;Jueves a partir de las 8 h.;Lunes y viernes a partir de las 8 h.;-5606523 -3488359 328 112 31 -60 120 42 -56 106 -52 65 -80 59 -71 31 -12 26 94 198 -793 -78 -1314 -454 70 -192 41 -58 1529 537 165 -334
 D;Parque Rivera 1;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609697 -3487251 -189 -265 153 -74 192 273 -156 66
 D;Parque Rivera 2;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5610035 -3487469 182 237 -348 53 -97 -133 214 -118 -6 -10 55 -29
 D;Parque Rivera 3;340 (entre las 5 zonas);15 (entre las 5 zonas);25/04/2026;Sábados a partir de las 8 h.;Lunes y viernes a partir de las 14 h.;-5609796 -3488001 -62 -84 7 23 -26 15 -16 -22 113 -141 83 119 -99 90
@@ -65,6 +66,7 @@ D;Carrasco Norte;2.985;114;05/12/2026;-;Miércoles y domingos a partir de las 8 
 D;Punta Gorda - zona 1;1.068;42;17/12/2026;Martes a partir de las 8 h.;Lunes y jueves a partir de las 8 h.;-5606803 -3489247 -195 -50 -154 -63 -128 -83 4 -25 -15 -25 -29 -7 -24 15 -42 -17 -187 -131 2 -47 242 -20 275 -115 198 -28 118 -44 105 -23 111 -3 101 40 393 357 -775 269
 D;Punta Gorda - zona 2;948;34;17/12/2026;Sábados a partir de las 8 h.;Martes y viernes a partir de las 8 h.;-5607294 -3489078 -710 5 12 -215 -140 -688 464 281 97 15 -2 47 187 131 42 17 -5 39 24 21 23 0 22 -18 128 83 89 40 260 73 -491 169
 D;Punta Gorda - zona 3;997;29;17/12/2026;Jueves a partir de las 8 h.;Miércoles y domingos a partir de las 8 h.;-5609064 -3489062 29 -174 220 -271 -32 -22 242 -1 78 11 85 -8 45 -49 146 -253 30 -113 26 -26 63 -8 140 688 -12 215 -1060 11
+D;A PARTIR DEL MIÉRCOLES 30/12 - Carrasco Norte - zona 2;470;;30/12/2026;;;-5607487 -3487010 -399 -697 157 -43 393 19 20 -104 45 -86 279 90 -77 142 31 674 -449 5
 D;Cooperativa 8 de Abril PVS;35;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610653 -3481602 -68 96 -34 -18 66 -96 36 18
 D;Realojo Chacarita;51;;14/02/2026;Viernes a partir de las 14 h.;Martes y sábados a partir de las 8.30 h.;-5610760 -3481526 -58 -29 68 -95 56 27 -66 97
 D;Realojo Zitarrosa;27;;18/04/2026;Martes a partir de las 8 h.;Martes y sábados a partir de las 14 h.;-5612181 -3486196 25 -37 213 116 -28 35 -210 -114
@@ -76,7 +78,7 @@ D;Cooperativa COVIMABE;28;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-56
 D;Cooperativa COVIFAMI II;30;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611722 -3484060 -16 -37 120 -36 3 48 -107 25
 D;Cooperativa COVIFAMI III;40;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611595 -3483933 -66 -41 98 -29 60 33 -4 11 -88 26
 D;Cooperativa COVITESOL;28;;29/10/2026;-;Lunes y jueves a partir de las 14 h.;-5611686 -3483908 -76 -46 64 -21 64 44 -52 23
-D;A PARTIR DEL SÁBADO 26/12 - Punta de Rieles;1.269;;26/12/2026;;;-5610637 -3482717 172 -200 -14 -27 59 -69 539 306 161 -102 340 187 -227 270 160 86 -239 288 -294 -166 -39 -9 -143 -271 -54 -55 -421 -238
+D;Punta de Rieles;1.269;35;26/12/2026;-;;-5610637 -3482717 172 -200 -14 -27 59 -69 539 306 161 -102 340 187 -227 270 160 86 -239 288 -294 -166 -39 -9 -143 -271 -54 -55 -421 -238
 D;Abayubá;593;40;07/12/2024;A demanda por hogar - 092 250 260;Martes y viernes a partir de las 14 h.;-5622556 -3477704 108 -351 50 -212 -5 -166 155 -99 -23 198 215 371 149 193 -110 430 166 399 -134 82 -366 21 -11 -111 -253 12 -150 72 209 -839
 D;San Bartolo y Anexo;954;12;14/12/2024;A demanda por hogar - 092 250 260;Miércoles y sábados a partir de las 14 h.;-5621282 -3476388 -571 369 -112 -53 -38 -101 -59 -20 -32 -29 -18 -46 1 -65 -25 -40 31 -104 -6 -43 -32 -22 -184 -22 -45 -24 -155 -39 -53 -45 -27 -59 -59 -43 -112 -4 13 -87 150 -72 253 -12 11 111 366 -21 134 -82 175 218 394 335
 D;Colón "Norte";21;2;27/12/2025;-;Martes y viernes a partir de las 13.30 h.;-5622383 -3478619 11 -5 8 15 89 -44 -5 126 -64 36 -39 -128
@@ -92,8 +94,8 @@ D;Cooperativa COVICIM;20;1;29/05/2026;Jueves a partir de las 14 h.;Miércoles y 
 D;Cooperativa COVICON;14;;29/05/2026;Jueves a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5622725 -3484305 21 -12 82 98 -23 10 -80 -96
 D;Av. Lezica 6676;10;;03/10/2026;Sábados a partir de las 14 h.;Miércoles y domingos a partir de las 14 h.;-5625809 -3478741 -32 -53 42 -16 32 52 -42 17
 D;Paso de las Duranas;1.041;40;03/12/2026;-;Martes y viernes a partir de las 7 h.;-5619765 -3485142 82 12 80 51 49 97 20 59 -10 60 66 143 287 289 -534 326 -505 -497 304 -188 88 -168 -102 -22 37 -97 105 19 33 -84
-D;A PARTIR DEL LUNES 28/12 - Nuevo París;2.087;;28/12/2026;;;-5624857 -3482866 -120 -108 46 -34 300 -184 364 -192 506 -314 893 -528 613 -335 67 259 24 847 -961 567 -111 43 -152 42 -768 74 -160 38 -128 48 -102 13 -112 -11 -11 -18 -181 -33 -62 -30 -63 -63 118 -81
-D;A PARTIR DEL MARTES 29/12 - 19 de Abril;850;;29/12/2026;;;-5625447 -3484353 442 -262 31 38 155 -72 45 13 -7 44 20 102 77 87 -755 443 -8 -393
+D;Nuevo París - zona 3;2.087;;28/12/2026;-;Lunes y jueves a partir de las 7 h.;-5623509 -3483849 641 -377 613 -335 67 259 24 847 -523 308 -247 -249 -155 92 -177 -215 -42 -103 -201 -227
+D;Nuevo París - zona 4;2.087;;28/12/2026;-;Martes y viernes a partir de las 7 h.;-5622687 -3483147 -438 259 -137 52 -180 44 -714 63 -160 38 -128 48 -84 14 -130 -12 -11 -18 -199 -38 -60 -38 -47 -50 118 -81 -120 -108 46 -34 300 -184 364 -192 758 -465 201 227 42 103 177 215 155 -92 247 249
 P;Cooperativa COPROVI II;40;;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635304 -3478746 51 -75 87 40 -51 74 -87 -39
 P;Complejo Habitacional 82;82;;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635111 -3478858 -55 77 -50 -23 14 -18 -37 -27 38 -51 90 42
 P;Complejo Habitacional Santiago Vázquez;49;;09/04/2024;Lunes a partir de las 14 h.;Lunes y jueves a partir de las 14 h.;-5635263 -3478876 33 15 -26 37 -33 -15 26 -37
@@ -543,7 +545,7 @@ I;Club de Baby Fútbol Naranja Mecánica;Lunes a viernes de 10 a 18 h.;-5627697 
 I;Sede social Las Torres y Tomkinson;Sábados de 10 a 13 h.;-5627399 -3484569
 I;Taller de mantenimiento de flota liviana (IM);Lunes a viernes de 9 a 16 h.;-5619700 -3484401
 I;Parque Andalucía;Lunes a viernes de 9 a 21 h.;-5619309 -3484563
-I;Supermercado Ta-Ta;Lunes a domingos de 7 a 22 h.;-5606910 -3487066
+I;Supermercado Ta-Ta;Lunes a domingos de 7 a 22 h.;-5606913 -3487066
 I;Gimnasio del Club Tanque Sisley;Lunes a viernes de 8 a 21 h y sábados de 9.30 a 12.30 h.;-5605803 -3487219
 I;Estadio Abraham Paladino;Lunes a viernes de 10 a 18 h.;-5623515 -3487340
 I;Supermercado Tienda Inglesa;Lunes a viernes de 8 a 21 h y sábados de 9.30 a 12.30 h.;-5619530 -3485705
@@ -558,5 +560,14 @@ I;Centro Educativo Comunitario La Teja;Lunes a viernes de 9 a 15 h.;-5623897 -34
 I;Sede de la Gremial Única del Taxi;Lunes a viernes de 8 a 18 h y sábados de 8 a 12 h.;-5618766 -3486806
 I;Estación de servicio ANCAP;Todos los días 24 h.;-5618574 -3487131
 I;Salón Comunitario 15 de Enero;Todos los días 24 h.;-5611105 -3475972
-I;A PARTIR DEL SÁBADO 26/12 - Libra esq. Cno. Maldonado;;-5610334 -3482559
-I;A PARTIR DEL SÁBADO 26/12 - Cno. Guerra esq. Leo;;-5610049 -3482392
+I;Gimnasio del Complejo PDR;Lunes a viernes de 6 a 22 h. y sábados de 9 a 17 h.;-5610299 -3482494
+I;Estación de servicio ANCAP;Todos los días las 24 h.;-5610104 -3482409
+I;Importadora San Juan y Solís;Lunes a viernes de 13 a 18 h.;-5622740 -3484271
+I;Caif Los Delfines II;Lunes a viernes de 8 a 16 h.;-5623655 -3483574
+I;Centro Juvenil Las Malvinas II;Lunes a viernes de 13 a 18 h.;-5623642 -3483580
+I;Fábrica Fini;Lunes a viernes de 8 a 16 h.;-5624000 -3483525
+I;Policlínica 19 de Abril;Lunes a viernes de 8.30 a 13.30 h.;-5625277 -3484400
+I;Cancha de fútbol 5 del Complejo PDR;Lunes a viernes de 6 a 22 h. y sábados de 9 a 17 h.;-5610281 -3482486
+I;Autoservice VIVAZ;Lunes a sábados de 8 a 22 h.;-5609614 -3482331
+I;Hipermercado macro mercado;Todos los días de 8 a 22.30 h.;-5610183 -3482382
+I;Estación de servicio ANCAP;Todos los días las 24 h.;-5606918 -3487037
